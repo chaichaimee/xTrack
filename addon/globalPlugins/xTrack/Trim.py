@@ -13,9 +13,10 @@ from logHandler import log
 import addonHandler
 from .xTrackCore import get_config_path, load_config, save_config, get_file_duration
 from .ffmpegSupport import (
-	limitSpokenText, summarizeFfmpegError, removeQuietly, partPathFor, runFfmpeg,
+	limitSpokenText, summarizeFfmpegError, partPathFor, runFfmpeg,
 	parseTimeText,
 )
+from .conversionProgress import ConversionJob, ConversionProgressDialog
 
 addonHandler.initTranslation()
 
@@ -85,8 +86,8 @@ class TrimAudioVideoDialog(wx.Dialog):
 		self.config_path = get_config_path()
 		self.preview_dir = ""
 		self.ffmpeg_process = None
-		self.is_running = False
 		self.is_previewing = False
+		self.progress_factory = None
 		self.preview_length = PREVIEW_SECONDS
 		self.is_closed = False
 		self.cancel_event = threading.Event()
@@ -245,6 +246,21 @@ class TrimAudioVideoDialog(wx.Dialog):
 
 	def save_config(self, config_data):
 		save_config(self.config_path, config_data)
+
+	def default_output_name(self, path, useSubfolder):
+		"""A separate folder already tells trimmed files apart, so they keep the original name there."""
+		sourceBase = os.path.splitext(os.path.basename(path))[0]
+		return sourceBase if useSubfolder else sourceBase + "_trimmed"
+
+	def on_subfolder_changed(self, event):
+		useSubfolder = self.subfolder_checkbox.GetValue()
+		if len(self.items) > 1:
+			self.output_text.SetValue(_("original name") if useSubfolder else _("original name + _trimmed"))
+			return
+		path = self.items[0]["path"]
+		# A name the user typed stays; only the automatic one follows the checkbox.
+		if self.output_text.GetValue() == self.default_output_name(path, not useSubfolder):
+			self.output_text.SetValue(self.default_output_name(path, useSubfolder))
 
 	def load_all_file_info(self):
 		"""Duration and stream codecs of every file are read one after another, off the main thread."""
@@ -470,9 +486,6 @@ class TrimAudioVideoDialog(wx.Dialog):
 		preview_sizer.Add(self.preview_end_btn, 0, wx.ALIGN_CENTER_VERTICAL | wx.ALL, 5)
 		main_sizer.Add(preview_sizer, 0, wx.EXPAND | wx.ALL, 5)
 		
-		self.progress_bar = wx.Gauge(self, range=100, style=wx.GA_HORIZONTAL | wx.GA_SMOOTH)
-		main_sizer.Add(self.progress_bar, 0, wx.EXPAND | wx.ALL, 5)
-		
 		self.status_label = wx.StaticText(self, label="")
 		main_sizer.Add(self.status_label, 0, wx.EXPAND | wx.ALL, 5)
 		
@@ -501,6 +514,7 @@ class TrimAudioVideoDialog(wx.Dialog):
 		self.fade_out_start_ctrl.Bind(wx.EVT_TEXT, self.on_fade_text)
 		self.fade_out_end_ctrl.Bind(wx.EVT_TEXT, self.on_fade_text)
 		self.fade_checkbox.Bind(wx.EVT_CHECKBOX, self.on_fade_checkbox)
+		self.subfolder_checkbox.Bind(wx.EVT_CHECKBOX, self.on_subfolder_changed)
 		
 		config_data = self.load_config()
 		last_output_type = config_data.get("TrimLastOutputType", "audio")
@@ -512,6 +526,7 @@ class TrimAudioVideoDialog(wx.Dialog):
 		last_audio_codec = config_data.get("TrimLastAudioCodec", "AAC (Recommended)")
 		last_fade_enabled = config_data.get("TrimLastFadeEnabled", False)
 		self.subfolder_checkbox.SetValue(bool(config_data.get("TrimLastSubfolder", False)))
+		self.on_subfolder_changed(None)
 		
 		if last_output_type == "video":
 			self.video_radio.SetValue(True)
@@ -782,7 +797,7 @@ class TrimAudioVideoDialog(wx.Dialog):
 		return fadeInStart, fadeInEnd, fadeOutStart, fadeOutEnd
 
 	def start_preview(self, fromEnd):
-		if self.is_previewing or self.is_running:
+		if self.is_previewing:
 			return
 		self.save_controls_to_item(self.current_index)
 		settings = self.collect_trim_settings(forPreview=True)
@@ -940,7 +955,7 @@ class TrimAudioVideoDialog(wx.Dialog):
 		return args
 
 	def on_trim(self, event):
-		if self.is_running or self.is_previewing:
+		if self.is_previewing:
 			return
 		self.cleanup_temp_file()
 		self.save_controls_to_item(self.current_index)
@@ -969,6 +984,8 @@ class TrimAudioVideoDialog(wx.Dialog):
 
 		jobs = []
 		skipped = []
+		reservedPaths = set()
+		firstSettings = None
 		for index, item in enumerate(self.items):
 			try:
 				settings = self.collect_trim_settings(False, index, isBatch)
@@ -985,34 +1002,41 @@ class TrimAudioVideoDialog(wx.Dialog):
 					continue
 				self.show_error(message)
 				return
-			sourceBase = os.path.splitext(os.path.basename(item["path"]))[0]
-			baseName = sourceBase + "_trimmed" if isBatch or not customName else customName
+			defaultName = self.default_output_name(item["path"], useSubfolder)
+			baseName = defaultName if isBatch or not customName else customName
 			sourceDir = os.path.dirname(item["path"])
-			jobs.append({
-				"settings": settings,
-				"baseName": baseName,
-				"outputDir": os.path.join(sourceDir, TRIMMED_SUBFOLDER_NAME) if useSubfolder else sourceDir,
-			})
+			outputDir = os.path.join(sourceDir, TRIMMED_SUBFOLDER_NAME) if useSubfolder else sourceDir
+			fileName = self.get_unique_filename(outputDir, baseName, settings["outputFormat"], reservedPaths)
+			finalPath = os.path.join(outputDir, fileName)
+			reservedPaths.add(os.path.normcase(finalPath))
+			partPath = partPathFor(finalPath)
+			command = self.build_trim_command(settings, partPath)
+			jobs.append(ConversionJob(item["path"], finalPath, partPath, command, settings["length"]))
+			if firstSettings is None:
+				firstSettings = settings
 		if not jobs:
 			self.show_error(_("None of the selected files can be trimmed with these settings."))
 			return
 
-		# Everything read from the dialog's controls is captured here, on the
-		# main thread, so the worker never touches a wx widget.
-		savedState = self.capture_state(jobs[0]["settings"])
+		# Everything read from the dialog's controls is captured here, because this
+		# dialog is destroyed before the progress dialog opens.
+		savedState = self.capture_state(firstSettings)
+		workingDir = os.path.dirname(jobs[0].source_path)
+		configPath = self.config_path
+		savedFolderName = TRIMMED_SUBFOLDER_NAME if useSubfolder else None
+		def saveState():
+			configData = load_config(configPath)
+			configData.update(savedState)
+			save_config(configPath, configData)
 
-		self.is_running = True
-		self.cancel_event.clear()
-		self.trim_btn.Enable(False)
-		self.cancel_btn.Enable(isBatch)
-		self.set_preview_buttons_enabled(False)
-		if self.file_listbox is not None:
-			self.file_listbox.Enable(False)
-		self.status_label.SetLabel(_("Starting trim operation..."))
-		self.progress_bar.SetValue(0)
-		threading.Thread(
-			target=self.run_trim_queue, args=(jobs, skipped, savedState, useSubfolder), daemon=True
-		).start()
+		title = _("Trimming")
+		self.progress_factory = lambda parent: ConversionProgressDialog(
+			parent, jobs, workingDir, savedFolderName=savedFolderName,
+			title=title, skipped=skipped, onSuccess=saveState,
+		)
+		self.stop_work()
+		self.cleanup_temp_file()
+		self.EndModal(wx.ID_OK)
 
 	def capture_state(self, settings):
 		state = {
@@ -1049,94 +1073,6 @@ class TrimAudioVideoDialog(wx.Dialog):
 		command.extend(["-progress", "pipe:1", "-nostats", partPath])
 		return command
 
-	def run_trim_queue(self, jobs, skipped, savedState, useSubfolder):
-		def registerProcess(process):
-			self.ffmpeg_process = process
-
-		created = []
-		failures = list(skipped)
-		total = len(jobs)
-		for number, job in enumerate(jobs):
-			if self.cancel_event.is_set():
-				return
-			settings = job["settings"]
-			sourceName = os.path.basename(settings["path"])
-			try:
-				os.makedirs(job["outputDir"], exist_ok=True)
-			except OSError as error:
-				log.error("xTrack: could not create the folder %s: %s", job["outputDir"], error)
-				failures.append((sourceName, _("the folder for the trimmed files could not be created")))
-				continue
-			finalPath = os.path.join(job["outputDir"], self.get_unique_filename(job["outputDir"], job["baseName"], settings["outputFormat"]))
-			partPath = partPathFor(finalPath)
-			command = self.build_trim_command(settings, partPath)
-			log.info("xTrack: trim command: %s", " ".join(command))
-			if total > 1:
-				self.post(self.status_label.SetLabel, _("Trimming {current} of {total}: {name}").format(current=number + 1, total=total, name=sourceName))
-
-			def reportProgress(percent, number=number):
-				self.post(self.progress_bar.SetValue, int((number + percent / 100) / total * 100))
-
-			try:
-				exitCode, stderrLines = runFfmpeg(command, job["outputDir"], settings["length"], reportProgress, registerProcess)
-			except OSError as error:
-				log.error("xTrack: could not run ffmpeg for the trim: %s", error)
-				removeQuietly(partPath)
-				failures.append((sourceName, _("ffmpeg could not be started")))
-				continue
-			if self.cancel_event.is_set():
-				removeQuietly(partPath)
-				return
-			if exitCode != 0:
-				log.error("xTrack: trim failed for %s (exit code %s): %s", sourceName, exitCode, " | ".join(line.strip() for line in stderrLines))
-				removeQuietly(partPath)
-				failures.append((sourceName, summarizeFfmpegError(stderrLines)))
-				continue
-			try:
-				os.replace(partPath, finalPath)
-			except OSError as error:
-				log.error("xTrack: could not move %s to %s: %s", partPath, finalPath, error)
-				removeQuietly(partPath)
-				failures.append((sourceName, _("the output file could not be written")))
-				continue
-			created.append(finalPath)
-		self.post(self.on_queue_finished, created, failures, savedState, useSubfolder)
-
-	def on_queue_finished(self, created, failures, savedState, useSubfolder):
-		for name, reason in failures:
-			log.error("xTrack: %s was not trimmed: %s", name, reason)
-		if not created:
-			self.on_trim_failed(failures[0][1] if failures else _("nothing was trimmed"))
-			return
-		self.is_running = False
-		self.progress_bar.SetValue(100)
-		self.status_label.SetLabel(_("Trim complete!"))
-		configData = self.load_config()
-		configData.update(savedState)
-		self.save_config(configData)
-		tones.beep(1000, 300)
-		if len(self.items) > 1:
-			message = _("{count} files trimmed.").format(count=len(created))
-		else:
-			message = _("Trimmed file saved as {}").format(os.path.basename(created[0]))
-		if failures:
-			message += " " + _("{count} could not be processed.").format(count=len(failures))
-		if useSubfolder:
-			message += " " + _("Saved in the folder {}").format(TRIMMED_SUBFOLDER_NAME)
-		ui.message(limitSpokenText(message))
-		self.EndModal(wx.ID_OK)
-
-	def on_trim_failed(self, reason):
-		self.is_running = False
-		self.status_label.SetLabel(_("Trim failed!"))
-		self.trim_btn.Enable(True)
-		self.cancel_btn.Enable(True)
-		self.set_preview_buttons_enabled(True)
-		if self.file_listbox is not None:
-			self.file_listbox.Enable(True)
-		tones.beep(300, 300)
-		ui.message(limitSpokenText(_("Trimming failed: {}").format(reason)))
-
 	def stop_work(self):
 		self.is_closed = True
 		self.cancel_event.set()
@@ -1164,10 +1100,12 @@ class TrimAudioVideoDialog(wx.Dialog):
 			shutil.rmtree(self.preview_dir, ignore_errors=True)
 		self.preview_dir = ""
 
-	def get_unique_filename(self, directory, base_name, extension):
+	def get_unique_filename(self, directory, base_name, extension, reservedPaths=()):
 		counter = 1
 		output_file = f"{base_name}.{extension}"
-		while os.path.exists(os.path.join(directory, output_file)):
+		while True:
+			candidate = os.path.join(directory, output_file)
+			if not os.path.exists(candidate) and os.path.normcase(candidate) not in reservedPaths:
+				return output_file
 			output_file = f"{base_name}_{counter}.{extension}"
 			counter += 1
-		return output_file

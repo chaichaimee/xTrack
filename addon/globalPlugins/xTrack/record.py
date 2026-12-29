@@ -6,7 +6,6 @@ import subprocess
 import ctypes
 import wx
 import gui
-import config
 from logHandler import log
 import ui
 import addonHandler
@@ -14,7 +13,7 @@ import tones
 import comtypes.client
 from comtypes import COMError
 from .ffmpegSupport import limitSpokenText
-from .xTrackCore import normalize_record_settings, default_recording_folder
+from .xTrackCore import load_record_settings, default_recording_folder
 
 addonHandler.initTranslation()
 
@@ -294,7 +293,7 @@ class Recorder:
 			self._setupError = ""
 			# Settings are read here, on the main thread, and handed to the
 			# recording thread as plain values.
-			self._settings = dict(config.conf["xTrack"]["record"].items())
+			self._settings = load_record_settings()
 			self._threadDone = False
 			self._announceLate = False
 			# Set before the thread starts: a thread that fails at once clears
@@ -401,22 +400,8 @@ class RecordSettingsDialog(wx.Dialog):
 		# returns True when they were saved. None hides the Apply button.
 		self.onApply = onApply
 		
-		raw = config.conf.get("xTrack", {}).get("record", {})
-		self.settings = {}
-		for k, v in raw.items():
-			if isinstance(v, str):
-				if v.lower() == "true":
-					self.settings[k] = True
-				elif v.lower() == "false":
-					self.settings[k] = False
-				else:
-					self.settings[k] = v
-			else:
-				self.settings[k] = v
-		
-		# Settings that are missing (a first run, or a version that predates an
-		# option) take the shared defaults.
-		self.settings, _unused = normalize_record_settings(self.settings)
+		# Missing settings (a first run, or a version that predates an option) take the shared defaults.
+		self.settings = load_record_settings()
 
 		self.makeSettings()
 		self.modeCombo.SetFocus()

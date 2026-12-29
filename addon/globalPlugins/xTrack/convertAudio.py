@@ -3,25 +3,22 @@
 import wx
 import os
 import threading
-import collections
 import ui
-import tones
-from logHandler import log
 from .xTrackCore import load_config, save_config, get_file_duration, get_config_path
-from .ffmpegSupport import (
-	limitSpokenText, summarizeFfmpegError, setProcessSuspended, removeQuietly, partPathFor, runFfmpeg,
-)
+from .ffmpegSupport import partPathFor
+from .audioExtract import prepareExtraction
+from .profiles import ProfileBar
+from .conversionProgress import ConversionJob, ConversionProgressDialog
 import addonHandler
 
 addonHandler.initTranslation()
 
+# Output format that copies the audio stream out of a file unchanged.
+EXTRACT_CHOICE = _("Original audio (no re-encoding)")
+
 SAMPLE_RATE_HZ = {"44.1 kHz": "44100", "48 kHz": "48000", "96 kHz": "96000"}
 # Folder, next to the originals, that holds the converted files when the user asks for a separate one.
 OUTPUT_SUBFOLDER_NAME = "Converted"
-
-ConversionJob = collections.namedtuple(
-	"ConversionJob", ("source_path", "final_path", "part_path", "command", "list_index")
-)
 
 # Per-format conversion presets. Each format has its own quality control
 # label/choices/default and a "codecArgs" callable that turns the selected
@@ -133,14 +130,10 @@ class ConvertAudioDialog(wx.Dialog):
 		self.current_file_index = 0
 		self.output_path = os.path.dirname(self.selected_files[0]) if self.selected_files else os.getcwd()
 		self.config_path = get_config_path()
-		self.ffmpeg_process = None
-		self.is_paused = False
-		self.is_running = False
 		self.is_closed = False
-		self.cancel_event = threading.Event()
+		self.progress_factory = None
 		self.file_durations = {}
 		self.file_duration_seconds = {}
-		self.used_subfolder = False
 		self.init_ui()
 		self.SetTitle(_("Convert Audio: {} files").format(len(self.selected_files)))
 		self.load_settings()
@@ -204,7 +197,7 @@ class ConvertAudioDialog(wx.Dialog):
 		format_sizer = wx.BoxSizer(wx.HORIZONTAL)
 		format_label = wx.StaticText(self, label=_("Output Format:"))
 		format_sizer.Add(format_label, 0, wx.ALIGN_CENTER_VERTICAL | wx.ALL, 5)
-		format_choices = ["MP3", "WAV", "FLAC", "M4A", "OGG", "OPUS", "M4R", "ALAC"]
+		format_choices = ["MP3", "WAV", "FLAC", "M4A", "OGG", "OPUS", "M4R", "ALAC", EXTRACT_CHOICE]
 		self.format_ctrl = wx.ComboBox(self, choices=format_choices, style=wx.CB_READONLY)
 		self.format_ctrl.SetStringSelection("MP3")
 		format_sizer.Add(self.format_ctrl, 1, wx.EXPAND | wx.ALL, 5)
@@ -246,25 +239,30 @@ class ConvertAudioDialog(wx.Dialog):
 		settings_sizer.Add(note_sizer, 0, wx.EXPAND | wx.ALL, 5)
 		
 		main_sizer.Add(settings_sizer, 0, wx.EXPAND | wx.ALL, 5)
+
+		controls = {
+			"format": self.format_ctrl, "quality": self.quality_ctrl,
+			"sampleRate": self.samplerate_ctrl, "volume": self.volume_ctrl,
+		}
+		plain = {"sampleRate": "44.1 kHz", "volume": "100%"}
+		builtIns = {
+			_("Speech"): dict(plain, format="MP3", quality="128 kbps"),
+			_("Music"): dict(plain, format="MP3", quality="320 kbps"),
+			_("Small for mobile"): dict(plain, format="M4A", quality="96 kbps"),
+		}
+		self.profile_bar = ProfileBar(self, "ConvertAudio", controls, builtIns, self.on_profile_value)
+		main_sizer.Add(self.profile_bar.sizer, 0, wx.EXPAND)
 		
-		# Progress bar
 		# Unchecked by default: the converted files are saved next to the originals.
 		self.subfolder_checkbox = wx.CheckBox(self, label=_("Save converted files in a separate subfolder"))
 		self.subfolder_checkbox.SetValue(False)
 		self.subfolder_checkbox.SetToolTip(_("Unchecked: the converted files are saved together with the originals. Checked: they are saved in a subfolder named {}.").format(OUTPUT_SUBFOLDER_NAME))
 		main_sizer.Add(self.subfolder_checkbox, 0, wx.ALL, 5)
 
-		self.progress_bar = wx.Gauge(self, range=100, style=wx.GA_HORIZONTAL | wx.GA_SMOOTH)
-		main_sizer.Add(self.progress_bar, 0, wx.EXPAND | wx.ALL, 5)
-		
-		# Status label
-		self.status_label = wx.StaticText(self, label="")
-		main_sizer.Add(self.status_label, 0, wx.EXPAND | wx.ALL, 5)
-		
 		# Buttons
 		btn_sizer = wx.StdDialogButtonSizer()
 		self.convert_btn = wx.Button(self, wx.ID_OK, label=_("Convert"))
-		self.convert_btn.Bind(wx.EVT_BUTTON, self.on_convert_or_pause)
+		self.convert_btn.Bind(wx.EVT_BUTTON, self.on_convert)
 		btn_sizer.AddButton(self.convert_btn)
 		
 		self.cancel_btn = wx.Button(self, wx.ID_CANCEL, label=_("Cancel"))
@@ -283,6 +281,10 @@ class ConvertAudioDialog(wx.Dialog):
 		# Update current file info
 		if self.selected_files:
 			self.update_current_file_info(0, select=False)
+
+	def on_profile_value(self, name):
+		if name == "format":
+			self.on_format_change()
 
 	def get_file_display_name(self, file_path):
 		"""Get display name with duration for listbox."""
@@ -310,7 +312,10 @@ class ConvertAudioDialog(wx.Dialog):
 			self.quality_ctrl.SetStringSelection(previousSelection)
 		else:
 			self.quality_ctrl.SetStringSelection(preset["default"])
-		self.quality_ctrl.Enable(preset["enableQualityControl"])
+		isExtract = self.format_ctrl.GetStringSelection() == EXTRACT_CHOICE
+		self.quality_ctrl.Enable(preset["enableQualityControl"] and not isExtract)
+		self.samplerate_ctrl.Enable(not isExtract)
+		self.volume_ctrl.Enable(not isExtract)
 
 	def update_current_file_info(self, index, select=True):
 		if index >= len(self.selected_files):
@@ -339,34 +344,6 @@ class ConvertAudioDialog(wx.Dialog):
 		config_data["ConvertAudioVolume"] = self.volume_ctrl.GetStringSelection()
 		save_config(self.config_path, config_data)
 
-	def on_convert_or_pause(self, event):
-		if self.is_running:
-			self.toggle_pause()
-		else:
-			self.on_convert(event)
-
-	def toggle_pause(self):
-		process = self.ffmpeg_process
-		if not process or process.poll() is not None:
-			return
-		suspend = not self.is_paused
-		try:
-			changed = setProcessSuspended(process, suspend)
-		except (OSError, AttributeError) as error:
-			log.error("xTrack: pause/resume failed: %s", error)
-			changed = False
-		if not changed:
-			ui.message(_("Pause is not available for this conversion"))
-			return
-		self.is_paused = suspend
-		if suspend:
-			self.convert_btn.SetLabel(_("Resume"))
-			self.status_label.SetLabel(_("Paused."))
-		else:
-			self.convert_btn.SetLabel(_("Pause"))
-			self.status_label.SetLabel(_("Resuming..."))
-		ui.message(self.status_label.GetLabel())
-
 	def get_volume_fraction(self):
 		try:
 			return int(self.volume_ctrl.GetStringSelection().replace("%", "")) / 100
@@ -394,10 +371,16 @@ class ConvertAudioDialog(wx.Dialog):
 
 		useSubfolder = self.subfolder_checkbox.GetValue()
 		outputDir = os.path.join(self.output_path, OUTPUT_SUBFOLDER_NAME) if useSubfolder else self.output_path
-		self.used_subfolder = useSubfolder
 
 		jobs = []
-		for listIndex, filePath in enumerate(self.selected_files):
+		if self.format_ctrl.GetStringSelection() == EXTRACT_CHOICE:
+			for filePath in self.selected_files:
+				target = os.path.join(outputDir, os.path.splitext(os.path.basename(filePath))[0])
+				jobs.append(ConversionJob(
+					filePath, target, "", [ffmpegPath], self.file_duration_seconds.get(filePath),
+					prepare=prepareExtraction))
+			return jobs
+		for filePath in self.selected_files:
 			baseName = os.path.splitext(os.path.basename(filePath))[0]
 			inputFormat = os.path.splitext(filePath)[1].lower().lstrip(".")
 			# Same-format re-encodes next to the source get a "_converted" suffix so the source is never
@@ -428,137 +411,29 @@ class ConvertAudioDialog(wx.Dialog):
 			if "container" in preset:
 				command.extend(["-f", preset["container"]])
 			command.append(partPath)
-			jobs.append(ConversionJob(filePath, finalPath, partPath, command, listIndex))
+			jobs.append(ConversionJob(filePath, finalPath, partPath, command, self.file_duration_seconds.get(filePath)))
 		return jobs
 
 	def on_convert(self, event):
-		if self.is_running:
-			return
 		jobs = self.build_jobs()
 		if not jobs:
 			return
 		self.save_settings()
-		self.is_running = True
-		self.is_paused = False
-		self.cancel_event.clear()
-		self.convert_btn.SetLabel(_("Pause"))
-		self.cancel_btn.Enable(False)
-		self.status_label.SetLabel(_("Starting conversion..."))
-		self.progress_bar.SetValue(0)
-		threading.Thread(target=self.run_queue, args=(jobs,), daemon=True).start()
-
-	def run_queue(self, jobs):
-		failure = None
-		for job in jobs:
-			if self.cancel_event.is_set():
-				break
-			self.post(self.on_job_started, job.list_index)
-			succeeded, reason = self.run_job(job)
-			if self.cancel_event.is_set():
-				break
-			if not succeeded:
-				failure = (job.source_path, reason)
-				break
-			self.post(self.on_success, job.source_path)
-		if not self.cancel_event.is_set():
-			self.post(self.on_queue_finished, failure)
-
-	def run_job(self, job):
-		try:
-			os.makedirs(os.path.dirname(job.final_path), exist_ok=True)
-		except OSError as error:
-			log.error("xTrack: could not create the folder for %s: %s", job.final_path, error)
-			return False, _("the folder for the converted files could not be created")
-
-		durationSeconds = self.file_duration_seconds.get(job.source_path)
-		if durationSeconds is None:
-			durationSeconds, _label = get_file_duration(self.libs_path, job.source_path)
-
-		def registerProcess(process):
-			self.ffmpeg_process = process
-
-		try:
-			exitCode, stderrLines = runFfmpeg(
-				job.command, self.output_path, durationSeconds,
-				lambda progress: self.post(self.update_progress, progress), registerProcess,
-			)
-		except OSError as error:
-			log.error("xTrack: could not run ffmpeg for %s: %s", job.source_path, error)
-			removeQuietly(job.part_path)
-			return False, _("ffmpeg could not be started")
-
-		if self.cancel_event.is_set():
-			removeQuietly(job.part_path)
-			return False, ""
-
-		if exitCode == 0:
-			try:
-				os.replace(job.part_path, job.final_path)
-			except OSError as error:
-				log.error("xTrack: could not move %s to %s: %s", job.part_path, job.final_path, error)
-				removeQuietly(job.part_path)
-				return False, _("the output file could not be written")
-			return True, ""
-
-		log.error(
-			"xTrack: ffmpeg failed for %s (exit code %s): %s",
-			job.source_path, exitCode, " | ".join(line.strip() for line in stderrLines),
+		workingDir = self.output_path
+		libsPath = self.libs_path
+		savedFolderName = OUTPUT_SUBFOLDER_NAME if self.subfolder_checkbox.GetValue() else None
+		self.progress_factory = lambda parent: ConversionProgressDialog(
+			parent, jobs, workingDir,
+			resolveDuration=lambda sourcePath: get_file_duration(libsPath, sourcePath)[0],
+			savedFolderName=savedFolderName,
 		)
-		removeQuietly(job.part_path)
-		return False, summarizeFfmpegError(stderrLines)
-
-	def on_job_started(self, listIndex):
-		self.update_current_file_info(listIndex)
-		self.progress_bar.SetValue(0)
-		self.status_label.SetLabel(_("Starting conversion..."))
-
-	def update_progress(self, progress):
-		self.progress_bar.SetValue(progress)
-		self.status_label.SetLabel(_("Converting: {}%").format(progress))
-
-	def on_success(self, sourcePath):
-		self.progress_bar.SetValue(100)
-		self.status_label.SetLabel(_("Conversion complete!"))
-		tones.beep(1000, 300)
-		ui.message(limitSpokenText(_("Conversion complete for {}").format(os.path.basename(sourcePath))))
-
-	def on_queue_finished(self, failure):
-		self.is_running = False
-		self.is_paused = False
-		self.convert_btn.SetLabel(_("Convert"))
-		self.cancel_btn.Enable(True)
-		if failure:
-			sourcePath, reason = failure
-			self.status_label.SetLabel(_("Conversion failed."))
-			tones.beep(300, 300)
-			ui.message(limitSpokenText(
-				_("Conversion failed for {name}: {reason}").format(name=os.path.basename(sourcePath), reason=reason)
-			))
-			return
-		self.status_label.SetLabel(_("All conversions complete!"))
-		message = _("All conversions complete!")
-		if self.used_subfolder:
-			message += " " + _("Saved in the folder {}").format(OUTPUT_SUBFOLDER_NAME)
-		ui.message(limitSpokenText(message))
+		self.is_closed = True
 		self.EndModal(wx.ID_OK)
 
-	def stop_conversion(self):
-		self.is_closed = True
-		self.cancel_event.set()
-		process = self.ffmpeg_process
-		if not process or process.poll() is not None:
-			return
-		try:
-			if self.is_paused:
-				setProcessSuspended(process, False)
-			process.terminate()
-		except (OSError, AttributeError) as error:
-			log.debugWarning("xTrack: could not stop ffmpeg: %s", error)
-
 	def on_cancel(self, event):
-		self.stop_conversion()
+		self.is_closed = True
 		self.EndModal(wx.ID_CANCEL)
 
 	def on_close(self, event):
-		self.stop_conversion()
+		self.is_closed = True
 		self.EndModal(wx.ID_CANCEL)

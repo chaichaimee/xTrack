@@ -3,13 +3,7 @@
 import os
 import sys
 
-
-def _isRunning64Bit():
-	return sys.maxsize > 2 ** 32
-
-
-def _getRuntimeArchDirName():
-	return "x64" if _isRunning64Bit() else "x86"
+from . import libInstaller
 
 
 def _addDllDirectorySafe(path):
@@ -45,77 +39,66 @@ def _logInfo(message):
 		builtins.print("[overlay_loader] %s" % message)
 
 
-def overlayBinaries():
-	"""
-	Wires up sys.path so the bundled 'libs' folder (recorder_backend.py,
-	pydub) and the architecture-matched subfolder (libs/x64 or libs/x86,
-	which each hold their own copy of numpy and pyaudiowpatch) become
-	importable.
+def _addPackageFolder(folder):
+	"""Puts a downloaded package folder on sys.path and registers the folders its DLLs sit in."""
+	_addSysPathSafe(folder)
+	_addDllDirectorySafe(folder)
+	try:
+		entries = os.listdir(folder)
+	except OSError:
+		return
+	for entry in entries:
+		if entry.endswith(".libs"):
+			_addDllDirectorySafe(os.path.join(folder, entry))
 
-	installTasks.py already deletes whichever architecture folder does NOT
-	match this NVDA process at install time, so only the folder for the
-	architecture actually running remains on disk. This function therefore
-	never copies or deletes files at runtime; it just inserts paths, which
-	keeps this well under NVDA's main-thread execution budget on every
-	startup.
+
+def overlayBinaries(hubDir):
+	"""
+	Wires up sys.path for the recorder.
+
+	The add-on's own 'libs' folder (recorder_backend.py, pydub) is added
+	first. numpy and pyaudiowpatch are not shipped with the add-on: they are
+	downloaded into the shared hub (ChaiChaimee\\bin) by libInstaller, one folder
+	per package, and each folder found there for this Python is added here.
+	This function never copies or deletes files; it only inserts paths, which
+	keeps it well under NVDA's main-thread execution budget on every startup.
+	It runs again after a download finishes.
 
 	IMPORTANT: pyaudiowpatch/__init__.py does an ABSOLUTE import,
 	`import _portaudiowpatch as pa` (not a relative `from . import`), so
 	for that to resolve, the pyaudiowpatch package folder itself
-	(libs/{arch}/pyaudiowpatch) must be inserted into sys.path directly --
-	adding only its parent (libs/{arch}) is not enough, since Python has
-	no way to find a top-level "_portaudiowpatch" module sitting one
-	level deeper than a sys.path entry. add_dll_directory is a separate,
-	unrelated mechanism (it only affects how Windows resolves DLLs that
+	(<hub>\\pyaudiowpatch\\pyaudiowpatch) must be inserted into sys.path
+	directly -- adding only its parent is not enough, since Python has no
+	way to find a top-level "_portaudiowpatch" module sitting one level
+	deeper than a sys.path entry. add_dll_directory is a separate, unrelated
+	mechanism (it only affects how Windows resolves DLLs that
 	_portaudiowpatch.pyd itself depends on); it does not make the .pyd
 	importable, so both steps are required.
 	"""
-	baseDir = os.path.dirname(os.path.abspath(__file__))
-	libsDir = os.path.join(baseDir, "libs")
-
-	if not os.path.isdir(libsDir):
-		_logWarning("libs directory not found at %s, skipping binary load" % libsDir)
-		return
-
-	_addSysPathSafe(libsDir)
-
-	runtimeArch = _getRuntimeArchDirName()
-	archDir = os.path.join(libsDir, runtimeArch)
-
-	if not os.path.isdir(archDir):
-		_logWarning(
-			"Architecture folder '%s' not found under %s. installTasks.py "
-			"may not have run during install, or the add-on package is "
-			"incomplete. numpy/pyaudiowpatch imports will likely fail."
-			% (runtimeArch, libsDir)
-		)
-		return
-
-	# archDir on sys.path makes "import numpy" and "import pyaudiowpatch"
-	# resolve (both are normal packages found one level under a sys.path
-	# entry).
-	_addSysPathSafe(archDir)
-
-	# pyaudiowpatch's own package folder must ALSO be on sys.path directly,
-	# and be a registered DLL directory, so its absolute
-	# "import _portaudiowpatch" (the compiled .pyd living in that same
-	# folder) can resolve along with any DLLs it depends on.
-	pyaudiowpatchPkgDir = os.path.join(archDir, "pyaudiowpatch")
-	if os.path.isdir(pyaudiowpatchPkgDir):
-		_addSysPathSafe(pyaudiowpatchPkgDir)
-		_addDllDirectorySafe(pyaudiowpatchPkgDir)
+	libsDir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "libs")
+	if os.path.isdir(libsDir):
+		_addSysPathSafe(libsDir)
 	else:
-		_logWarning(
-			"pyaudiowpatch package folder not found at %s. Recording via "
-			"WasapiSoundRecorder will not be available." % pyaudiowpatchPkgDir
-		)
+		_logWarning("libs directory not found at %s, recorder_backend.py cannot be imported" % libsDir)
+
+	folders = dict(libInstaller.usablePackageFolders(hubDir))
+	for distribution, module in libInstaller.LIBRARIES:
+		folder = folders.get(distribution)
+		if not folder:
+			_logWarning("%s not found in %s; it is downloaded when missing" % (distribution, hubDir))
+			continue
+		_addPackageFolder(folder)
+
+	pyaudiowpatchFolder = folders.get("pyaudiowpatch")
+	if not pyaudiowpatchFolder:
+		return
+	pyaudiowpatchPkgDir = os.path.join(pyaudiowpatchFolder, "pyaudiowpatch")
+	_addSysPathSafe(pyaudiowpatchPkgDir)
+	_addDllDirectorySafe(pyaudiowpatchPkgDir)
 
 	try:
 		import pyaudiowpatch  # noqa: F401
-		_logInfo("Successfully loaded pyaudiowpatch for %s" % runtimeArch)
+		_logInfo("Successfully loaded pyaudiowpatch from %s" % pyaudiowpatchFolder)
 	except (ImportError, OSError) as e:
 		# A missing or mismatched .pyd/DLL surfaces as ImportError or OSError.
 		_logWarning("pyaudiowpatch import failed: %s" % e)
-
-
-overlayBinaries()

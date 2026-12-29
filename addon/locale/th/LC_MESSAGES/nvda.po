@@ -1,0 +1,4197 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: xTrack 2027.1.0\n"
+"Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
+"POT-Creation-Date: 2026-12-26 14:20+0700\n"
+"PO-Revision-Date: \n"
+"Last-Translator: chaiBot and Malee Yamazaki\n"
+"Language-Team: Thai\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: ChaiBot Addon\n"
+
+#: mp3_mixdown.py:344
+msgid " (not available in this ffmpeg)"
+msgstr "(ไม่มีใน ffmpeg นี้)"
+
+#: splitAudio.py:124
+msgid " {:02d} End Time:"
+msgstr "{:02d} เวลาสิ้นสุด:"
+
+#: Trim.py:613
+msgid " | Fade In: {} to {}"
+msgstr "| เฟดอิน: {} ถึง {}"
+
+#: Trim.py:617
+msgid " | Fade Out: {} to {}"
+msgstr "| เฟดเอาต์: {} ถึง {}"
+
+#: mp3Gain.py:193
+msgid "\"Normal\" Volume (dB):"
+msgstr "ระดับเสียง \"ปกติ\" (dB):"
+
+#: splitAlbumByTracks.py:432
+msgid "&Analyze again"
+msgstr "&วิเคราะห์อีกครั้ง"
+
+#: mp3Gain.py:215
+#: record.py:537
+msgid "&Browse..."
+msgstr "&เรียกดู..."
+
+#: conversionSummary.py:48
+msgid "&Close"
+msgstr "&ปิด"
+
+#: record.py:526
+msgid "&Count-in before recording"
+msgstr "&นับจังหวะก่อนบันทึกเสียง"
+
+#: record.py:532
+msgid "&Destination Folder:"
+msgstr "&โฟลเดอร์ปลายทาง:"
+
+#: merge.py:376
+msgid "&End (mm:ss:ff):"
+msgstr "&สิ้นสุด (นาที:วินาที:เฟรม):"
+
+#: audioExtract.py:151
+msgid "&Extract"
+msgstr "&แยก"
+
+#: audioExtract.py:136
+msgid "&Files:"
+msgstr "&ไฟล์:"
+
+#: record.py:467
+msgid "&Format:"
+msgstr "&รูปแบบ:"
+
+#: update.py:173
+msgid "&Later"
+msgstr "ภายหลัง(&L)"
+
+#: record.py:444
+msgid "&Microphone Device(s) (check none for Automatic; check more than one to record from multiple microphones at once):"
+msgstr "&อุปกรณ์ไมโครโฟน (ไม่เลือกเพื่อใช้ค่าอัตโนมัติ; เลือกมากกว่าหนึ่งเพื่อบันทึกจากหลายไมโครโฟนพร้อมกัน):"
+
+#: record.py:485
+msgid "&Microphone Volume (%):"
+msgstr "&ความดังไมโครโฟน (%):"
+
+#: splitAlbumByTracks.py:409
+msgid "&Minimum silence between tracks (seconds, 0 = automatic):"
+msgstr "&ความเงียบขั้นต่ำระหว่างแทร็ก (วินาที, 0 = อัตโนมัติ):"
+
+#: merge.py:325
+msgid "&Mode:"
+msgstr "&โหมด:"
+
+#: record.py:529
+msgid "&Open folder after recording"
+msgstr "&เปิดโฟลเดอร์หลังบันทึกเสร็จ"
+
+#: conversionSummary.py:45
+msgid "&Open output folder"
+msgstr "&เปิดโฟลเดอร์ผลลัพธ์"
+
+#: splitAlbumByTracks.py:462
+msgid "&Preview 15 seconds"
+msgstr "&ตัวอย่าง 15 วินาที"
+
+#: merge.py:398
+msgid "&Preview Section"
+msgstr "&ตัวอย่างส่วนนี้"
+
+#: splitTrackBySilent.py:265
+msgid "&Preview beginning"
+msgstr "&ดูตัวอย่างจุดเริ่มต้น"
+
+#: splitTrackBySilent.py:255
+msgid "&Remove original track (sent to the Recycle Bin)"
+msgstr "&ลบแทร็กเดิม (ส่งไปยังถังขยะ)"
+
+#: conversionSummary.py:41
+msgid "&Retry failed files"
+msgstr "&ลองไฟล์ที่ล้มเหลวอีกครั้ง"
+
+#: splitAlbumByTracks.py:465
+#: splitTrackBySilent.py:271
+msgid "&Split"
+msgstr "&แยก"
+
+#: merge.py:372
+msgid "&Start (mm:ss:ff):"
+msgstr "&เริ่มต้น (นาที:วินาที:เฟรม):"
+
+#: record.py:486
+msgid "&System Volume (%):"
+msgstr "&ระดับเสียงระบบ (%):"
+
+#: merge.py:338
+msgid "&Update Project"
+msgstr "&อัปเดตโปรเจ็กต์"
+
+#: update.py:171
+msgid "&Update now"
+msgstr "อัปเดตทันที(&U)"
+
+#: audioExtract.py:148
+msgid "&Use for all files"
+msgstr "&ใช้กับทุกไฟล์"
+
+#: ffmpegSupport.py:49
+msgid "(truncated)"
+msgstr "(ถูกตัดทอน)"
+
+#: splitTrackBySilent.py:485
+msgid ", added {head} seconds of silence at the start and {tail} seconds at the end"
+msgstr ", เพิ่มความเงียบ {head} วินาทีที่จุดเริ่มต้นและ {tail} วินาทีที่จุดสิ้นสุด"
+
+#: merge.py:531
+msgid ", fade in {fadeIn} seconds, fade out {fadeOut} seconds"
+msgstr ", เฟดอิน {fadeIn} วินาที, เฟดเอาต์ {fadeOut} วินาที"
+
+#: convertVideo.py:284
+#: convertVideo.py:289
+msgid "..."
+msgstr "..."
+
+#: convertVideo.py:305
+#: convertVideo.py:312
+msgid "?"
+msgstr "?"
+
+#: mp3_mixdown.py:1250
+msgid "A preset named {} already exists. Replace it?"
+msgstr "มีพรีเซ็ตชื่อ {} อยู่แล้ว ต้องการแทนที่หรือไม่"
+
+#: mp3_mixdown.py:1247
+msgid "A preset needs a name."
+msgstr "พรีเซ็ตต้องมีชื่อ"
+
+#: record.py:589
+msgid "AAC Bitrate (kbps):"
+msgstr "บิตเรต AAC (kbps):"
+
+#: convertAudio.py:81
+msgid "AAC Quality:"
+msgstr "คุณภาพ AAC:"
+
+#: merge.py:871
+msgid "Add Folder..."
+msgstr "เพิ่มโฟลเดอร์..."
+
+#: convertMP3toMP4.py:102
+msgid "Add Photo..."
+msgstr "เพิ่มรูปภาพ..."
+
+#: merge.py:870
+msgid "Add Track..."
+msgstr "เพิ่มแทร็ก..."
+
+#: mp3Quality.py:219
+msgid "Add files"
+msgstr "เพิ่มไฟล์"
+
+#: mp3Quality.py:298
+msgid "Add files first"
+msgstr "เพิ่มไฟล์ก่อน"
+
+#: mp3Quality.py:210
+msgid "Add files..."
+msgstr "เพิ่มไฟล์..."
+
+#: mp3Quality.py:226
+msgid "Add folder"
+msgstr "เพิ่มโฟลเดอร์"
+
+#: mp3Quality.py:211
+msgid "Add folder..."
+msgstr "เพิ่มโฟลเดอร์..."
+
+#: merge.py:927
+msgid "Add tracks"
+msgstr "เพิ่มแทร็ก"
+
+#: merge.py:956
+msgid "Added {count} tracks from {folder}"
+msgstr "เพิ่ม {count} แทร็กจาก {folder} แล้ว"
+
+#: merge.py:936
+msgid "Added {} tracks"
+msgstr "เพิ่ม {} แทร็กแล้ว"
+
+#: merge.py:438
+msgid "Additional fade-in duration for the beginning of each track (except the first track)"
+msgstr "ระยะเวลาเฟดอินเพิ่มเติมสำหรับจุดเริ่มต้นของแต่ละแทร็ก (ยกเว้นแทร็กแรก)"
+
+#: mp3_mixdown.py:101
+msgid "Adds punchy low-end weight and bright, clear highs."
+msgstr "เพิ่มน้ำหนักย่านเสียงต่ำที่หนักแน่นและเสียงสูงที่สว่างใสชัดเจน"
+
+#: mp3_mixdown.py:742
+msgid "Adjust Tempo"
+msgstr "ปรับจังหวะความเร็ว"
+
+#: mp3_mixdown.py:786
+msgid "Advanced Parametric Equalizer (3-Band)"
+msgstr "อีควอไลเซอร์พาราเมตริกขั้นสูง (3 แบนด์)"
+
+#: mp3_mixdown.py:860
+#: mp3_mixdown.py:879
+msgid "Advanced Time-Based Panning"
+msgstr "การแพนเสียงตามเวลาขั้นสูง"
+
+#: mp3Gain.py:225
+msgid "Album Analysis"
+msgstr "การวิเคราะห์อัลบั้ม"
+
+#: mp3Gain.py:591
+msgid "Album analysis complete for {count} folder(s)"
+msgstr "วิเคราะห์อัลบั้มสำหรับ {count} โฟลเดอร์เสร็จสิ้นแล้ว"
+
+#: splitAlbumByTracks.py:999
+msgid "Album split into {count} tracks, saved in the folder {folder}"
+msgstr "แยกอัลบั้มออกเป็น {count} แทร็ก บันทึกไว้ในโฟลเดอร์ {folder} แล้ว"
+
+#: mp3_mixdown.py:184
+msgid "Algebraic"
+msgstr "ตามหลักพีชคณิต"
+
+#: mp3_mixdown.py:1275
+msgid "All effects were reset to their defaults"
+msgstr "รีเซ็ตเอฟเฟกต์ทั้งหมดเป็นค่าเริ่มต้นแล้ว"
+
+#: resizeImage.py:782
+msgid "All images processed!"
+msgstr "ประมวลผลรูปภาพทั้งหมดแล้ว!"
+
+#: audioExtract.py:202
+msgid "All tracks"
+msgstr "แทร็กทั้งหมด"
+
+#: merge.py:956
+msgid "All tracks of that folder were already in the list"
+msgstr "แทร็กทั้งหมดของโฟลเดอร์นั้นอยู่ในรายการอยู่แล้ว"
+
+#: mp3_mixdown.py:775
+#: mp3_mixdown.py:829
+msgid "Amount (%):"
+msgstr "จำนวน (%):"
+
+#: mp3_mixdown.py:792
+#: mp3_mixdown.py:795
+msgid "Amount (1-10):"
+msgstr "จำนวน (1-10):"
+
+#: convertVideo.py:522
+msgid "An unfinished conversion of {name} was found ({percent}% done). Do you want to continue it?"
+msgstr "พบการแปลงไฟล์ {name} ที่ยังไม่เสร็จ (เสร็จไป {percent}%) คุณต้องการทำต่อหรือไม่"
+
+#: splitTrackBySilent.py:235
+msgid "Analy&ze again"
+msgstr "วิเคราะห์อีกครั้ง"
+
+#: mp3Gain.py:223
+msgid "Analysis"
+msgstr "การวิเคราะห์"
+
+#: mp3Gain.py:361
+msgid "Analysis cleared"
+msgstr "ล้างการวิเคราะห์แล้ว"
+
+#: splitAlbumByTracks.py:692
+msgid "Analysis failed"
+msgstr "การวิเคราะห์ล้มเหลว"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing the file for silence at the start and end"
+msgstr "กำลังวิเคราะห์ไฟล์เพื่อหาความเงียบที่จุดเริ่มต้นและจุดสิ้นสุด"
+
+#: splitAlbumByTracks.py:565
+msgid "Analyzing the file for silent gaps"
+msgstr "กำลังวิเคราะห์ไฟล์เพื่อหาช่วงความเงียบ"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing {} files for silence at the start and end"
+msgstr "กำลังวิเคราะห์ไฟล์ {} ไฟล์เพื่อหาความเงียบที่จุดเริ่มต้นและจุดสิ้นสุด"
+
+#: splitTrackBySilent.py:380
+msgid "Analyzing {} of {}: {}"
+msgstr "กำลังวิเคราะห์ {0} จาก {1}: {2}"
+
+#: splitAlbumByTracks.py:564
+#: splitTrackBySilent.py:371
+msgid "Analyzing..."
+msgstr "กำลังวิเคราะห์..."
+
+#: mp3Gain.py:557
+msgid "Analyzing: {}"
+msgstr "กำลังวิเคราะห์: {}"
+
+#: record.py:559
+msgid "Appl&y"
+msgstr "นำไปใช้"
+
+#: mp3_mixdown.py:1308
+msgid "Applies a genre-tuned EQ curve for the selected music style."
+msgstr "ใช้เส้นโค้งอีคิวที่ปรับแต่งตามแนวเพลงสำหรับสไตล์ดนตรีที่เลือก"
+
+#: mp3Gain.py:243
+#: mp3_mixdown.py:627
+msgid "Apply"
+msgstr "ใช้งาน"
+
+#: mp3Gain.py:240
+msgid "Apply Album Gain"
+msgstr "ใช้เกนของอัลบั้ม"
+
+#: mp3_mixdown.py:899
+msgid "Apply Compressor"
+msgstr "ใช้คอมเพรสเซอร์"
+
+#: mp3_mixdown.py:920
+msgid "Apply Limiter"
+msgstr "ใช้ลิมิตเตอร์"
+
+#: mp3Gain.py:239
+msgid "Apply Track Gain"
+msgstr "ใช้เกนของแทร็ก"
+
+#: mp3_mixdown.py:183
+msgid "Arctangent (smooth)"
+msgstr "อาร์กแทนต์ (แบบนุ่มนวล)"
+
+#: mp3_mixdown.py:902
+msgid "Attack (ms):"
+msgstr "ระยะเวลาโจมตี (มิลลิวินาที):"
+
+#: record.py:517
+msgid "Au&tomatic microphone level (for quiet microphones)"
+msgstr "ระดับไมโครโฟนอัตโนมัติ (สำหรับไมโครโฟนเสียงเบา)"
+
+#: Trim.py:314
+msgid "Audio"
+msgstr "เสียง"
+
+#: record.py:495
+msgid "Audio &Processing:"
+msgstr "การประมวลผลเสียง (&P):"
+
+#: audioExtract.py:141
+msgid "Audio &track:"
+msgstr "แทร็กเสียง (&T):"
+
+#: record.py:542
+msgid "Audio Backend Status: "
+msgstr "สถานะแบ็กเอนด์เสียง:"
+
+#: Trim.py:430
+msgid "Audio Channels:"
+msgstr "ช่องสัญญาณเสียง:"
+
+#: Trim.py:440
+#: convertVideo.py:237
+msgid "Audio Codec:"
+msgstr "ตัวแปลงสัญญาณเสียง:"
+
+#: mp3_mixdown.py:936
+msgid "Audio Enhancer (crisper sound)"
+msgstr "ตัวเพิ่มประสิทธิภาพเสียง (เสียงคมชัดขึ้น)"
+
+#: mp3_mixdown.py:937
+msgid "Audio Enhancer Intensity"
+msgstr "ความเข้มของตัวเพิ่มประสิทธิภาพเสียง"
+
+#: mp3_mixdown.py:531
+msgid "Audio Files"
+msgstr "ไฟล์เสียง"
+
+#: Trim.py:345
+msgid "Audio Format"
+msgstr "รูปแบบเสียง"
+
+#: Trim.py:353
+msgid "Audio Quality"
+msgstr "คุณภาพเสียง"
+
+#: merge.py:455
+msgid "Audio Quality:"
+msgstr "คุณภาพเสียง:"
+
+#: Trim.py:416
+#: convertVideo.py:220
+msgid "Audio Settings"
+msgstr "การตั้งค่าเสียง"
+
+#: splitAudio.py:327
+msgid "Audio file split into {} tracks"
+msgstr "แยกไฟล์เสียงออกเป็น {} แทร็ก"
+
+#: merge.py:925
+msgid "Audio files"
+msgstr "ไฟล์เสียง"
+
+#: mp3Gain.py:276
+msgid "Audio files (*.mp3;*.wav)|*.mp3;*.wav"
+msgstr "ไฟล์เสียง (*.mp3;*.wav)|*.mp3;*.wav"
+
+#: libInstaller.py:288
+#: libInstaller.py:292
+msgid "Audio libraries could not be downloaded"
+msgstr "ไม่สามารถดาวน์โหลดไลบรารีเสียงได้"
+
+#: libInstaller.py:297
+msgid "Audio libraries ready"
+msgstr "ไลบรารีเสียงพร้อมใช้งานแล้ว"
+
+#: convertMP3toMP4.py:136
+msgid "Auto crop images to 16:9 aspect ratio"
+msgstr "ครอบตัดรูปภาพอัตโนมัติเป็นอัตราส่วน 16:9"
+
+#: mp3_mixdown.py:837
+msgid "Auto-Pan Loop (Circular, Dance Style)"
+msgstr "วนซ้ำการเลื่อนแพนอัตโนมัติ (แบบวงกลม สไตล์แดนซ์)"
+
+#: mp3_mixdown.py:839
+msgid "Auto-Pan Loop Direction"
+msgstr "ทิศทางการวนซ้ำการเลื่อนแพนอัตโนมัติ"
+
+#: mp3_mixdown.py:838
+msgid "Auto-Pan Loop Speed"
+msgstr "ความเร็วการวนซ้ำการเลื่อนแพนอัตโนมัติ"
+
+#: mp3_mixdown.py:208
+msgid "Auto-Pan Loop and Advanced Time-Based Panning are both on; their movements will fight each other."
+msgstr "การวนซ้ำการเลื่อนแพนอัตโนมัติและการเลื่อนแพนตามเวลาขั้นสูงเปิดอยู่ทั้งคู่ การเคลื่อนไหวจะขัดแย้งกัน"
+
+#: record.py:436
+msgid "Automatic (Default)"
+msgstr "อัตโนมัติ (ค่าเริ่มต้น)"
+
+#: record.py:544
+msgid "Available"
+msgstr "พร้อมใช้งาน"
+
+#: mp3Quality.py:100
+#: mp3Quality.py:124
+msgid "Average"
+msgstr "ปานกลาง"
+
+#: convertMP3toMP4.py:124
+msgid "Background Color:"
+msgstr "สีพื้นหลัง:"
+
+#: mp3_mixdown.py:100
+msgid "Bass & Treble Boost"
+msgstr "บูสต์เสียงเบสและเสียงแหลม"
+
+#: mp3_mixdown.py:932
+msgid "Bass Boost (strong sub-bass)"
+msgstr "บูสต์เสียงเบส (ซับเบสหนักแน่น)"
+
+#: mp3_mixdown.py:933
+msgid "Bass Boost Amount"
+msgstr "ระดับบูสต์เสียงเบส"
+
+#: mp3_mixdown.py:934
+msgid "Bass Boost Cutoff"
+msgstr "จุดตัดบูสต์เสียงเบส"
+
+#: mp3_mixdown.py:46
+msgid "Bass Boosted Warmth"
+msgstr "ความอบอุ่นแบบบูสต์เบส"
+
+#: mp3_mixdown.py:783
+msgid "Bass Gain"
+msgstr "เกนเสียงเบส"
+
+#: mp3_mixdown.py:783
+msgid "Bass Gain (dB):"
+msgstr "เกนเสียงเบส (dB):"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Best (No loss)"
+msgstr "ดีที่สุด (ไม่สูญเสียคุณภาพ)"
+
+#: mp3_mixdown.py:190
+msgid "Binaural"
+msgstr "แบบ binaural"
+
+#: mp3_mixdown.py:809
+msgid "Binaural Audio (3D Headphone Simulation)"
+msgstr "เสียงแบบ binaural (จำลองหูฟัง 3 มิติ)"
+
+#: mp3_mixdown.py:810
+msgid "Binaural Width Intensity"
+msgstr "ความเข้มความกว้างของ binaural"
+
+#: mp3_mixdown.py:912
+msgid "Bit Depth (bits):"
+msgstr "ความลึกบิต (บิต):"
+
+#: mp3Quality.py:98
+msgid "Bitrate"
+msgstr "บิตเรต"
+
+#: convertMP3toMP4.py:127
+msgid "Black"
+msgstr "สีดำ"
+
+#: convertMP3toMP4.py:127
+msgid "Blue"
+msgstr "สีน้ำเงิน"
+
+#: mp3_mixdown.py:933
+msgid "Boost (1-12):"
+msgstr "บูสต์ (1-12):"
+
+#: mp3_mixdown.py:173
+msgid "Both"
+msgstr "ทั้งสอง"
+
+#: resizeImage.py:220
+msgid "Bottom (pixels):"
+msgstr "ด้านล่าง (พิกเซล):"
+
+#: mp3_mixdown.py:82
+msgid "Broadcast Standard (EBU R128)"
+msgstr "มาตรฐานการกระจายเสียง (EBU R128)"
+
+#: mp3Gain.py:180
+#: mp3_mixdown.py:534
+msgid "Browse Files..."
+msgstr "เรียกดูไฟล์..."
+
+#: mp3Gain.py:183
+#: mp3_mixdown.py:537
+msgid "Browse Folder..."
+msgstr "เรียกดูโฟลเดอร์..."
+
+#: mp3Quality.py:86
+#: resizeImage.py:167
+msgid "Browse..."
+msgstr "เรียกดู..."
+
+#: splitAlbumByTracks.py:706
+msgid "CUE sheets (*.cue)|*.cue"
+msgstr "ไฟล์ชีต CUE (*.cue)|*.cue"
+
+#: convertAudio.py:292
+#: convertAudio.py:328
+#: merge.py:504
+#: resizeImage.py:466
+#: resizeImage.py:499
+msgid "Calculating..."
+msgstr "กำลังคำนวณ..."
+
+#: Trim.py:496
+#: audioExtract.py:155
+#: conversionProgress.py:77
+#: convertAudio.py:268
+#: convertMP3toMP4.py:154
+#: convertVideo.py:266
+#: merge.py:476
+#: mp3Quality.py:146
+#: resizeImage.py:304
+#: splitAudio.py:99
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#: convertVideo.py:428
+msgid "Cannot read the video size of {}"
+msgstr "ไม่สามารถอ่านขนาดวิดีโอของ {} ได้"
+
+#: mp3_mixdown.py:179
+msgid "Cathedral"
+msgstr "วิหาร"
+
+#: mp3_mixdown.py:999
+msgid "Center"
+msgstr "กึ่งกลาง"
+
+#: mp3Quality.py:106
+msgid "Change channel mode"
+msgstr "เปลี่ยนโหมดช่องสัญญาณ"
+
+#: mp3Quality.py:113
+msgid "Change sample frequency"
+msgstr "เปลี่ยนความถี่แซมเปิล"
+
+#: mp3_mixdown.py:806
+msgid "Channel Tools (mono, stereo, swap sides)"
+msgstr "เครื่องมือช่องสัญญาณ (โมโน, สเตอริโอ, สลับข้าง)"
+
+#: mp3Quality.py:108
+msgid "Channel mode:"
+msgstr "โหมดช่องสัญญาณ:"
+
+#: convertVideo.py:230
+msgid "Channels:"
+msgstr "ช่องสัญญาณ:"
+
+#: mp3Gain.py:230
+msgid "Check"
+msgstr "ทำเครื่องหมาย"
+
+#: record.py:454
+msgid "Check a specific microphone if it is not your system's default recording device, for example when the microphone is on a separate sound card. Check more than one to record from several microphones at the same time; they are mixed together into a single microphone track."
+msgstr "ทำเครื่องหมายที่ไมโครโฟนเฉพาะ หากไม่ใช่ ʻอุปกรณ์บันทึกเสียงเริ่มต้นของระบบคุณ เช่น เมื่อไมโครโฟนอยู่บนการ์ดเสียงแยกต่างหาก ทำเครื่องหมายมากกว่าหนึ่งรายการเพื่อบันทึกจากหลายไมโครโฟนพร้อมกัน ซึ่งจะถูกผสมรวมกันเป็นแทร็กไมโครโฟนเดียว"
+
+#: splitAlbumByTracks.py:645
+msgid "Checking fade outs..."
+msgstr "กำลังตรวจสอบการเฟดเอาต์..."
+
+#: profiles.py:75
+msgid "Choose another name"
+msgstr "เลือกชื่ออื่น"
+
+#: resizeImage.py:514
+msgid "Choose output folder"
+msgstr "เลือกโฟลเดอร์ผลลัพธ์"
+
+#: record.py:463
+msgid "Choose which output device's audio to record, for example when speech and music play through different speakers than the system default."
+msgstr "เลือกเสียงของอุปกรณ์เอาต์พุตใดที่จะบันทึก เช่น เมื่อเสียงพูดและเสียงเพลงเล่นผ่านลำโพงที่ต่างจากค่าเริ่มต้นของระบบ"
+
+#: mp3_mixdown.py:812
+msgid "Chorus"
+msgstr "คอรัส"
+
+#: mp3_mixdown.py:813
+msgid "Chorus Delay"
+msgstr "ดีเลย์คอรัส"
+
+#: mp3_mixdown.py:813
+msgid "Chorus Delay (ms):"
+msgstr "ดีเลย์คอรัส (มิลลิวินาที):"
+
+#: mp3_mixdown.py:58
+msgid "Cinematic Binaural Space"
+msgstr "พื้นที่ binaural แบบภาพยนตร์"
+
+#: mp3_mixdown.py:150
+msgid "Classical"
+msgstr "คลาสสิก"
+
+#: mp3_mixdown.py:41
+msgid "Clean audio export with no added filters."
+msgstr "ส่งออกเสียงใสสะอาดโดยไม่มีการเพิ่มฟิลเตอร์"
+
+#: mp3Gain.py:226
+msgid "Clear Analysis"
+msgstr "ล้างการวิเคราะห์"
+
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold"
+msgstr "เกณฑ์การตรวจจับคลิก"
+
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold (higher finds fewer clicks):"
+msgstr "เกณฑ์การตรวจจับคลิก (ค่าสูงขึ้นจะพบน้อยลง):"
+
+#: mp3_mixdown.py:723
+msgid "Click and Crackle Remover"
+msgstr "ตัวลบเสียงคลิกและเสียงกรอบแกรบ"
+
+#: mp3_mixdown.py:173
+msgid "Clicks and crackle"
+msgstr "เสียงคลิกและเสียงกรอบแกรบ"
+
+#: mp3_mixdown.py:173
+msgid "Clipping (distorted peaks)"
+msgstr "คลิปปิ้ง (ยอดคลื่นผิดเพี้ยน)"
+
+#: mp3Gain.py:254
+#: mp3_mixdown.py:634
+#: splitAlbumByTracks.py:468
+#: splitTrackBySilent.py:274
+msgid "Close"
+msgstr "ปิด"
+
+#: record.py:490
+msgid "Communications"
+msgstr "การสื่อสาร"
+
+#: record.py:499
+msgid "Communications requests Windows voice-processing features such as noise suppression, echo cancellation, and automatic gain control when supported by the operating system and audio driver."
+msgstr "การสื่อสารร้องขอฟีเจอร์ประมวลผลเสียงของ Windows เช่น การลดเสียงรบกวน, การตัดเสียงสะท้อน และการควบคุมความดังอัตโนมัติ เมื่อระบบปฏิบัติการและไดรเวอร์เสียงรองรับ"
+
+#: resizeImage.py:755
+msgid "Completed"
+msgstr "เสร็จสิ้น"
+
+#: mp3_mixdown.py:902
+msgid "Compressor Attack"
+msgstr "เวลาโจมตีของคอมเพรสเซอร์"
+
+#: mp3_mixdown.py:905
+msgid "Compressor Knee"
+msgstr "จุดหักเหของคอมเพรสเซอร์"
+
+#: mp3_mixdown.py:904
+msgid "Compressor Makeup Gain"
+msgstr "อัตราขยายชดเชยคอมเพรสเซอร์"
+
+#: mp3_mixdown.py:901
+msgid "Compressor Ratio"
+msgstr "อัตราส่วนคอมเพรสเซอร์"
+
+#: mp3_mixdown.py:903
+msgid "Compressor Release"
+msgstr "เวลาคลายของคอมเพรสเซอร์"
+
+#: mp3_mixdown.py:900
+msgid "Compressor Threshold"
+msgstr "เกณฑ์ความดังคอมเพรสเซอร์"
+
+#: mp3_mixdown.py:900
+msgid "Compressor Threshold (dB):"
+msgstr "เกณฑ์ความดังคอมเพรสเซอร์ (dB):"
+
+#: mp3Quality.py:100
+msgid "Constant"
+msgstr "ค่าคงที่"
+
+#: mp3_mixdown.py:1382
+msgid "Continue anyway?"
+msgstr "ดำเนินการต่อหรือไม่"
+
+#: convertVideo.py:525
+msgid "Continue conversion"
+msgstr "ดำเนินการแปลงต่อ"
+
+#: convertAudio.py:194
+#: convertVideo.py:193
+msgid "Conversion Settings"
+msgstr "ตั้งค่าการแปลง"
+
+#: conversionProgress.py:270
+msgid "Conversion canceled"
+msgstr "ยกเลิกการแปลงแล้ว"
+
+#: convertMP3toMP4.py:373
+msgid "Conversion complete!"
+msgstr "การแปลงเสร็จสมบูรณ์!"
+
+#: convertMP3toMP4.py:375
+msgid "Conversion complete: {}"
+msgstr "การแปลงเสร็จสมบูรณ์: {}"
+
+#: convertMP3toMP4.py:380
+msgid "Conversion failed."
+msgstr "การแปลงล้มเหลว"
+
+#: convertMP3toMP4.py:382
+msgid "Conversion failed: {}"
+msgstr "การแปลงล้มเหลว: {}"
+
+#: addonCore.py:467
+msgid "Conversion progress"
+msgstr "ความคืบหน้าการแปลง"
+
+#: conversionProgress.py:268
+msgid "Conversion stopped. The finished parts were kept. Convert this file again to continue."
+msgstr "หยุดการแปลงแล้ว ส่วนที่เสร็จสิ้นถูกเก็บไว้ แปลงไฟล์นี้อีกครั้งเพื่อดำเนินการต่อ"
+
+#: convertAudio.py:264
+#: convertMP3toMP4.py:150
+#: convertMP3toMP4.py:367
+#: convertVideo.py:263
+#: mp3Quality.py:143
+msgid "Convert"
+msgstr "แปลง"
+
+#: addonCore.py:252
+#: addonCore.py:431
+#: convertAudio.py:127
+msgid "Convert Audio"
+msgstr "แปลงเสียง"
+
+#: convertAudio.py:138
+msgid "Convert Audio: {} files"
+msgstr "แปลงเสียง: {} ไฟล์"
+
+#: addonCore.py:255
+#: addonCore.py:501
+#: convertMP3toMP4.py:59
+msgid "Convert MP3 to MP4"
+msgstr "แปลง MP3 เป็น MP4"
+
+#: convertMP3toMP4.py:73
+msgid "Convert MP3 to MP4: {}"
+msgstr "แปลง MP3 เป็น MP4: {}"
+
+#: addonCore.py:253
+#: addonCore.py:443
+#: convertVideo.py:105
+msgid "Convert Video"
+msgstr "แปลงวิดีโอ"
+
+#: convertVideo.py:118
+msgid "Convert Video: {} files"
+msgstr "แปลงวิดีโอ: {} ไฟล์"
+
+#: convertVideo.py:254
+msgid "Convert in 5-minute parts so a long conversion can be continued later"
+msgstr "แปลงทีละส่วน 5 นาที เพื่อให้สามารถแปลงไฟล์ยาวต่อได้ในภายหลัง"
+
+#: conversionProgress.py:41
+msgid "Converting"
+msgstr "กำลังแปลง"
+
+#: convertMP3toMP4.py:362
+msgid "Converting: {}%"
+msgstr "กำลังแปลง: {}%"
+
+#: merge.py:447
+msgid "Copy without re-encoding (faster)"
+msgstr "คัดลอกโดยไม่เข้ารหัสใหม่ (เร็วกว่า)"
+
+#: splitAlbumByTracks.py:694
+msgid "Could not analyze the file: {}"
+msgstr "ไม่สามารถวิเคราะห์ไฟล์: {}"
+
+#: mp3Gain.py:431
+#: mp3Gain.py:444
+msgid "Could not analyze {}"
+msgstr "ไม่สามารถวิเคราะห์ {}"
+
+#: mp3Gain.py:470
+msgid "Could not create the destination folder for {}"
+msgstr "ไม่สามารถสร้างโฟลเดอร์ปลายทางสำหรับ {}"
+
+#: update.py:255
+msgid "Could not download the update. Opening the releases page."
+msgstr "ไม่สามารถดาวน์โหลดการอัปเดตได้ กำลังเปิดหน้าเผยแพร่"
+
+#: Trim.py:881
+msgid "Could not play preview: {}"
+msgstr "ไม่สามารถเล่นตัวอย่าง: {}"
+
+#: mp3Gain.py:600
+#: mp3_mixdown.py:506
+msgid "Could not process any of the selected files"
+msgstr "ไม่สามารถประมวลผลไฟล์ที่เลือกใดๆ ได้"
+
+#: image.py:201
+msgid "Could not read image dimensions"
+msgstr "ไม่สามารถอ่านขนาดรูปภาพได้"
+
+#: audioExtract.py:194
+msgid "Could not read this file"
+msgstr "ไม่สามารถอ่านไฟล์นี้ได้"
+
+#: video.py:109
+msgid "Could not read video dimensions"
+msgstr "ไม่สามารถอ่านขนาดวิดีโอได้"
+
+#: mp3Gain.py:505
+msgid "Created {name} at {target:.1f} dB"
+msgstr "สร้าง {name} ที่ {target:.1f} dB แล้ว"
+
+#: mp3_mixdown.py:1646
+msgid "Created {}"
+msgstr "สร้าง {} แล้ว"
+
+#: mp3_mixdown.py:593
+#: mp3_mixdown.py:927
+msgid "Creative"
+msgstr "สร้างสรรค์"
+
+#: resizeImage.py:204
+msgid "Crop Image"
+msgstr "ครอบตัดรูปภาพ"
+
+#: merge.py:426
+msgid "Cross-fade Duration (seconds):"
+msgstr "ระยะเวลาเฟดไขว้ (วินาที):"
+
+#: merge.py:418
+msgid "Cross-fade Settings"
+msgstr "การตั้งค่าเฟดไขว้"
+
+#: merge.py:734
+msgid "Cross-fade requires re-encoding mode"
+msgstr "การไขว้เสียงต้องใช้โหมดการเข้ารหัสใหม่"
+
+#: mp3_mixdown.py:183
+msgid "Cubic"
+msgstr "ลูกบาศก์"
+
+#: convertAudio.py:186
+#: convertVideo.py:180
+msgid "Current File"
+msgstr "ไฟล์ปัจจุบัน"
+
+#: resizeImage.py:282
+msgid "Current file:"
+msgstr "ไฟล์ปัจจุบัน:"
+
+#: mp3_mixdown.py:908
+msgid "Curve:"
+msgstr "เส้นโค้ง:"
+
+#: profiles.py:49
+#: profiles.py:74
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+#: mp3_mixdown.py:555
+msgid "Custom (use effect settings below)"
+msgstr "กำหนดเอง (ใช้การตั้งค่าเอฟเฟกต์ด้านล่าง)"
+
+#: mp3_mixdown.py:1280
+msgid "Custom effect settings were reset"
+msgstr "รีเซ็ตการตั้งค่าเอฟเฟกต์กำหนดเองแล้ว"
+
+#: mp3_mixdown.py:721
+msgid "Cut Everything Below (Hz):"
+msgstr "ตัดทุกอย่างที่ต่ำกว่า (Hz):"
+
+#: mp3_mixdown.py:934
+msgid "Cutoff (Hz):"
+msgstr "จุดตัด (Hz):"
+
+#: mp3_mixdown.py:89
+msgid "Cuts rumble below 80 Hz, lifts vocal presence around 2-4 kHz, gates out background noise between words, and applies a dynamic limiter for clear, consistent speech."
+msgstr "ตัดเสียงทุ้มต่ำกว่า 80 Hz, ยกเสียงพูดช่วง 2-4 kHz, ตัดเสียงรบกวนพื้นหลังระหว่างคำ และใช้ตัวจำกัดไดนามิกเพื่อให้เสียงพูดชัดเจนและสม่ำเสมอ"
+
+#: convertMP3toMP4.py:128
+msgid "Cyan"
+msgstr "ฟ้าอมเขียว"
+
+#: mp3_mixdown.py:123
+msgid "Dance / EDM"
+msgstr "แดนซ์ / อีดีเอ็ม"
+
+#: mp3_mixdown.py:727
+msgid "De-esser (Soften Harsh S Sounds)"
+msgstr "ตัวลดเสียงเสียดแทรก (ทำให้เสียง S ที่รุนแรงนุ่มนวลขึ้น)"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency"
+msgstr "ความถี่ตัวลดเสียงเสียดแทรก"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency (0 low to 100 high):"
+msgstr "ความถี่ตัวลดเสียงเสียดแทรก (0 ต่ำ ถึง 100 สูง):"
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity"
+msgstr "ความเข้มตัวลดเสียงเสียดแทรก"
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity (%):"
+msgstr "ความเข้มตัวลดเสียงเสียดแทรก (%):"
+
+#: record.py:489
+msgid "Default"
+msgstr "ค่าเริ่มต้น"
+
+#: mp3_mixdown.py:821
+msgid "Delay (ms):"
+msgstr "ดีเลย์ (มิลลิวินาที):"
+
+#: mp3_mixdown.py:822
+msgid "Delayed Side:"
+msgstr "ด้านที่หน่วงเวลา:"
+
+#: mp3_mixdown.py:455
+msgid "Delete"
+msgstr "ลบ"
+
+#: mp3_mixdown.py:1265
+msgid "Delete My Preset"
+msgstr "ลบพรีเซ็ตของฉัน"
+
+#: mp3_mixdown.py:1227
+msgid "Delete Preset"
+msgstr "ลบพรีเซ็ต"
+
+#: mp3_mixdown.py:1229
+msgid "Delete Preset (none saved)"
+msgstr "ลบพรีเซ็ต (ไม่มีที่บันทึกไว้)"
+
+#: resizeImage.py:147
+#: resizeImage.py:332
+msgid "Delete Selected Files"
+msgstr "ลบไฟล์ที่เลือก"
+
+#: merge.py:869
+msgid "Delete Track"
+msgstr "ลบแทร็ก"
+
+#: profiles.py:32
+msgid "Delete profile"
+msgstr "ลบโปรไฟล์"
+
+#: mp3_mixdown.py:1265
+msgid "Delete the preset {}?"
+msgstr "ลบพรีเซ็ต {} หรือไม่"
+
+#: mp3_mixdown.py:818
+msgid "Depth (%):"
+msgstr "ความลึก (%):"
+
+#: mp3Gain.py:212
+msgid "Destination Folder"
+msgstr "โฟลเดอร์ปลายทาง"
+
+#: splitAlbumByTracks.py:406
+#: splitTrackBySilent.py:212
+msgid "Detection"
+msgstr "การตรวจจับ"
+
+#: resizeImage.py:273
+msgid "Dimensions"
+msgstr "ขนาด"
+
+#: mp3_mixdown.py:755
+msgid "Direction"
+msgstr "ทิศทาง"
+
+#: mp3_mixdown.py:752
+msgid "Direction:"
+msgstr "ทิศทาง:"
+
+#: mp3Gain.py:598
+#: mp3Gain.py:602
+#: mp3_mixdown.py:503
+msgid "Done"
+msgstr "เสร็จสิ้น"
+
+#: conversionSummary.py:18
+msgid "Done: {name}, saved as {output}"
+msgstr "เสร็จสิ้น: {name}, บันทึกเป็น {output}"
+
+#: libInstaller.py:282
+msgid "Downloading audio libraries"
+msgstr "กำลังดาวน์โหลดไลบรารีเสียง"
+
+#: update.py:244
+msgid "Downloading {name} {version}"
+msgstr "กำลังดาวน์โหลด {name} {version}"
+
+#: mp3_mixdown.py:64
+msgid "Dreamy Chorus & Wide"
+msgstr "ดรีมมี่คอรัสและไวด์"
+
+#: mp3_mixdown.py:909
+msgid "Drive (dB):"
+msgstr "ไดรฟ์ (dB):"
+
+#: mp3_mixdown.py:77
+msgid "Dull, muffled ambience as if heard through a wall or in a tiled room."
+msgstr "บรรยากาศทึบและอื้ออึงราวกับได้ยินผ่านผนังหรือในห้องปูกระเบื้อง"
+
+#: merge.py:429
+msgid "Duration in seconds for cross-fading between tracks. Recommended value is 5 seconds."
+msgstr "ระยะเวลาเป็นวินาทีสำหรับการเฟดไขว้ระหว่างแทร็ก ค่าที่แนะนำคือ 5วินาที"
+
+#: convertVideo.py:183
+msgid "Duration: ..."
+msgstr "ระยะเวลา: ..."
+
+#: convertMP3toMP4.py:92
+#: splitAlbumByTracks.py:402
+#: splitAudio.py:69
+msgid "Duration: Calculating..."
+msgstr "ระยะเวลา: กำลังคำนวณ..."
+
+#: splitAudio.py:145
+msgid "Duration: unknown"
+msgstr "ระยะเวลา: ไม่ทราบ"
+
+#: convertMP3toMP4.py:169
+#: convertVideo.py:305
+#: splitAlbumByTracks.py:576
+#: splitAudio.py:147
+msgid "Duration: {}"
+msgstr "ระยะเวลา: {}"
+
+#: mp3_mixdown.py:891
+msgid "Dynamic Normalizer (even out loud and quiet parts)"
+msgstr "ตัวปรับความดังแบบไดนามิก (ปรับส่วนที่ดังและเบให้สม่ำเสมอ)"
+
+#: mp3_mixdown.py:892
+msgid "Dynamic Normalizer Frame Length"
+msgstr "ความยาวเฟรมตัวปรับความดังแบบไดนามิก"
+
+#: mp3_mixdown.py:893
+msgid "Dynamic Normalizer Maximum Gain"
+msgstr "เกนสูงสุดของตัวปรับความดังแบบไดนามิก"
+
+#: mp3_mixdown.py:592
+msgid "Dynamics"
+msgstr "ไดนามิกส์"
+
+#: mp3_mixdown.py:883
+msgid "Dynamics && Limiter"
+msgstr "ไดนามิกส์ && ลิมิตเตอร์"
+
+#: splitAlbumByTracks.py:413
+msgid "E&xpected number of tracks (0 = not known, used in automatic mode):"
+msgstr "จำนวนแทร็กที่คาดไว้ (0 = ไม่ทราบ, ใช้ในโหมดอัตโนมัติ):"
+
+#: mp3_mixdown.py:825
+msgid "Echo Delay"
+msgstr "ดีเลย์เสียงสะท้อน"
+
+#: mp3_mixdown.py:825
+msgid "Echo Delay (ms):"
+msgstr "ดีเลย์เสียงสะท้อน (มิลลิวินาที):"
+
+#: mp3_mixdown.py:586
+msgid "Effect settings"
+msgstr "การตั้งค่าเอฟเฟกต์"
+
+#: mp3_mixdown.py:584
+msgid "Effect settings (use Ctrl+Tab to change tab):"
+msgstr "การตั้งค่าเอฟเฟกต์ (ใช้ Ctrl+Tab เพื่อเปลี่ยนแท็บ):"
+
+#: mp3_mixdown.py:1295
+msgid "Effect summary"
+msgstr "สรุปเอฟเฟกต์"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix"
+msgstr "การผสมเอฟเฟกต์"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix (% of Chorus, Modulation, Haas, Reverb, Room, Muffled, Frequency Shift):"
+msgstr "การผสมเอฟเฟกต์ (% ของคอรัส, มอดูเลชัน, ฮาส, รีเวิร์บ, รูม, มัฟเฟิล, เฟรเควนซีชิฟต์):"
+
+#: mp3_mixdown.py:216
+msgid "Effects Mix is 0 percent, so Chorus, Modulation, Haas, Reverb and Room effects will not be heard."
+msgstr "การผสมเอฟเฟกต์เป็น 0 เปอร์เซ็นต์ จะทำให้ไม่ได้ยินเอฟเฟกต์คอรัส, มอดูเลชัน, ฮาส, รีเวิร์บ และรูม"
+
+#: mp3_mixdown.py:1383
+msgid "Effects that conflict"
+msgstr "เอฟเฟกต์ที่ขัดแย้งกัน"
+
+#: mp3_mixdown.py:782
+msgid "Enable Bass / Treble Equalization"
+msgstr "เปิดใช้งานการปรับแต่งเสียงทุ้ม/แหลม"
+
+#: merge.py:419
+msgid "Enable Cross-fade between tracks"
+msgstr "เปิดใช้งานการเฟดข้ามระหว่างแทร็ก"
+
+#: Trim.py:365
+msgid "Enable Fade In/Out"
+msgstr "เปิดใช้งานการเฟดอินและเฟดเอาต์"
+
+#: merge.py:445
+msgid "Encoding Method"
+msgstr "วิธีการเข้ารหัส"
+
+#: mp3_mixdown.py:992
+#: mp3_mixdown.py:1064
+msgid "End Second:"
+msgstr "วินาทีสิ้นสุด:"
+
+#: Trim.py:376
+msgid "End Time (100% volume):"
+msgstr "เวลาสิ้นสุด (ระดับเสียง 100%):"
+
+#: Trim.py:194
+msgid "End Time (cut off this much from the end of each file):"
+msgstr "เวลาสิ้นสุด (ตัดส่วนนี้ออกจากตอนท้ายของแต่ละไฟล์):"
+
+#: Trim.py:194
+#: Trim.py:323
+#: Trim.py:391
+msgid "End Time:"
+msgstr "เวลาสิ้นสุด:"
+
+#: Trim.py:730
+msgid "End time cannot be greater than file duration"
+msgstr "เวลาสิ้นสุดต้องไม่มากกว่าความยาวของไฟล์"
+
+#: mp3_mixdown.py:47
+msgid "Enhanced low frequencies with controlled peaks."
+msgstr "เพิ่มความถี่ต่ำโดยควบคุมจุดพีค"
+
+#: mp3_mixdown.py:780
+msgid "Equalization"
+msgstr "การปรับความสมดุลเสียง"
+
+#: mp3_mixdown.py:590
+msgid "Equalizer"
+msgstr "อีควอไลเซอร์"
+
+#: mp3_mixdown.py:555
+msgid "Equalizer (choose a music style)"
+msgstr "อีควอไลเซอร์ (เลือกสไตล์เพลง)"
+
+#: Trim.py:660
+#: resizeImage.py:93
+#: splitAudio.py:179
+msgid "Error"
+msgstr "ข้อผิดพลาด"
+
+#: mp3_mixdown.py:184
+msgid "Error function"
+msgstr "ฟังก์ชันข้อผิดพลาด"
+
+#: video.py:115
+msgid "Error getting video information"
+msgstr "เกิดข้อผิดพลาดในการดึงข้อมูลวิดีโอ"
+
+#: mp3_mixdown.py:888
+msgid "Expander / Compand (Night Mode)"
+msgstr "เอ็กซ์แพนเดอร์ / คอมแพนด์ (โหมดกลางคืน)"
+
+#: mp3_mixdown.py:183
+msgid "Exponential"
+msgstr "เลขชี้กำลัง"
+
+#: addonCore.py:254
+#: addonCore.py:452
+#: audioExtract.py:123
+msgid "Extract Audio"
+msgstr "แยกเสียง"
+
+#: audioExtract.py:258
+msgid "Extracting"
+msgstr "กำลังแยก"
+
+#: convertAudio.py:74
+msgid "FLAC Compression:"
+msgstr "การบีบอัด FLAC:"
+
+#: merge.py:384
+msgid "Fade &in (seconds):"
+msgstr "เฟดอิน (&วินาที):"
+
+#: Trim.py:371
+msgid "Fade In"
+msgstr "เฟดอิน"
+
+#: Trim.py:386
+msgid "Fade Out"
+msgstr "ค่อยๆ เบาเสียงลง"
+
+#: Trim.py:361
+msgid "Fade Settings"
+msgstr "ตั้งค่าการค่อยๆ เบาเสียง"
+
+#: merge.py:389
+msgid "Fade o&ut (seconds):"
+msgstr "ค่อยๆ เบาเสียงลง (&วินาที):"
+
+#: merge.py:435
+msgid "Fade-in for Next Track (seconds):"
+msgstr "ค่อยๆ ดังขึ้นสำหรับแทร็กถัดไป (วินาที):"
+
+#: resizeImage.py:762
+msgid "Failed"
+msgstr "ล้มเหลว"
+
+#: mp3Gain.py:493
+msgid "Failed to apply gain to {name}: {reason}"
+msgstr "ไม่สามารถใช้เกนกับ {name}: {reason}"
+
+#: mp3Gain.py:483
+#: mp3Gain.py:502
+msgid "Failed to apply gain to {}"
+msgstr "ไม่สามารถใช้เกนกับ {}"
+
+#: convertMP3toMP4.py:311
+#: merge.py:1078
+msgid "Failed to create file list"
+msgstr "ไม่สามารถสร้างรายการไฟล์"
+
+#: addonCore.py:545
+msgid "Failed to get image info: {}"
+msgstr "ไม่สามารถรับข้อมูลรูปภาพ: {}"
+
+#: addonCore.py:557
+msgid "Failed to get video info: {}"
+msgstr "ไม่สามารถรับข้อมูลวิดีโอ: {}"
+
+#: addonCore.py:387
+msgid "Failed to open {name} dialog: {error}"
+msgstr "ไม่สามารถเปิดกล่องโต้ตอบ {name}: {error}"
+
+#: mp3_mixdown.py:1506
+msgid "Failed to process {name}: {reason}"
+msgstr "ไม่สามารถประมวลผล {name}: {reason}"
+
+#: mp3_mixdown.py:1496
+#: mp3_mixdown.py:1515
+msgid "Failed to process {}"
+msgstr "ไม่สามารถประมวลผล {}"
+
+#: splitAudio.py:310
+msgid "Failed to split audio file"
+msgstr "ไม่สามารถแยกไฟล์เสียง"
+
+#: splitAlbumByTracks.py:990
+msgid "Failed to split the audio file"
+msgstr "ไม่สามารถแยกไฟล์เสียง"
+
+#: splitTrackBySilent.py:790
+msgid "Failed to trim the audio files"
+msgstr "ไม่สามารถตัดแต่งไฟล์เสียง"
+
+#: resizeImage.py:764
+msgid "Failed: {name} ({reason})"
+msgstr "ล้มเหลว: {name} ({reason})"
+
+#: conversionSummary.py:16
+msgid "Failed: {name}. {reason}"
+msgstr "ล้มเหลว: {name}. {reason}"
+
+#: mp3_mixdown.py:749
+#: mp3_mixdown.py:767
+msgid "Fast Speed"
+msgstr "ความเร็วสูง"
+
+#: mp3_mixdown.py:765
+msgid "Fast Speed (fast-forward)"
+msgstr "ความเร็วสูง (กรอไปข้างหน้า)"
+
+#: mp3_mixdown.py:766
+msgid "Fast Speed ({low}x to {high}x):"
+msgstr "ความเร็วสูง ({low}x ถึง {high}x):"
+
+#: mp3_mixdown.py:753
+msgid "Fast-forward (normal direction)"
+msgstr "กรอไปข้างหน้า (ทิศทางปกติ)"
+
+#: Trim.py:479
+#: convertAudio.py:189
+msgid "File Duration: Calculating..."
+msgstr "ระยะเวลาไฟล์: กำลังคำนวณ..."
+
+#: convertAudio.py:329
+msgid "File Duration: {}"
+msgstr "ระยะเวลาไฟล์: {}"
+
+#: resizeImage.py:274
+msgid "File Size"
+msgstr "ขนาดไฟล์"
+
+#: Trim.py:625
+msgid "File duration: {duration}; Trim period: {period} seconds{fade_info}"
+msgstr "ระยะเวลาไฟล์: {duration}; ช่วงเวลาตัด: {period} วินาที{fade_info}"
+
+#: image.py:197
+#: video.py:105
+msgid "File not found"
+msgstr "ไม่พบไฟล์"
+
+#: merge.py:1033
+msgid "File not found: {}"
+msgstr "ไม่พบไฟล์: {}"
+
+#: mp3_mixdown.py:455
+#: resizeImage.py:332
+msgid "Files"
+msgstr "ไฟล์"
+
+#: convertAudio.py:180
+#: convertVideo.py:174
+msgid "Files to Convert"
+msgstr "ไฟล์ที่จะแปลง"
+
+#: merge.py:349
+#: merge.py:876
+msgid "Files to Merge"
+msgstr "ไฟล์ที่จะรวม"
+
+#: Trim.py:298
+msgid "Files to Trim"
+msgstr "ไฟล์ที่จะตัด"
+
+#: mp3Quality.py:90
+msgid "Files:"
+msgstr "ไฟล์:"
+
+#: resizeImage.py:778
+msgid "Finished with errors"
+msgstr "เสร็จสิ้นโดยมีข้อผิดพลาด"
+
+#: mp3_mixdown.py:177
+msgid "Flanger"
+msgstr "แฟลงเจอร์"
+
+#: mp3_mixdown.py:815
+msgid "Flanger / Phaser / Tremolo / Vibrato"
+msgstr "แฟลงเจอร์ / เฟเซอร์ / เทรโมโล / ไวเบรโต"
+
+#: mp3_mixdown.py:40
+msgid "Flat / Default"
+msgstr "แบบราบ / ค่าเริ่มต้น"
+
+#: mp3_mixdown.py:142
+msgid "Folk / Acoustic"
+msgstr "โฟล์ค / อะคูสติก"
+
+#: resizeImage.py:157
+msgid "For single file only"
+msgstr "สำหรับไฟล์เดียวเท่านั้น"
+
+#: resizeImage.py:258
+msgid "Format:"
+msgstr "รูปแบบ:"
+
+#: mp3_mixdown.py:892
+msgid "Frame Length (ms):"
+msgstr "ความยาวเฟรม (มิลลิวินาที):"
+
+#: convertVideo.py:185
+msgid "Frame rate: ..."
+msgstr "อัตราเฟรม: ..."
+
+#: convertVideo.py:311
+msgid "Frame rate: {}"
+msgstr "อัตราเฟรม: {}"
+
+#: mp3_mixdown.py:940
+msgid "Frequency Shift"
+msgstr "การเลื่อนความถี่"
+
+#: mp3_mixdown.py:939
+msgid "Frequency Shift (robot voice)"
+msgstr "การเลื่อนความถี่ (เสียงหุ่นยนต์)"
+
+#: mp3Quality.py:115
+msgid "Frequency:"
+msgstr "ความถี่:"
+
+#: mp3_mixdown.py:999
+msgid "Full Left"
+msgstr "ซ้ายสุด"
+
+#: mp3_mixdown.py:999
+msgid "Full Right"
+msgstr "ขวาสุด"
+
+#: mp3_mixdown.py:886
+msgid "Gain (dB):"
+msgstr "เกน (dB):"
+
+#: merge.py:358
+msgid "Gap Between Tracks"
+msgstr "ช่องว่างระหว่างแทร็ก"
+
+#: mp3_mixdown.py:718
+msgid "Gate Threshold (dB):"
+msgstr "เกณฑ์เกต (dB):"
+
+#: mp3_mixdown.py:1579
+msgid "Generating preview: {}"
+msgstr "กำลังสร้างตัวอย่าง: {}"
+
+#: mp3_mixdown.py:181
+msgid "Gentle (lower very quiet noise)"
+msgstr "อ่อนโยน (ลดเสียงรบกวนที่เบามากๆ)"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Good"
+msgstr "ดี"
+
+#: convertMP3toMP4.py:128
+msgid "Gray"
+msgstr "สีเทา"
+
+#: convertMP3toMP4.py:127
+msgid "Green"
+msgstr "สีเขียว"
+
+#: mp3_mixdown.py:821
+msgid "Haas Delay"
+msgstr "ดีเลย์ฮาส"
+
+#: mp3_mixdown.py:191
+msgid "Haas Effect"
+msgstr "เอฟเฟกต์ฮาส"
+
+#: mp3_mixdown.py:820
+msgid "Haas Effect (wide stereo without an echo)"
+msgstr "เอฟเฟกต์ฮาส (สเตอริโอกว้างโดยไม่มีเสียงสะท้อน)"
+
+#: mp3_mixdown.py:179
+msgid "Hall"
+msgstr "ฮอลล์"
+
+#: resizeImage.py:188
+msgid "Height (pixels):"
+msgstr "ความสูง (พิกเซล):"
+
+#: mp3_mixdown.py:789
+msgid "High Gain @ 8 kHz (dB):"
+msgstr "เกนย่านความถี่สูง @ 8 กิโลเฮิรตซ์ (dB):"
+
+#: mp3_mixdown.py:128
+msgid "Hip-Hop"
+msgstr "ฮิปฮอป"
+
+#: addonCore.py:238
+msgid "Image Info"
+msgstr "ข้อมูลรูปภาพ"
+
+#: addonCore.py:286
+msgid "Image Info: {info}"
+msgstr "ข้อมูลรูปภาพ: {info}"
+
+#: convertMP3toMP4.py:172
+msgid "Image files (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
+msgstr "ไฟล์รูปภาพ (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
+
+#: resizeImage.py:784
+msgid "Image processing complete! Check the output information list for results."
+msgstr "การประมวลผลรูปภาพเสร็จสมบูรณ์! ตรวจสอบรายการข้อมูลผลลัพธ์เพื่อดูผลลัพธ์"
+
+#: resizeImage.py:780
+msgid "Image processing finished, {count} file(s) failed. Check the output information list for results."
+msgstr "การประมวลผลรูปภาพเสร็จสิ้น, ไม่สำเร็จ {count} ไฟล์ ตรวจสอบรายการข้อมูลผลลัพธ์เพื่อดูผลลัพธ์"
+
+#: mp3_mixdown.py:59
+msgid "Immersive 3D headphone experience with real stereo width and warm reverb."
+msgstr "ประสบการณ์หูฟัง 3 มิติแบบสมจริงพร้อมความกว้างสเตอริโอจริงและเสียงสะท้อนที่อบอุ่น"
+
+#: splitAlbumByTracks.py:434
+msgid "Import &CUE sheet..."
+msgstr "นำเข้าไฟล์ CUE..."
+
+#: merge.py:640
+msgid "In {}, the end must come after the start."
+msgstr "ใน {} จุดสิ้นสุดต้องอยู่หลังจุดเริ่มต้น"
+
+#: resizeImage.py:137
+msgid "Input Files"
+msgstr "ไฟล์อินพุต"
+
+#: mp3_mixdown.py:937
+msgid "Intensity:"
+msgstr "ความเข้ม:"
+
+#: Trim.py:741
+msgid "Invalid fade-in range"
+msgstr "ช่วงเฟดอินไม่ถูกต้อง"
+
+#: Trim.py:745
+msgid "Invalid fade-out range"
+msgstr "ช่วงเฟดเอาต์ไม่ถูกต้อง"
+
+#: convertMP3toMP4.py:184
+msgid "Invalid image file: {}"
+msgstr "ไฟล์รูปภาพไม่ถูกต้อง: {}"
+
+#: convertVideo.py:422
+msgid "Invalid target size"
+msgstr "ขนาดเป้าหมายไม่ถูกต้อง"
+
+#: splitAudio.py:200
+msgid "Invalid time format for track {:02d}"
+msgstr "รูปแบบเวลาไม่ถูกต้องสำหรับแทร็ก {:02d}"
+
+#: Trim.py:711
+#: splitAudio.py:176
+msgid "Invalid time format. Use seconds (e.g., 10), MM:SS (e.g., 1:30), or HH:MM:SS (e.g., 1:30:45)"
+msgstr "รูปแบบเวลาไม่ถูกต้อง ใช้หน่วยเป็นวินาที (เช่น 10), MM:SS (เช่น 1:30) หรือ HH:MM:SS (เช่น 1:30:45)"
+
+#: Trim.py:749
+msgid "Invalid time values"
+msgstr "ค่าเวลาไม่ถูกต้อง"
+
+#: mp3_mixdown.py:135
+msgid "Jazz"
+msgstr "แจ๊ส"
+
+#: mp3Quality.py:108
+msgid "Joint Stereo"
+msgstr "จอยท์สเตอริโอ"
+
+#: mp3Gain.py:202
+msgid "Keep in Same Folder"
+msgstr "เก็บไว้ในโฟลเดอร์เดียวกัน"
+
+#: mp3Gain.py:208
+msgid "Keep the original &file names (save in a Gain subfolder)"
+msgstr "รักษาชื่อ&ไฟล์เดิม (บันทึกในโฟลเดอร์ย่อย Gain)"
+
+#: mp3_mixdown.py:746
+msgid "Keep the original pitch (key)"
+msgstr "คงระดับเสียงเดิม (คีย์)"
+
+#: mp3_mixdown.py:840
+msgid "Keep the singer's voice in the center (only the music moves)"
+msgstr "คงเสียงร้องไว้ตรงกลาง (เฉพาะดนตรีที่เคลื่อนที่)"
+
+#: mp3_mixdown.py:192
+msgid "Keep voice in the center"
+msgstr "คงเสียงร้องไว้ตรงกลาง"
+
+#: mp3_mixdown.py:905
+msgid "Knee Softness (dB, 9 is the default):"
+msgstr "ความนุ่มของเข่า (เดซิเบล ค่าเริ่มต้นคือ 9):"
+
+#: splitAudio.py:211
+msgid "Last track end time cannot exceed file duration"
+msgstr "เวลาสิ้นสุดแทร็กสุดท้ายต้องไม่เกินความยาวของไฟล์"
+
+#: mp3_mixdown.py:178
+msgid "Left"
+msgstr "ซ้าย"
+
+#: resizeImage.py:227
+msgid "Left (pixels):"
+msgstr "ซ้าย (พิกเซล):"
+
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
+msgid "Left to Right"
+msgstr "ซ้ายไปขวา"
+
+#: splitAlbumByTracks.py:419
+#: splitTrackBySilent.py:223
+msgid "Level of complete silence at the e&nd of a track (dB, lower keeps more of a fade out):"
+msgstr "ระดับความเงียบสนิทที่&ท้ายแทร็ก (เดซิเบล ค่าต่ำกว่าจะคงเสียงเฟดเอาต์ไว้มากกว่า):"
+
+#: mp3_mixdown.py:921
+msgid "Limit (dB):"
+msgstr "ขีดจำกัด (เดซิเบล):"
+
+#: mp3_mixdown.py:921
+msgid "Limiter Limit"
+msgstr "ขีดจำกัดของตัวจำกัดเสียง"
+
+#: mp3_mixdown.py:911
+msgid "Lo-fi / Bitcrusher"
+msgstr "โลไฟ / บิตครัชเชอร์"
+
+#: mp3_mixdown.py:912
+msgid "Lo-fi Bit Depth"
+msgstr "ความลึกบิตโลไฟ"
+
+#: mp3_mixdown.py:913
+msgid "Lo-fi Sample Reduction"
+msgstr "การลดอัตราตัวอย่างโลไฟ"
+
+#: mp3_mixdown.py:1221
+msgid "Load Preset"
+msgstr "โหลดค่าปรับแต่ง"
+
+#: mp3_mixdown.py:1223
+msgid "Load Preset (none saved)"
+msgstr "โหลดค่าปรับแต่ง (ยังไม่มีการบันทึก)"
+
+#: merge.py:756
+msgid "Load Project..."
+msgstr "โหลดโปรเจกต์..."
+
+#: merge.py:816
+msgid "Load merge project"
+msgstr "โหลดโปรเจกต์ผสาน"
+
+#: mp3_mixdown.py:1239
+msgid "Loaded preset {}"
+msgstr "โหลดค่าปรับแต่ง {} แล้ว"
+
+#: resizeImage.py:195
+msgid "Lock Aspect Ratio"
+msgstr "ล็อกสัดส่วนภาพ"
+
+#: mp3_mixdown.py:839
+#: mp3_mixdown.py:1068
+msgid "Loop Direction:"
+msgstr "ทิศทางการวนซ้ำ:"
+
+#: convertMP3toMP4.py:115
+msgid "Loop Duration (seconds):"
+msgstr "ระยะเวลาการวนซ้ำ (วินาที):"
+
+#: mp3_mixdown.py:1057
+msgid "Loop Section {}"
+msgstr "วนซ้ำส่วน {}"
+
+#: mp3_mixdown.py:1070
+msgid "Loop Section {} Direction"
+msgstr "ทิศทางวนซ้ำส่วน {}"
+
+#: mp3_mixdown.py:1066
+msgid "Loop Section {} End Second"
+msgstr "วินาทีสิ้นสุดวนซ้ำส่วน {}"
+
+#: mp3_mixdown.py:1080
+msgid "Loop Section {} Speed"
+msgstr "ความเร็ววนซ้ำส่วน {}"
+
+#: mp3_mixdown.py:1062
+msgid "Loop Section {} Start Second"
+msgstr "วินาทีเริ่มต้นวนซ้ำส่วน {}"
+
+#: mp3_mixdown.py:838
+#: mp3_mixdown.py:1073
+msgid "Loop Speed (Hz):"
+msgstr "ความเร็ววนซ้ำ (Hz):"
+
+#: mp3_mixdown.py:844
+msgid "Loop sections change the speed or turn the loop around for a time range. Outside the sections the loop above is used."
+msgstr "ส่วนวนซ้ำจะเปลี่ยนความเร็วหรือกลับทิศทางการวนซ้ำในช่วงเวลาหนึ่ง นอกเหนือจากส่วนเหล่านี้จะใช้การวนซ้ำด้านบน"
+
+#: convertAudio.py:68
+#: convertAudio.py:69
+msgid "Lossless (16-bit PCM)"
+msgstr "ไม่สูญเสียคุณภาพ (16-bit PCM)"
+
+#: convertAudio.py:113
+#: convertAudio.py:114
+msgid "Lossless (ALAC)"
+msgstr "ไม่สูญเสียคุณภาพ (ALAC)"
+
+#: mp3_mixdown.py:794
+msgid "Loudness Contour (smile curve for quiet listening)"
+msgstr "ความดังเส้นโค้ง (สмайล์เคิร์ฟสำหรับการฟังเบาๆ)"
+
+#: mp3_mixdown.py:795
+msgid "Loudness Contour Amount"
+msgstr "ระดับความดังเส้นโค้ง"
+
+#: mp3_mixdown.py:915
+msgid "Loudness Normalization (EBU R128)"
+msgstr "การปรับมาตรฐานความดัง (EBU R128)"
+
+#: mp3_mixdown.py:916
+msgid "Loudness Normalization Target"
+msgstr "เป้าหมายการปรับมาตรฐานความดัง"
+
+#: mp3_mixdown.py:917
+msgid "Loudness Normalization True Peak"
+msgstr "ค่าพีคแท้จริงของการปรับมาตรฐานความดัง"
+
+#: mp3_mixdown.py:1541
+msgid "Loudness of {name}: before {before}, after {after} LUFS"
+msgstr "ความดังของ {name}: ก่อน {before}, หลัง {after} LUFS"
+
+#: mp3_mixdown.py:787
+msgid "Low Gain @ 100 Hz (dB):"
+msgstr "เกนต่ำ @ 100 Hz (dB):"
+
+#: record.py:513
+msgid "Lowers steady background noise picked up between spoken words. Only applies when Audio Processing is set to Default."
+msgstr "ลดเสียงรบกวนพื้นหลังคงที่ที่แทรกระหว่างคำพูด ใช้เมื่อการประมวลผลเสียงถูกตั้งค่าเป็นค่าเริ่มต้นเท่านั้น"
+
+#: convertAudio.py:102
+msgid "M4R Quality:"
+msgstr "คุณภาพ M4R:"
+
+#: addonCore.py:256
+#: addonCore.py:509
+#: mp3Gain.py:111
+msgid "MP3 Gain"
+msgstr "เกน MP3"
+
+#: mp3Gain.py:605
+msgid "MP3 Gain finished: {ok} done, {failed} failed"
+msgstr "เกน MP3 เสร็จสิ้น: สำเร็จ {ok}, ล้มเหลว {failed}"
+
+#: mp3Gain.py:353
+msgid "MP3 Gain is already processing files"
+msgstr "MP3 Gain กําลังประมวลผลไฟล์อยู่แล้ว"
+
+#: mp3Gain.py:607
+msgid "MP3 Gain processing complete"
+msgstr "การประมวลผล MP3 Gain เสร็จสมบูรณ์"
+
+#: mp3Gain.py:135
+#: mp3Gain.py:284
+#: mp3Gain.py:299
+msgid "MP3 Gain: {} files"
+msgstr "MP3 Gain: {} ไฟล์"
+
+#: record.py:472
+#: record.py:587
+msgid "MP3 Quality (kbps):"
+msgstr "คุณภาพ MP3 (kbps):"
+
+#: addonCore.py:257
+#: addonCore.py:516
+#: mp3Quality.py:67
+msgid "MP3 Quality Modifier"
+msgstr "ตัวปรับคุณภาพ MP3"
+
+#: convertAudio.py:60
+#: convertAudio.py:210
+msgid "MP3 Quality:"
+msgstr "คุณภาพ MP3:"
+
+#: mp3Gain.py:178
+msgid "MP3/WAV Files"
+msgstr "ไฟล์ MP3/WAV"
+
+#: mp3_mixdown.py:418
+msgid "MP3/WAV files (*.mp3;*.wav)|*.mp3;*.wav"
+msgstr "ไฟล์ MP3/WAV (*.mp3;*.wav)|*.mp3;*.wav"
+
+#: convertMP3toMP4.py:128
+msgid "Magenta"
+msgstr "สีม่วงแดง"
+
+#: mp3_mixdown.py:904
+msgid "Makeup Gain (dB):"
+msgstr "เกนชดเชย (dB):"
+
+#: mp3_mixdown.py:897
+msgid "Maximum Expansion (times):"
+msgstr "การขยายสูงสุด (เท่า):"
+
+#: mp3_mixdown.py:893
+msgid "Maximum Gain (times):"
+msgstr "เกนสูงสุด (เท่า):"
+
+#: mp3_mixdown.py:1428
+#: mp3_mixdown.py:1532
+msgid "Measuring loudness: {}"
+msgstr "กําลังวัดความดัง: {}"
+
+#: mp3_mixdown.py:179
+msgid "Medium Room"
+msgstr "ห้องขนาดกลาง"
+
+#: addonCore.py:422
+#: merge.py:473
+#: merge.py:1217
+msgid "Merge"
+msgstr "รวมไฟล์"
+
+#: addonCore.py:259
+#: merge.py:280
+msgid "Merge MP3"
+msgstr "รวม MP3"
+
+#: merge.py:1223
+msgid "Merge complete!"
+msgstr "รวมไฟล์เสร็จสมบูรณ์!"
+
+#: merge.py:1230
+msgid "Merge failed."
+msgstr "รวมไฟล์ไม่สำเร็จ"
+
+#: merge.py:1232
+msgid "Merge failed: {}"
+msgstr "รวมไฟล์ไม่สำเร็จ: {}"
+
+#: merge.py:765
+msgid "Merge projects (*.json)|*.json|Text files (*.txt)|*.txt"
+msgstr "โปรเจกต์การรวม (*.json)|*.json|ไฟล์ข้อความ (*.txt)|*.txt"
+
+#: merge.py:817
+msgid "Merge projects (*.json;*.txt)|*.json;*.txt"
+msgstr "รวมโปรเจกต์ (*.json;*.txt)|*.json;*.txt"
+
+#: merge.py:327
+msgid "Merge selected sections of tracks"
+msgstr "รวมส่วนที่เลือกของแทร็ก"
+
+#: merge.py:590
+msgid "Merge selected sections of tracks. Select a track, then set where its section starts and ends."
+msgstr "รวมส่วนที่เลือกของแทร็ก เลือกแทร็ก จากนั้นกำหนดจุดเริ่มต้นและจุดสิ้นสุดของส่วนนั้น"
+
+#: merge.py:1225
+msgid "Merge successful. Saved as: {}"
+msgstr "รวมสำเร็จ บันทึกเป็น: {}"
+
+#: merge.py:327
+#: merge.py:589
+msgid "Merge whole tracks"
+msgstr "รวมแทร็กทั้งหมด"
+
+#: merge.py:592
+msgid "Merge with a fade at each section. Select a track, then set its section and its fade in and fade out."
+msgstr "รวมโดยมีการเฟดในแต่ละส่วน เลือกแทร็ก จากนั้นกำหนดส่วนและระยะเฟดอินกับเฟดเอาต์"
+
+#: merge.py:328
+msgid "Merge with fade at each section"
+msgstr "รวมโดยมีเฟดในแต่ละส่วน"
+
+#: merge.py:328
+msgid "Merge with gap or silence between tracks"
+msgstr "รวมโดยมีช่องว่างหรือความเงียบระหว่างแทร็ก"
+
+#: merge.py:591
+msgid "Merge with silence between tracks. Set how many seconds of silence to leave between the tracks."
+msgstr "รวมโดยมีความเงียบระหว่างแทร็ก กำหนดจำนวนวินาทีของความเงียบที่จะเว้นไว้ระหว่างแทร็ก"
+
+#: merge.py:1209
+msgid "Merging: {}%"
+msgstr "กำลังรวม: {}%"
+
+#: mp3_mixdown.py:160
+msgid "Metal"
+msgstr "เมทัล"
+
+#: record.py:417
+msgid "Microphone Only"
+msgstr "ไมโครโฟนเท่านั้น"
+
+#: record.py:485
+msgid "Microphone Volume"
+msgstr "ระดับเสียงไมโครโฟน"
+
+#: mp3_mixdown.py:788
+msgid "Mid Gain @ 1 kHz (dB):"
+msgstr "เกนกลางที่ 1 กิโลเฮิรตซ์ (dB):"
+
+#: addonCore.py:258
+#: addonCore.py:524
+#: mp3_mixdown.py:258
+msgid "Mixdown"
+msgstr "มิกซ์ดาวน์"
+
+#: mp3_mixdown.py:510
+msgid "Mixdown finished: {ok} done, {failed} failed"
+msgstr "มิกซ์ดาวน์เสร็จสิ้น: สำเร็จ {ok}, ล้มเหลว {failed}"
+
+#: mp3_mixdown.py:460
+#: mp3_mixdown.py:1558
+#: mp3_mixdown.py:1611
+msgid "Mixdown is already processing files"
+msgstr "มิกซ์ดาวน์กำลังประมวลผลไฟล์อยู่แล้ว"
+
+#: mp3_mixdown.py:512
+msgid "Mixdown processing complete"
+msgstr "การประมวลผลมิกซ์ดาวน์เสร็จสมบูรณ์"
+
+#: mp3_mixdown.py:287
+#: mp3_mixdown.py:426
+#: mp3_mixdown.py:441
+#: mp3_mixdown.py:472
+msgid "Mixdown: {} files"
+msgstr "มิกซ์ดาวน์: {} ไฟล์"
+
+#: merge.py:330
+msgid "Mode"
+msgstr "โหมด"
+
+#: mp3Quality.py:100
+msgid "Mode:"
+msgstr "โหมด:"
+
+#: mp3Gain.py:238
+msgid "Modify Gain"
+msgstr "ปรับระดับเสียง"
+
+#: mp3_mixdown.py:818
+msgid "Modulation Depth"
+msgstr "ความลึกของการมอดูเลต"
+
+#: mp3_mixdown.py:817
+msgid "Modulation Rate"
+msgstr "อัตราการมอดูเลต"
+
+#: mp3Quality.py:105
+msgid "Modus"
+msgstr "โหมด"
+
+#: mp3Quality.py:108
+#: mp3Quality.py:126
+msgid "Mono"
+msgstr "โมโน"
+
+#: mp3_mixdown.py:176
+msgid "Mono to Stereo (same sound in both ears)"
+msgstr "โมโนเป็นสเตอริโอ (เสียงเหมือนกันทั้งสองข้าง)"
+
+#: mp3_mixdown.py:210
+msgid "More than one speed effect is on; together they change the speed {factor:.2f} times."
+msgstr "มีเอฟเฟกต์ความเร็วมากกว่าหนึ่งรายการเปิดอยู่ ร่วมกันจะเปลี่ยนความเร็ว {factor:.2f} เท่า"
+
+#: merge.py:868
+msgid "Move Down"
+msgstr "ย้ายลง"
+
+#: merge.py:867
+msgid "Move Up"
+msgstr "ย้ายขึ้น"
+
+#: merge.py:978
+msgid "Moved down to position {}"
+msgstr "ย้ายลงไปที่ตำแหน่ง {}"
+
+#: merge.py:968
+msgid "Moved up to position {}"
+msgstr "ย้ายขึ้นไปที่ตำแหน่ง {}"
+
+#: mp3_mixdown.py:832
+msgid "Muffle Cutoff"
+msgstr "ความถี่ตัดเสียงทึบ"
+
+#: mp3_mixdown.py:832
+msgid "Muffle Cutoff (Hz):"
+msgstr "ความถี่ตัดเสียงทึบ (เฮิรตซ์):"
+
+#: mp3_mixdown.py:76
+#: mp3_mixdown.py:831
+msgid "Muffled Room (Pub / Bathroom)"
+msgstr "ห้องเสียงทึบ (ผับ / ห้องน้ำ)"
+
+#: mp3_mixdown.py:827
+msgid "Multi-Room Reverb"
+msgstr "รีเวิร์สหลายห้อง"
+
+#: convertAudio.py:250
+#: mp3Quality.py:127
+msgid "Music"
+msgstr "เพลง"
+
+#: mp3_mixdown.py:94
+msgid "Music Master"
+msgstr "เสียงเพลงหลัก"
+
+#: mp3_mixdown.py:564
+msgid "Music Style"
+msgstr "สไตล์เพลง"
+
+#: mp3_mixdown.py:562
+msgid "Music Style:"
+msgstr "สไตล์เพลง:"
+
+#: mp3_mixdown.py:1242
+msgid "Name for this preset:"
+msgstr "ชื่อสำหรับพรีเซ็ตนี้:"
+
+#: mp3_mixdown.py:181
+msgid "Night Mode (quiet parts up, loud parts down)"
+msgstr "โหมดกลางคืน (เร่งเสียงส่วนเบา ลดเสียงส่วนดัง)"
+
+#: mp3_mixdown.py:175
+msgid "Nightcore (faster and higher)"
+msgstr "ไนท์คอร์ (เร็วและสูงขึ้น)"
+
+#: mp3_mixdown.py:773
+msgid "Nightcore / Slowed (pitch follows speed)"
+msgstr "ไนท์คอร์ / สโลว์ด (ระดับเสียงเปลี่ยนตามความเร็ว)"
+
+#: mp3_mixdown.py:775
+msgid "Nightcore Amount"
+msgstr "ระดับไนท์คอร์"
+
+#: mp3_mixdown.py:771
+msgid "Nightcore and Slowed"
+msgstr "ไนท์คอร์และสโลว์ด"
+
+#: mp3Gain.py:301
+#: mp3_mixdown.py:443
+msgid "No MP3 or WAV files found in the selected folder."
+msgstr "ไม่พบไฟล์ MP3 หรือ WAV ในโฟลเดอร์ที่เลือก"
+
+#: audioExtract.py:196
+msgid "No audio"
+msgstr "ไม่มีเสียง"
+
+#: merge.py:952
+msgid "No audio files were found in that folder."
+msgstr "ไม่พบไฟล์เสียงในโฟลเดอร์นั้น"
+
+#: mp3_mixdown.py:1290
+msgid "No effects are switched on."
+msgstr "ไม่มีเอฟเฟกต์ใดเปิดใช้งานอยู่"
+
+#: record.py:366
+msgid "No file saved"
+msgstr "ไม่ได้บันทึกไฟล์"
+
+#: image.py:228
+#: video.py:142
+msgid "No files selected"
+msgstr "ไม่ได้เลือกไฟล์ใดๆ"
+
+#: mp3Quality.py:250
+msgid "No new files found"
+msgstr "ไม่พบไฟล์ใหม่"
+
+#: splitTrackBySilent.py:471
+msgid "No silence to trim was found with these settings."
+msgstr "ไม่พบช่วงเงียบที่ต้องตัดด้วยการตั้งค่าเหล่านี้"
+
+#: splitAlbumByTracks.py:747
+msgid "No silent gaps found"
+msgstr "ไม่พบช่วงเงียบ"
+
+#: splitAlbumByTracks.py:748
+msgid "No silent gaps were found in this file. Try a higher silence level, or set the minimum silence to 0.5."
+msgstr "ไม่พบช่วงเงียบในไฟล์นี้ ลองเพิ่มระดับความเงียบ หรือตั้งค่าความเงียบขั้นต่ำเป็น 0.5"
+
+#: splitTrackBySilent.py:610
+msgid "No track has silence to trim."
+msgstr "ไม่มีแทร็กที่มีช่วงเงียบให้ตัด"
+
+#: merge.py:936
+msgid "No track was added"
+msgstr "ไม่ได้เพิ่มแทร็ก"
+
+#: splitAlbumByTracks.py:726
+msgid "No usable tracks were found in this CUE sheet for this file."
+msgstr "ไม่พบแทร็กที่ใช้งานได้ในไฟล์ CUE นี้สำหรับไฟล์นี้"
+
+#: mp3_mixdown.py:588
+msgid "Noise"
+msgstr "เสียงรบกวน"
+
+#: mp3_mixdown.py:715
+msgid "Noise Floor Level"
+msgstr "ระดับเสียงรบกวนพื้นหลัง"
+
+#: mp3_mixdown.py:715
+msgid "Noise Floor Level (dB):"
+msgstr "ระดับเสียงรบกวนพื้นหลัง (dB):"
+
+#: mp3_mixdown.py:717
+msgid "Noise Gate (Cut Background Noise Between Words)"
+msgstr "นอยส์เกต (ตัดเสียงรบกวนพื้นหลังระหว่างคำพูด)"
+
+#: mp3_mixdown.py:718
+msgid "Noise Gate Threshold"
+msgstr "เกณฑ์นอยส์เกต"
+
+#: mp3_mixdown.py:204
+msgid "Noise Gate and Expander both lower quiet sounds, so they may cut them twice."
+msgstr "เกate เสียงรบกวนและตัวขยายช่วงสัญญาณต่างลดเสียงเบา ทั้งคุมจึงอาจตัดเสียงซ้ำสองครั้ง"
+
+#: mp3_mixdown.py:712
+msgid "Noise Reduction"
+msgstr "การลดเสียงรบกวน"
+
+#: mp3_mixdown.py:714
+msgid "Noise Reduction / Suppression (ANR)"
+msgstr "การลด / ตัดเสียงรบกวน (ANR)"
+
+#: convertMP3toMP4.py:127
+#: convertMP3toMP4.py:131
+#: convertMP3toMP4.py:292
+msgid "None"
+msgstr "ไม่มี"
+
+#: Trim.py:1018
+msgid "None of the selected files can be trimmed with these settings."
+msgstr "ไม่สามารถตัดแต่งไฟล์ที่เลือกได้ด้วยการตั้งค่าเหล่านี้"
+
+#: merge.py:834
+msgid "None of the tracks of this project could be found."
+msgstr "ไม่พบแทร็กใด ๆ ของโปรเจกต์นี้"
+
+#: resizeImage.py:249
+#: resizeImage.py:251
+#: resizeImage.py:540
+#: resizeImage.py:541
+msgid "Normal"
+msgstr "ปกติ"
+
+#: mp3_mixdown.py:83
+msgid "Normalizes loudness to the international streaming/broadcast standard (-16 LUFS, -1.5 dBTP true peak) so exports sound consistent on YouTube and podcast platforms."
+msgstr "ปรับระดับความดังให้ตรงตามมาตรฐานการสตรีม/ออกอากาศสากล (-16 LUFS, -1.5 dBTP true peak) เพื่อให้เสียงที่ส่งออกมีความสม่ำเสมอพอกันบน YouTube และแพลตฟอร์มพอดแคสต์"
+
+#: record.py:546
+msgid "Not available - check libs/recorder_backend.py"
+msgstr "ไม่พร้อมใช้งาน - โปรดตรวจสอบ libs/recorder_backend.py"
+
+#: Trim.py:451
+msgid "Note: Video trimming preserves original quality by default. No re-encoding is performed."
+msgstr "หมายเหตุ: การตัดแต่งวิดีโอจะรักษาคุณภาพดั้งเดิมไว้โดยค่าเริ่มต้น โดยไม่มีการเข้ารหัสใหม่"
+
+#: record.py:583
+msgid "Note: WAV format uses uncompressed audio"
+msgstr "หมายเหตุ: รูปแบบ WAV ใช้เสียงแบบไม่บีบอัด"
+
+#: convertAudio.py:236
+msgid "Note: You can now convert files to the same format (e.g., MP3 to MP3) to change quality, volume, or sample rate."
+msgstr "หมายเหตุ: ตอนนี้คุณสามารถแปลงไฟล์เป็นรูปแบบเดิมได้แล้ว (เช่น MP3 เป็น MP3) เพื่อเปลี่ยนคุณภาพ ความดัง หรืออัตราตัวอย่าง"
+
+#: Trim.py:725
+msgid "Nothing is left of this file after applying the common start and end time."
+msgstr "ไม่เหลือข้อมูลใด ๆ ในไฟล์นี้หลังจากใช้เวลาเริ่มต้นและสิ้นสุดร่วมกัน"
+
+#: mp3_mixdown.py:851
+msgid "Number of Loop Sections"
+msgstr "จำนวนส่วนที่วนซ้ำ"
+
+#: mp3_mixdown.py:848
+msgid "Number of Loop Sections (0 = one steady loop):"
+msgstr "จำนวนส่วนที่วนซ้ำ (0 = วนซ้ำต่อเนื่องหนึ่งรอบ):"
+
+#: mp3_mixdown.py:868
+msgid "Number of Sections"
+msgstr "จำนวนส่วน"
+
+#: mp3_mixdown.py:865
+msgid "Number of Sections:"
+msgstr "จำนวนส่วน:"
+
+#: splitAudio.py:75
+msgid "Number of tracks:"
+msgstr "จำนวนแทร็ก:"
+
+#: convertAudio.py:88
+msgid "OGG Quality:"
+msgstr "คุณภาพ OGG:"
+
+#: convertVideo.py:533
+msgid "Only the unfinished conversions will run now. Convert the other files again afterwards."
+msgstr "เฉพาะการแปลงที่ยังไม่เสร็จจะทำงานต่อในตอนนี้ โปรดแปลงไฟล์อื่น ๆ อีกครั้งภายหลัง"
+
+#: profiles.py:92
+msgid "Only your own profiles can be deleted"
+msgstr "ลบได้เฉพาะโปรไฟล์ของคุณเองเท่านั้น"
+
+#: convertAudio.py:95
+msgid "Opus Quality:"
+msgstr "คุณภาพ Opus:"
+
+#: convertMP3toMP4.py:128
+msgid "Orange"
+msgstr "สีส้ม"
+
+#: convertAudio.py:17
+msgid "Original audio (no re-encoding)"
+msgstr "เสียงเดิม (ไม่มีการเข้ารหัสใหม่)"
+
+#: resizeImage.py:154
+msgid "Output Filename Pattern:"
+msgstr "รูปแบบชื่อไฟล์ขาออก:"
+
+#: Trim.py:461
+#: merge.py:411
+msgid "Output Filename:"
+msgstr "ชื่อไฟล์ขาออก:"
+
+#: convertAudio.py:198
+#: convertVideo.py:196
+msgid "Output Format:"
+msgstr "รูปแบบขาออก:"
+
+#: resizeImage.py:270
+msgid "Output Information"
+msgstr "ข้อมูลขาออก"
+
+#: resizeImage.py:272
+msgid "Output Name"
+msgstr "ชื่อขาออก"
+
+#: Trim.py:461
+msgid "Output Names (automatic):"
+msgstr "ชื่อขาออก (อัตโนมัติ):"
+
+#: Trim.py:313
+msgid "Output Type"
+msgstr "ชนิดขาออก"
+
+#: resizeImage.py:163
+msgid "Output folder:"
+msgstr "โฟลเดอร์ขาออก:"
+
+#: merge.py:420
+msgid "Overlap the end of each track with the beginning of the next: the first track fades out while the next one plays"
+msgstr "ให้ท้ายแต่ละแทراكคาบเกี่ยวกับจุดเริ่มต้นของแทร็กถัดไป: แทร็กแรกจะค่อย ๆ เบาลงในขณะที่แทร็กถัดไปเล่น"
+
+#: mp3_mixdown.py:1010
+msgid "Pan Amount (%):"
+msgstr "ระดับการแพน (%):"
+
+#: mp3_mixdown.py:996
+msgid "Pan Direction:"
+msgstr "ทิศทางการแพน:"
+
+#: mp3_mixdown.py:212
+msgid "Panning sections are counted on the timeline after speed, rewind or silence trimming, not on the original file."
+msgstr "ส่วนการแพนจะนับบนไทม์ไลน์หลังจากการปรับความเร็ว การกรอ หรือการตัดความเงียบ ไม่ใช่บนไฟล์ต้นฉบับ"
+
+#: mp3_mixdown.py:789
+msgid "Parametric EQ High Gain"
+msgstr "เกนย่านความถี่สูงของอีควอไลเซอร์พารามิเตอร์"
+
+#: mp3_mixdown.py:787
+msgid "Parametric EQ Low Gain"
+msgstr "เกนย่านความถี่ต่ำของอีควอไลเซอร์พารามิเตอร์"
+
+#: mp3_mixdown.py:788
+msgid "Parametric EQ Mid Gain"
+msgstr "เกนย่านความถี่กลางของอีควอไลเซอร์พารามิเตอร์"
+
+#: conversionProgress.py:74
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:235
+#: convertMP3toMP4.py:317
+#: merge.py:1004
+#: merge.py:1085
+msgid "Pause"
+msgstr "พักชั่วคราว"
+
+#: conversionProgress.py:243
+#: convertMP3toMP4.py:228
+msgid "Pause is not available for this conversion"
+msgstr "ไม่สามารถหยุดชั่วคราวสำหรับการแปลงนี้ได้"
+
+#: merge.py:997
+msgid "Pause is not available for this merge"
+msgstr "ไม่สามารถหยุดชั่วคราวสำหรับการรวมนี้ได้"
+
+#: conversionProgress.py:234
+msgid "Pause is not available right now"
+msgstr "การพักชั่วคราวไม่สามารถใช้งานได้ในขณะนี้"
+
+#: conversionProgress.py:247
+msgid "Paused"
+msgstr "พักชั่วคราวแล้ว"
+
+#: convertMP3toMP4.py:233
+#: merge.py:1002
+msgid "Paused."
+msgstr "หยุดชั่วคราวแล้ว"
+
+#: mp3_mixdown.py:896
+msgid "Peak Level (%):"
+msgstr "ระดับสูงสุด (%):"
+
+#: mp3_mixdown.py:177
+msgid "Phaser"
+msgstr "เฟเเซอร์"
+
+#: convertMP3toMP4.py:97
+msgid "Photo List"
+msgstr "รายการรูปภาพ"
+
+#: Trim.py:883
+msgid "Playing a {} second preview"
+msgstr "กำลังเล่นตัวอย่างความยาว {} วินาที"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the beginning of the track"
+msgstr "กำลังเล่นช่วงต้นของแทร็ก"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the end of the track"
+msgstr "กำลังเล่นช่วงท้ายของแทร็ก"
+
+#: merge.py:720
+msgid "Playing the section"
+msgstr "กำลังเล่นส่วนนี้"
+
+#: splitAlbumByTracks.py:857
+msgid "Playing {seconds} seconds of track {number}"
+msgstr "กำลังเล่น {seconds} วินาทีของแทร็ก {number}"
+
+#: mp3_mixdown.py:1604
+msgid "Playing {}-second preview"
+msgstr "กำลังเล่นตัวอย่างความยาว {}-วินาที"
+
+#: mp3_mixdown.py:1602
+msgid "Playing {}-second preview of the original"
+msgstr "กำลังเล่นตัวอย่างต้นฉบับความยาว {}-วินาที"
+
+#: mp3_mixdown.py:71
+msgid "Plays audio backward at an increased tempo."
+msgstr "เล่นเสียงย้อนกลับด้วยจังหวะที่เร็วขึ้น"
+
+#: mp3Gain.py:372
+msgid "Please choose a destination folder, or turn on Keep in Same Folder."
+msgstr "โปรดเลือกโฟลเดอร์ปลายทาง หรือเปิดใช้งานเก็บไว้ในโฟลเดอร์เดิม"
+
+#: merge.py:1019
+msgid "Please enter an output filename."
+msgstr "โปรดป้อนชื่อไฟล์ขาออก"
+
+#: resizeImage.py:645
+msgid "Please enter an output folder"
+msgstr "โปรดป้อนโฟลเดอร์ขาออก"
+
+#: record.py:651
+msgid "Please enter the full path of the destination folder."
+msgstr "โปรดป้อนเส้นทางเต็มของโฟลเดอร์ปลายทาง"
+
+#: splitAudio.py:195
+msgid "Please fill in all time entries"
+msgstr "โปรดกรอกข้อมูลเวลาให้ครบทุกช่อง"
+
+#: mp3Gain.py:356
+msgid "Please select MP3 or WAV files first, using the Browse button."
+msgstr "โปรดเลือกไฟล์ MP3 หรือ WAV ก่อนโดยใช้ปุ่มเรียกดู"
+
+#: addonCore.py:496
+msgid "Please select an MP3 file first."
+msgstr "โปรดเลือกไฟล์ MP3 ก่อน"
+
+#: addonCore.py:528
+msgid "Please select an audio file first"
+msgstr "โปรดเลือกไฟล์เสียงก่อน"
+
+#: addonCore.py:408
+msgid "Please select an audio or video file first"
+msgstr "โปรดเลือกไฟล์เสียงหรือวิดีโอก่อน"
+
+#: addonCore.py:417
+msgid "Please select at least 2 MP3 files first."
+msgstr "กรุณาเลือกไฟล์ MP3 อย่างน้อย 2 ไฟล์ก่อน"
+
+#: merge.py:1015
+msgid "Please select at least 2 files"
+msgstr "กรุณาเลือกอย่างน้อย 2 ไฟล์"
+
+#: mp3_mixdown.py:1555
+#: mp3_mixdown.py:1608
+msgid "Please select at least one MP3 or WAV file first."
+msgstr "กรุณาเลือกไฟล์ MP3 หรือ WAV อย่างน้อย 1 ไฟล์ก่อน"
+
+#: convertMP3toMP4.py:293
+msgid "Please select at least one photo or choose a background color."
+msgstr "กรุณาเลือกรูปภาพอย่างน้อยหนึ่งรูปหรือเลือกสีพื้นหลัง"
+
+#: addonCore.py:426
+msgid "Please select audio or video files first."
+msgstr "กรุณาเลือกไฟล์เสียงหรือวิดีโอก่อน"
+
+#: addonCore.py:487
+#: addonCore.py:537
+msgid "Please select image files first."
+msgstr "กรุณาเลือกไฟล์รูปภาพก่อน"
+
+#: addonCore.py:435
+#: addonCore.py:447
+#: addonCore.py:549
+msgid "Please select video files first."
+msgstr "กรุณาเลือกไฟล์วิดีโอก่อน"
+
+#: merge.py:653
+msgid "Please wait until the current work is finished."
+msgstr "กรุณารอจนกว่าการทำงานปัจจุบันจะเสร็จสิ้น"
+
+#: merge.py:761
+#: merge.py:803
+#: merge.py:813
+msgid "Please wait until the merge is finished."
+msgstr "กรุณารอจนกว่าการรวมจะเสร็จสิ้น"
+
+#: mp3_mixdown.py:88
+msgid "Podcast Clarity"
+msgstr "ความชัดเจนของพอดแคสต์"
+
+#: mp3_mixdown.py:113
+msgid "Pop"
+msgstr "ป๊อป"
+
+#: Trim.py:849
+#: merge.py:686
+#: splitAlbumByTracks.py:820
+#: splitTrackBySilent.py:561
+msgid "Preparing preview..."
+msgstr "กำลังเตรียมตัวอย่าง..."
+
+#: mp3_mixdown.py:553
+#: mp3_mixdown.py:557
+msgid "Preset"
+msgstr "ค่าตั้งล่วงหน้า"
+
+#: mp3_mixdown.py:576
+msgid "Preset &Actions"
+msgstr "ค่าตั้งล่วงหน้าและ&การกระทำ"
+
+#: mp3_mixdown.py:1232
+msgid "Preset Actions"
+msgstr "การกระทำค่าตั้งล่วงหน้า"
+
+#: mp3_mixdown.py:1259
+msgid "Preset {} could not be written to disk and is only kept until this window closes"
+msgstr "ไม่สามารถบันทึกค่าตั้งล่วงหน้า {} ลงในดิสก์ได้ และจะเก็บไว้จนกว่าหน้าต่างนี้จะปิดลงเท่านั้น"
+
+#: mp3_mixdown.py:1271
+msgid "Preset {} deleted"
+msgstr "ลบค่าตั้งล่วงหน้า {} แล้ว"
+
+#: mp3_mixdown.py:1257
+msgid "Preset {} saved"
+msgstr "บันทึกค่าตั้งล่วงหน้า {}แล้ว"
+
+#: mp3_mixdown.py:621
+msgid "Preview"
+msgstr "ดูตัวอย่าง"
+
+#: splitTrackBySilent.py:268
+msgid "Preview &ending"
+msgstr "ตัวอย่าง&ตอนท้าย"
+
+#: Trim.py:484
+msgid "Preview (end {} seconds)"
+msgstr "ตัวอย่าง (สิ้นสุดใน {}วินาที)"
+
+#: Trim.py:481
+msgid "Preview (first {} seconds)"
+msgstr "ตัวอย่าง ({} วินาทีแรก)"
+
+#: mp3_mixdown.py:624
+msgid "Preview Original (A/B)"
+msgstr "ตัวอย่างต้นฉบับ (A/B)"
+
+#: mp3_mixdown.py:1599
+msgid "Preview created but could not be opened automatically"
+msgstr "สร้างตัวอย่างแล้วแต่ไม่สามารถเปิดโดยอัตโนมัติได้"
+
+#: Trim.py:888
+msgid "Preview failed"
+msgstr "การสร้างตัวอย่างล้มเหลว"
+
+#: Trim.py:890
+#: merge.py:712
+#: splitAlbumByTracks.py:842
+#: splitTrackBySilent.py:583
+msgid "Preview failed: {}"
+msgstr "การสร้างตัวอย่างล้มเหลว: {}"
+
+#: mp3_mixdown.py:616
+msgid "Preview length"
+msgstr "ความยาวตัวอย่าง"
+
+#: mp3_mixdown.py:613
+msgid "Preview length (seconds):"
+msgstr "ความยาวตัวอย่าง (วินาที):"
+
+#: mp3_mixdown.py:611
+msgid "Preview start"
+msgstr "เริ่มตัวอย่าง"
+
+#: mp3_mixdown.py:608
+msgid "Preview start (seconds):"
+msgstr "จุดเริ่มต้นตัวอย่าง (วินาที):"
+
+#: resizeImage.py:757
+msgid "Processed: {} - New size: {}, Dimensions: {} x {}"
+msgstr "ประมวลผลแล้ว: {} - ขนาดใหม่: {}, ขนาดมิติ: {} x {}"
+
+#: splitAlbumByTracks.py:936
+#: splitAudio.py:244
+msgid "Processing track {} of {}"
+msgstr "กำลังประมวลผลแทร็กที่ {} จาก {}"
+
+#: splitTrackBySilent.py:694
+msgid "Processing {} of {}: {}"
+msgstr "กำลังประมวลผล {} จาก {}: {}"
+
+#: resizeImage.py:749
+msgid "Processing..."
+msgstr "กำลังประมวลผล..."
+
+#: mp3Gain.py:413
+#: mp3_mixdown.py:1486
+#: mp3_mixdown.py:1636
+#: resizeImage.py:748
+msgid "Processing: {}"
+msgstr "กำลังประมวลผล: {}"
+
+#: profiles.py:97
+msgid "Profile deleted"
+msgstr "ลบโปรไฟล์แล้ว"
+
+#: profiles.py:70
+msgid "Profile name:"
+msgstr "ชื่อโปรไฟล์:"
+
+#: profiles.py:84
+msgid "Profile saved"
+msgstr "บันทึกโปรไฟล์แล้ว"
+
+#: profiles.py:25
+msgid "Profile:"
+msgstr "โปรไฟล์:"
+
+#: conversionProgress.py:205
+msgid "Progress: {}%"
+msgstr "ความคืบหน้า: {}%"
+
+#: merge.py:335
+msgid "Project &Actions"
+msgstr "โครงการและการดำ&เนินการ"
+
+#: merge.py:754
+msgid "Project Actions"
+msgstr "การดำเนินการโครงการ"
+
+#: merge.py:772
+msgid "Project saved as {}"
+msgstr "บันทึกโปรเจกต์เป็น {} แล้ว"
+
+#: merge.py:1013
+msgid "Project updated"
+msgstr "อัปเดตโปรเจกต์แล้ว"
+
+#: merge.py:856
+msgid "Project {name} loaded: {count} tracks"
+msgstr "โหลดโปรเจกต์ {name} แล้ว: {count} แทร็ก"
+
+#: merge.py:809
+msgid "Project {} updated"
+msgstr "อัปเดตโปรเจกต์ {} แล้ว"
+
+#: convertMP3toMP4.py:128
+msgid "Purple"
+msgstr "สีม่วง"
+
+#: convertAudio.py:67
+#: convertAudio.py:112
+#: resizeImage.py:247
+msgid "Quality:"
+msgstr "คุณภาพ:"
+
+#: mp3_mixdown.py:184
+msgid "Quintic"
+msgstr "ควินติก"
+
+#: mp3_mixdown.py:155
+msgid "R&B / Soul"
+msgstr "อาร์แอนด์บี / โซล"
+
+#: mp3_mixdown.py:186
+msgid "Radio"
+msgstr "วิทยุ"
+
+#: record.py:519
+msgid "Raises the volume of a quiet or inexpensive microphone while you speak, so the recording is clear and loud enough. A microphone that is already loud is left unchanged. Only applies when Audio Processing is set to Default."
+msgstr "เพิ่มระดับเสียงของไมโครโฟนที่เบาหรือราคาประหยัดขณะที่คุณพูด เพื่อให้การบันทึกเสียงมีความคมชัดและดังพอ ไมโครโฟนที่ดังอยู่แล้วจะไม่ถูกเปลี่ยนแปลง ใช้ได้เฉพาะเมื่อตั้งค่าการประมวลผลเสียงเป็นค่าเริ่มต้น"
+
+#: mp3_mixdown.py:817
+msgid "Rate (Hz):"
+msgstr "อัตรา (เฮิรตซ์):"
+
+#: mp3Quality.py:103
+msgid "Rate (kbps):"
+msgstr "อัตรา (กิโลบิตต่อวินาที):"
+
+#: mp3_mixdown.py:901
+msgid "Ratio (to 1):"
+msgstr "อัตราส่วน (ต่อ 1):"
+
+#: merge.py:446
+msgid "Re-encode with quality (slower)"
+msgstr "เข้ารหัสซ้ำด้วยคุณภาพ (ช้าลง)"
+
+#: mp3_mixdown.py:1231
+msgid "Read Effect Summary"
+msgstr "อ่านสรุปเอฟเฟกต์"
+
+#: convertVideo.py:122
+msgid "Reading file information..."
+msgstr "กำลังอ่านข้อมูลไฟล์..."
+
+#: audioExtract.py:192
+msgid "Reading tracks"
+msgstr "กำลังอ่านแทร็ก"
+
+#: mp3_mixdown.py:1592
+#: resizeImage.py:295
+#: resizeImage.py:467
+#: resizeImage.py:676
+msgid "Ready"
+msgstr "พร้อม"
+
+#: addonCore.py:267
+#: addonCore.py:572
+#: record.py:398
+msgid "Record Settings"
+msgstr "การตั้งค่าการบันทึก"
+
+#: addonCore.py:606
+msgid "Record Settings..."
+msgstr "การตั้งค่าการบันทึก..."
+
+#: record.py:641
+msgid "Record settings applied"
+msgstr "ใช้การตั้งค่าการบันทึกแล้ว"
+
+#: addonCore.py:570
+#: record.py:643
+msgid "Record settings could not be saved"
+msgstr "ไม่สามารถบันทึกการตั้งค่าการบันทึกได้"
+
+#: addonCore.py:568
+msgid "Record settings saved"
+msgstr "บันทึกการตั้งค่าการบันทึกแล้ว"
+
+#: record.py:422
+msgid "Recording &Mode:"
+msgstr "&โหมดการบันทึก:"
+
+#: record.py:200
+msgid "Recording could not continue after the pause. What was recorded so far is being saved."
+msgstr "ไม่สามารถบันทึกต่อได้หลังจากหยุดชั่วคราว กำลังบันทึกสิ่งที่มีการบันทึกไว้จนถึงตอนนี้"
+
+#: record.py:175
+msgid "Recording could not start: {}"
+msgstr "ไม่สามารถเริ่มการบันทึก: {}"
+
+#: record.py:215
+msgid "Recording error: {}"
+msgstr "ข้อผิดพลาดในการบันทึก: {}"
+
+#: convertMP3toMP4.py:127
+msgid "Red"
+msgstr "สีแดง"
+
+#: record.py:511
+msgid "Reduce background &noise (Noise gate)"
+msgstr "ลดเสียงรบกวนพื้นหลัง (&นอยส์เกต)"
+
+#: record.py:505
+msgid "Reduce low-frequency noise (&High-pass filter)"
+msgstr "ลดเสียงรบกวนความถี่ต่ำ (&ไฮพาสฟิลเตอร์)"
+
+#: mp3_mixdown.py:903
+msgid "Release (ms):"
+msgstr "เวลาปล่อย (มิลลิวินาที):"
+
+#: convertMP3toMP4.py:106
+msgid "Remove Photo"
+msgstr "ลบรูปภาพ"
+
+#: splitTrackBySilent.py:619
+msgid "Remove original track"
+msgstr "ลบแทร็กเดิม"
+
+#: mp3_mixdown.py:724
+msgid "Remove:"
+msgstr "ลบ:"
+
+#: merge.py:918
+msgid "Removed {name}. {count} tracks left."
+msgstr "ลบ {name} แล้ว เหลือ {count} แทร็ก"
+
+#: mp3_mixdown.py:474
+msgid "Removed {} file(s) from the list"
+msgstr "ลบไฟล์ {} ไฟล์ออกจากรายการแล้ว"
+
+#: merge.py:920
+msgid "Removed {}. The list is empty."
+msgstr "ลบ {} แล้ว รายการว่างเปล่า"
+
+#: mp3_mixdown.py:53
+msgid "Removes background hiss and boosts vocal presence."
+msgstr "ลดเสียงซ่าพื้นหลังและเพิ่มความโดดเด่นของเสียงร้อง"
+
+#: record.py:507
+msgid "Removes low-frequency rumble, such as fan or handling noise, from the microphone. Only applies when Audio Processing is set to Default."
+msgstr "ลดเสียงทุ้มความถี่ต่ำ เช่น เสียงพัดลมหรือเสียงสัมผัสไมโครโฟน ใช้ได้เฉพาะเมื่อการประมวลผลเสียงถูกตั้งค่าเป็นค่าเริ่มต้น"
+
+#: mp3_mixdown.py:923
+msgid "Report loudness before and after (LUFS) when applying"
+msgstr "รายงานความดังก่อนและหลัง (LUFS) เมื่อใช้"
+
+#: mp3_mixdown.py:1230
+msgid "Reset All Effects"
+msgstr "รีเซ็ตเอฟเฟกต์ทั้งหมด"
+
+#: mp3_mixdown.py:630
+msgid "Reset Custom Effect"
+msgstr "รีเซ็ตเอฟเฟกต์กำหนดเอง"
+
+#: addonCore.py:264
+#: addonCore.py:492
+#: resizeImage.py:51
+msgid "Resize Image"
+msgstr "ปรับขนาดรูปภาพ"
+
+#: resizeImage.py:344
+msgid "Resize Image is already processing files"
+msgstr "ปรับขนาดรูปภาพกำลังประมวลผลไฟล์อยู่แล้ว"
+
+#: resizeImage.py:67
+#: resizeImage.py:360
+msgid "Resize Image: {} files"
+msgstr "ปรับขนาดรูปภาพ: {} ไฟล์"
+
+#: resizeImage.py:175
+msgid "Resize Settings"
+msgstr "การตั้งค่าการปรับขนาด"
+
+#: convertVideo.py:184
+msgid "Resolution: ..."
+msgstr "ความละเอียด: ..."
+
+#: convertVideo.py:310
+msgid "Resolution: unknown"
+msgstr "ความละเอียด: ไม่ทราบ"
+
+#: convertVideo.py:310
+msgid "Resolution: {}x{}"
+msgstr "ความละเอียด: {}x{}"
+
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:232
+#: merge.py:1001
+msgid "Resume"
+msgstr "ทำต่อ"
+
+#: conversionProgress.py:247
+msgid "Resumed"
+msgstr "ทำต่อแล้ว"
+
+#: convertMP3toMP4.py:236
+#: merge.py:1005
+msgid "Resuming..."
+msgstr "กำลังกลับมาเล่นต่อ..."
+
+#: mp3_mixdown.py:824
+msgid "Reverb / Echo"
+msgstr "รีเวิร์บ / เสียงสะท้อน"
+
+#: mp3_mixdown.py:206
+msgid "Reverb / Echo and Multi-Room Reverb are both on and will pile up."
+msgstr "รีเวิร์บ / เสียงสะท้อน และรีเวิร์บหลายห้องเปิดอยู่ทั้งคู่และจะซ้อนทับกัน"
+
+#: mp3_mixdown.py:70
+msgid "Reversed & Accelerated"
+msgstr "ย้อนกลับและเร่งความเร็ว"
+
+#: mp3_mixdown.py:753
+#: mp3_mixdown.py:763
+msgid "Rewind (backwards)"
+msgstr "กรอถอยหลัง"
+
+#: mp3_mixdown.py:1470
+msgid "Rewind is limited to files up to {minutes} minutes: {name}"
+msgstr "การกรอถอยหลังจำกัดเฉพาะไฟล์ที่มีความยาวไม่เกิน {minutes} นาที: {name}"
+
+#: mp3_mixdown.py:178
+msgid "Right"
+msgstr "ขวา"
+
+#: resizeImage.py:234
+msgid "Right (pixels):"
+msgstr "ขวา (พิกเซล):"
+
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
+msgid "Right to Left"
+msgstr "ขวาไปซ้าย"
+
+#: mp3_mixdown.py:118
+msgid "Rock"
+msgstr "ร็อก"
+
+#: mp3_mixdown.py:829
+msgid "Room Reverb Amount"
+msgstr "ปริมาณรีเวิร์บห้อง"
+
+#: mp3_mixdown.py:828
+msgid "Room:"
+msgstr "ห้อง:"
+
+#: mp3_mixdown.py:721
+msgid "Rumble Cutoff"
+msgstr "จุดตัดเสียงทุ้ม"
+
+#: mp3_mixdown.py:720
+msgid "Rumble Filter (Cut Low Rumble)"
+msgstr "ตัวกรองเสียงทุ้ม (ตัดเสียงทุ้มต่ำ)"
+
+#: mp3_mixdown.py:913
+msgid "Sample Rate Reduction (times):"
+msgstr "ลดอัตราตัวอย่าง (เท่า):"
+
+#: Trim.py:420
+#: convertAudio.py:218
+#: convertVideo.py:223
+msgid "Sample Rate:"
+msgstr "อัตราตัวอย่าง:"
+
+#: mp3Quality.py:112
+msgid "Sample frequency"
+msgstr "ความถี่แซมเปิล"
+
+#: mp3_mixdown.py:1224
+msgid "Save Current Settings..."
+msgstr "บันทึกการตั้งค่าปัจจุบัน..."
+
+#: mp3_mixdown.py:1242
+#: mp3_mixdown.py:1251
+msgid "Save My Preset"
+msgstr "บันทึกค่าพรีเซ็ตของฉัน"
+
+#: merge.py:755
+msgid "Save Project..."
+msgstr "บันทึกโปรเจกต์..."
+
+#: convertAudio.py:257
+#: convertVideo.py:248
+#: mp3Quality.py:139
+msgid "Save converted files in a separate subfolder"
+msgstr "บันทึกไฟล์ที่แปลงแล้วในโฟลเดอร์ย่อยแยกต่างหาก"
+
+#: merge.py:764
+msgid "Save merge project"
+msgstr "บันทึกโปรเจกต์การรวม"
+
+#: profiles.py:70
+msgid "Save profile"
+msgstr "บันทึกโปรไฟล์"
+
+#: profiles.py:29
+msgid "Save profile..."
+msgstr "บันทึกโปรไฟล์..."
+
+#: merge.py:806
+msgid "Save the project first, or load one."
+msgstr "กรุณาบันทึกโปรเจกต์ก่อน หรือโหลดโปรเจกต์ขึ้นมา"
+
+#: Trim.py:470
+msgid "Save trimmed files in a separate subfolder"
+msgstr "บันทึกไฟล์ที่ตัดแต่งในโฟลเดอร์ย่อยแยกต่างหาก"
+
+#: splitTrackBySilent.py:806
+msgid "Saved in the folder {} next to the originals"
+msgstr "บันทึกในโฟลเดอร์ {} ถัดจากไฟล์ต้นฉบับ"
+
+#: record.py:364
+msgid "Saved to: {}"
+msgstr "บันทึกไปยัง: {}"
+
+#: merge.py:378
+msgid "Section end, minutes seconds hundredths"
+msgstr "สิ้นสุดส่วน, นาที วินาที เสี้ยววินาที"
+
+#: merge.py:387
+msgid "Section fade in"
+msgstr "เฟดอินส่วน"
+
+#: merge.py:392
+msgid "Section fade out"
+msgstr "เฟดเอาต์ส่วน"
+
+#: merge.py:369
+msgid "Section of the Selected Track"
+msgstr "ส่วนของแทร็กที่เลือก"
+
+#: merge.py:374
+msgid "Section start, minutes seconds hundredths"
+msgstr "เริ่มต้นส่วน, นาที วินาที เสี้ยววินาที"
+
+#: mp3_mixdown.py:985
+msgid "Section {}"
+msgstr "ส่วน {}"
+
+#: mp3_mixdown.py:994
+msgid "Section {} End Second"
+msgstr "ส่วน {} สิ้นสุดวินาทีที่"
+
+#: mp3_mixdown.py:1013
+msgid "Section {} Pan Amount"
+msgstr "ส่วน {} ปริมาณการแพน"
+
+#: mp3_mixdown.py:1002
+msgid "Section {} Pan Direction"
+msgstr "ส่วน {} ทิศทางการแพน"
+
+#: mp3_mixdown.py:990
+msgid "Section {} Start Second"
+msgstr "ส่วน {} เริ่มต้นวินาทีที่"
+
+#: record.py:627
+msgid "Select Destination Folder"
+msgstr "เลือกโฟลเดอร์ปลายทาง"
+
+#: mp3_mixdown.py:419
+msgid "Select MP3 or WAV files"
+msgstr "เลือกไฟล์ MP3 หรือ WAV"
+
+#: mp3Gain.py:277
+msgid "Select MP3/WAV files"
+msgstr "เลือกไฟล์ MP3/WAV"
+
+#: splitAlbumByTracks.py:704
+msgid "Select a CUE sheet"
+msgstr "เลือกชีท CUE"
+
+#: mp3Gain.py:215
+msgid "Select a directory"
+msgstr "เลือกไดเรกทอรี"
+
+#: mp3_mixdown.py:430
+msgid "Select a folder containing MP3 or WAV files"
+msgstr "เลือกโฟลเดอร์ที่มีไฟล์ MP3 หรือ WAV"
+
+#: mp3Gain.py:288
+msgid "Select a folder containing MP3/WAV files"
+msgstr "เลือกโฟลเดอร์ที่มีไฟล์ MP3/WAV"
+
+#: merge.py:945
+msgid "Select a folder with audio files"
+msgstr "เลือกโฟลเดอร์ที่มีไฟล์เสียง"
+
+#: merge.py:650
+#: splitAlbumByTracks.py:802
+#: splitTrackBySilent.py:534
+msgid "Select a track in the list first."
+msgstr "กรุณาเลือกแทร็กในรายการก่อน"
+
+#: convertMP3toMP4.py:173
+msgid "Select photos"
+msgstr "เลือกรูปภาพ"
+
+#: Trim.py:298
+#: splitAlbumByTracks.py:399
+#: splitAudio.py:66
+msgid "Selected File"
+msgstr "ไฟล์ที่เลือก"
+
+#: convertMP3toMP4.py:89
+msgid "Selected MP3 File"
+msgstr "ไฟล์ MP3 ที่เลือก"
+
+#: resizeImage.py:139
+msgid "Selected files:"
+msgstr "ไฟล์ที่เลือก:"
+
+#: audioExtract.py:230
+msgid "Set for {count} of {total} files"
+msgstr "กำหนดสำหรับ {count} จาก {total} ไฟล์"
+
+#: mp3_mixdown.py:200
+msgid "Several loudness normalizers are on together ({names}); they work against each other."
+msgstr "มีตัวปรับระดับความดังเสียงหลายตัวเปิดใช้งานพร้อมกัน ({names}) ซึ่งจะทำงานขัดแย้งกัน"
+
+#: splitTrackBySilent.py:217
+msgid "Sh&ortest silence to trim (seconds):"
+msgstr "ความเงียบที่สั้นที่สุดที่จะตัด (วินาที):"
+
+#: mp3_mixdown.py:940
+msgid "Shift (Hz):"
+msgstr "การเลื่อน (Hz):"
+
+#: splitAlbumByTracks.py:428
+msgid "Shortest &track (seconds):"
+msgstr "แทร็กสั้นที่สุด (&t) (วินาที):"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove"
+msgstr "ช่องว่างที่สั้นที่สุดที่จะลบออก"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove (seconds):"
+msgstr "ช่องว่างที่สั้นที่สุดที่จะลบออก (วินาที):"
+
+#: splitAlbumByTracks.py:425
+#: splitTrackBySilent.py:230
+msgid "Silence &after each track (seconds, 0 = none):"
+msgstr "ความเงียบ&หลังจากแต่ละแทร็ก (วินาที, 0 = ไม่มี):"
+
+#: splitAlbumByTracks.py:422
+#: splitTrackBySilent.py:226
+msgid "Silence &before each track (seconds, 0 = none):"
+msgstr "ความเงียบ&ก่อนแต่ละแทร็ก (วินาที, 0 = ไม่มี):"
+
+#: splitAlbumByTracks.py:416
+#: splitTrackBySilent.py:220
+msgid "Silence &level (dB, higher finds quieter gaps less):"
+msgstr "ระดับความเ&งียบ (dB, ค่าสูงขึ้นจะตรวจจับช่องว่างเงียบได้น้อยลง):"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level"
+msgstr "ระดับความเงียบ"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level (dB):"
+msgstr "ระดับความเงียบ (dB):"
+
+#: mp3_mixdown.py:731
+msgid "Silence Trimmer"
+msgstr "เครื่องมือตัดความเงียบ"
+
+#: splitAlbumByTracks.py:925
+msgid "Silence around tracks is not supported for {} files; the tracks are cut without it."
+msgstr "ไม่รองรับการจัดการความเงียบรอบแทร็กสำหรับไฟล์ {}; จะทำการตัดแทร็กโดยไม่มีการจัดการความเงียบ"
+
+#: merge.py:363
+msgid "Silence between tracks"
+msgstr "ความเงียบระหว่างแทร็ก"
+
+#: merge.py:360
+msgid "Silence between tracks (seconds):"
+msgstr "ความเงียบระหว่างแทร็ก (วินาที):"
+
+#: mp3_mixdown.py:184
+msgid "Sine"
+msgstr "ไซน์"
+
+#: convertVideo.py:186
+msgid "Size: ..."
+msgstr "ขนาด: ..."
+
+#: convertVideo.py:312
+msgid "Size: {}"
+msgstr "ขนาด: {}"
+
+#: resizeImage.py:665
+msgid "Skipped"
+msgstr "ข้ามแล้ว"
+
+#: resizeImage.py:668
+msgid "Skipped {count} file(s): unsupported or unreadable image format"
+msgstr "ข้าม {count} ไฟล์: รูปแบบภาพไม่รองรับหรือไม่สามารถอ่านได้"
+
+#: mp3_mixdown.py:175
+msgid "Slowed (slower and lower)"
+msgstr "ช้าลง (ช้าลงและเสียงต่ำลง)"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Small"
+msgstr "เล็ก"
+
+#: mp3_mixdown.py:179
+msgid "Small Room"
+msgstr "ห้องเล็ก"
+
+#: convertAudio.py:251
+#: mp3Quality.py:128
+msgid "Small for mobile"
+msgstr "ขนาดเล็กสำหรับมือถือ"
+
+#: mp3_mixdown.py:907
+msgid "Soft Clipper / Saturation (warmth)"
+msgstr "ซอฟต์คลิปเปอร์ / ความอิ่มตัว (ความอบอุ่น)"
+
+#: mp3_mixdown.py:909
+msgid "Soft Clipper Drive"
+msgstr "ไดรฟ์ซอฟต์คลิปเปอร์"
+
+#: mp3_mixdown.py:591
+msgid "Spatial and Panning"
+msgstr "มิติและการแพนเสียง"
+
+#: mp3_mixdown.py:803
+msgid "Spatial, Modulation && Panning"
+msgstr "มิติ, การมอดูเลต && การแพนเสียง"
+
+#: convertAudio.py:249
+#: mp3Quality.py:126
+msgid "Speech"
+msgstr "เสียงพูด"
+
+#: mp3_mixdown.py:895
+msgid "Speech Normalizer (even out speech)"
+msgstr "ตัวปรับเสียงพูดให้เท่ากัน (เกลี่ยเสียงพูดให้สม่ำเสมอ)"
+
+#: mp3_mixdown.py:897
+msgid "Speech Normalizer Expansion"
+msgstr "การขยายของตัวปรับเสียงพูดให้เท่ากัน"
+
+#: mp3_mixdown.py:896
+msgid "Speech Normalizer Peak"
+msgstr "พีคของตัวปรับเสียงพูดให้เท่ากัน"
+
+#: splitAudio.py:96
+msgid "Split"
+msgstr "แยก"
+
+#: addonCore.py:262
+#: addonCore.py:398
+#: splitAlbumByTracks.py:358
+msgid "Split Album By Tracks"
+msgstr "แยกอัลบั้มตามแทร็ก"
+
+#: splitAlbumByTracks.py:381
+msgid "Split Album By Tracks: {}"
+msgstr "แยกอัลบั้มตามแทร็ก: {}"
+
+#: addonCore.py:261
+#: addonCore.py:533
+msgid "Split Audio"
+msgstr "แยกเสียง"
+
+#: splitAudio.py:35
+msgid "Split Audio File"
+msgstr "แยกไฟล์เสียง"
+
+#: splitAudio.py:51
+msgid "Split Audio: {}"
+msgstr "แยกเสียง: {}"
+
+#: splitAudio.py:73
+msgid "Split Settings"
+msgstr "ตั้งค่าการแยก"
+
+#: addonCore.py:263
+#: addonCore.py:404
+#: splitTrackBySilent.py:166
+msgid "Split Track by Silent"
+msgstr "แยกแทร็กตามความเงียบ"
+
+#: splitTrackBySilent.py:192
+msgid "Split Track by Silent: {}"
+msgstr "แยกแทร็กตามความเงียบ: {}"
+
+#: splitTrackBySilent.py:194
+msgid "Split Track by Silent: {} files"
+msgstr "แยกแทร็กตามความเงียบ: {} ไฟล์"
+
+#: splitAlbumByTracks.py:998
+#: splitAudio.py:326
+msgid "Split complete! {} tracks created"
+msgstr "แยกเสร็จสมบูรณ์! สร้าง {} แทร็กแล้ว"
+
+#: splitAlbumByTracks.py:988
+#: splitAudio.py:308
+#: splitTrackBySilent.py:788
+msgid "Split failed!"
+msgstr "การแยกไม่สำเร็จ!"
+
+#: splitAlbumByTracks.py:994
+#: splitAudio.py:321
+msgid "Split finished with errors"
+msgstr "การแยกเสร็จสิ้นโดยมีข้อผิดพลาด"
+
+#: resizeImage.py:300
+msgid "Start"
+msgstr "เริ่ม"
+
+#: mp3_mixdown.py:988
+#: mp3_mixdown.py:1060
+msgid "Start Second:"
+msgstr "เริ่มครั้งที่สอง:"
+
+#: Trim.py:388
+msgid "Start Time (100% volume):"
+msgstr "เวลาเริ่มต้น (ระดับเสียง 100%):"
+
+#: Trim.py:192
+msgid "Start Time (cut off this much from the beginning of each file):"
+msgstr "เวลาเริ่มต้น (ตัดส่วนนี้ออกจากจุดเริ่มต้นของแต่ละไฟล์):"
+
+#: Trim.py:192
+#: Trim.py:322
+#: Trim.py:373
+msgid "Start Time:"
+msgstr "เวลาเริ่มต้น:"
+
+#: mp3_mixdown.py:174
+msgid "Start and silent gaps"
+msgstr "จุดเริ่มต้นและช่วงเงียบ"
+
+#: mp3_mixdown.py:174
+msgid "Start of the file only"
+msgstr "เฉพาะจุดเริ่มต้นของไฟล์เท่านั้น"
+
+#: addonCore.py:575
+msgid "Start recording; press again to pause; press again to continue"
+msgstr "เริ่มบันทึก; กดอีกครั้งเพื่อหยุดชั่วคราว; กดอีกครั้งเพื่อดำเนินการต่อ"
+
+#: Trim.py:727
+msgid "Start time must be less than end time"
+msgstr "เวลาเริ่มต้นต้องน้อยกว่าเวลาสิ้นสุด"
+
+#: convertMP3toMP4.py:319
+msgid "Starting conversion..."
+msgstr "กำลังเริ่มการแปลง..."
+
+#: merge.py:1087
+msgid "Starting merge..."
+msgstr "กำลังเริ่มการผสาน..."
+
+#: splitAlbumByTracks.py:915
+#: splitAudio.py:223
+#: splitTrackBySilent.py:626
+msgid "Starting split operation..."
+msgstr "กำลังเริ่มการแบ่งไฟล์..."
+
+#: resizeImage.py:275
+msgid "Status"
+msgstr "สถานะ"
+
+#: mp3Quality.py:108
+msgid "Stereo"
+msgstr "สเตริโอ"
+
+#: mp3_mixdown.py:176
+msgid "Stereo to Mono"
+msgstr "สเตริโอเป็นโมโน"
+
+#: mp3_mixdown.py:214
+msgid "Stereo to Mono is on together with stereo-only effects ({names}), which will then have little or no effect."
+msgstr "สเตริโอเป็นโมโนเปิดใช้งานอยู่พร้อมกับเอฟเฟกต์สำหรับสเตริโอเท่านั้น ({names}) ซึ่งจะทำให้เอฟเฟกต์เหล่านั้นทำงานได้น้อยมากหรือไม่ทำงานเลย"
+
+#: convertVideo.py:483
+msgid "Still reading file information, please try again in a moment."
+msgstr "กำลังอ่านข้อมูลไฟล์อยู่ โปรดลองใหม่อีกครั้งในครู่เดียว"
+
+#: convertMP3toMP4.py:296
+msgid "Still reading the audio length, please try again in a moment."
+msgstr "กำลังอ่านความยาวเสียงอยู่ โปรดลองใหม่อีกครั้งในครู่เดียว"
+
+#: splitAudio.py:185
+msgid "Still reading the file duration, please try again in a moment."
+msgstr "กำลังอ่านระยะเวลาของไฟล์อยู่ โปรดลองใหม่อีกครั้งในครู่เดียว"
+
+#: Trim.py:234
+#: Trim.py:682
+msgid "Still reading the file information, please try again in a moment."
+msgstr "กำลังอ่านข้อมูลไฟล์อยู่ โปรดลองใหม่อีกครั้งในครู่เดียว"
+
+#: audioExtract.py:217
+msgid "Still reading the files, try again"
+msgstr "กำลังอ่านไฟล์อยู่ โปรดลองใหม่อีกครั้ง"
+
+#: record.py:287
+msgid "Still saving the previous recording"
+msgstr "กำลังบันทึกการบันทึกก่อนหน้าอยู่"
+
+#: addonCore.py:588
+msgid "Stop recording"
+msgstr "หยุดบันทึก"
+
+#: mp3_mixdown.py:181
+msgid "Strong (close to a gate)"
+msgstr "หนักแน่น (ใกล้เกต)"
+
+#: mp3_mixdown.py:774
+#: mp3_mixdown.py:889
+#: mp3_mixdown.py:930
+msgid "Style:"
+msgstr "สไตล์:"
+
+#: addonCore.py:483
+#: conversionSummary.py:30
+msgid "Summary"
+msgstr "สรุป"
+
+#: mp3_mixdown.py:176
+msgid "Swap Left and Right"
+msgstr "สลับซ้ายและขวา"
+
+#: record.py:460
+msgid "System Audio De&vice:"
+msgstr "อุปกรณ์&เสียงระบบ:"
+
+#: record.py:416
+msgid "System Only"
+msgstr "เฉพาะระบบ"
+
+#: record.py:486
+msgid "System Volume"
+msgstr "ระดับเสียงระบบ"
+
+#: record.py:414
+msgid "System and Microphone (Merged)"
+msgstr "ระบบและไมโครโฟน (รวมกัน)"
+
+#: record.py:415
+msgid "System and Microphone (Separate Files)"
+msgstr "ระบบและไมโครโฟน (แยกไฟล์)"
+
+#: mp3_mixdown.py:183
+msgid "Tanh (smooth)"
+msgstr "แทนไฮเปอร์โบลิก (นุ่มนวล)"
+
+#: mp3_mixdown.py:916
+msgid "Target Loudness (LUFS):"
+msgstr "ความดังเป้าหมาย (LUFS):"
+
+#: convertVideo.py:203
+msgid "Target Size:"
+msgstr "ขนาดเป้าหมาย:"
+
+#: mp3_mixdown.py:186
+msgid "Telephone"
+msgstr "โทรศัพท์"
+
+#: mp3_mixdown.py:929
+msgid "Telephone / Radio Voice"
+msgstr "เสียงโทรศัพท์ / วิทยุ"
+
+#: mp3_mixdown.py:740
+msgid "Tempo"
+msgstr "จังหวะ"
+
+#: mp3_mixdown.py:743
+msgid "Tempo Factor"
+msgstr "ตัวคูณจังหวะ"
+
+#: mp3_mixdown.py:743
+msgid "Tempo Factor (0.5-2.0):"
+msgstr "ตัวคูณจังหวะ (0.5-2.0):"
+
+#: mp3_mixdown.py:589
+msgid "Tempo and Speed"
+msgstr "จังหวะและความเร็ว"
+
+#: merge.py:633
+msgid "That is not a time. Use minutes, seconds and hundredths, for example 01:30:00."
+msgstr "นั่นไม่ใช่เวลา โปรดใช้ นาที วินาที และเสี้ยววินาที เช่น 01:30:00"
+
+#: splitAlbumByTracks.py:715
+msgid "The CUE sheet could not be read."
+msgstr "ไม่สามารถอ่านไฟล์ CUE sheet ได้"
+
+#: record.py:658
+msgid "The destination folder could not be created."
+msgstr "ไม่สามารถสร้างโฟลเดอร์ปลายทางได้"
+
+#: splitTrackBySilent.py:604
+msgid "The detection settings changed. Press Analyze again first."
+msgstr "การตั้งค่าการตรวจจับเปลี่ยนไป โปรดกดวิเคราะห์ใหม่อีกครั้งก่อน"
+
+#: Trim.py:284
+#: Trim.py:687
+#: splitAudio.py:188
+msgid "The duration of this file could not be read."
+msgstr "ไม่สามารถอ่านความยาวของไฟล์นี้ได้"
+
+#: merge.py:674
+msgid "The fade in and fade out are longer than the section."
+msgstr "การเฟดอินและเฟดอウトยาวกว่าส่วนที่เลือก"
+
+#: merge.py:1177
+msgid "The fade in and fade out of {} are longer than its section."
+msgstr "การเฟดอินและเฟดอ웃ของ {} ยาวกว่าส่วนของมัน"
+
+#: splitAudio.py:208
+msgid "The first track must end after 0:00"
+msgstr "แทร็กแรกต้องสิ้นสุดหลัง 0:00"
+
+#: conversionSummary.py:62
+msgid "The folder could not be opened"
+msgstr "ไม่สามารถเปิดโฟลเดอร์ได้"
+
+#: merge.py:381
+msgid "The last part is hundredths of a second: 01:30:50 is one minute and 30.5 seconds."
+msgstr "ส่วนสุดท้ายคือหน่วยร้อยละของวินาที: 01:30:50 คือหนึ่งนาทีกับ 30.5 วินาที"
+
+#: splitAlbumByTracks.py:700
+msgid "The length of this file is not known yet, so a CUE sheet cannot be checked against it."
+msgstr "ยังไม่ทราบความยาวของไฟล์นี้ จึงไม่สามารถตรวจสอบกับ CUE sheet ได้"
+
+#: merge.py:1169
+msgid "The length of {} is not known yet. Please wait a moment."
+msgstr "ยังไม่ทราบความยาวของ {} โปรดรอสักครู่"
+
+#: splitTrackBySilent.py:618
+msgid "The original track will be sent to the Recycle Bin after it has been trimmed. Continue?"
+msgstr "แทร็กต้นฉบับจะถูกส่งไปที่ถังรีไซเคิลหลังจากการตัดแต่งเสร็จสิ้น ดำเนินการต่อหรือไม่"
+
+#: Trim.py:981
+#: merge.py:1022
+#: resizeImage.py:650
+msgid "The output filename contains characters that are not allowed."
+msgstr "ชื่อไฟล์ขาออกมีอักขระที่ไม่ได้รับอนุญาต"
+
+#: resizeImage.py:656
+msgid "The output folder could not be created"
+msgstr "ไม่สามารถสร้างโฟลเดอร์ขาออกได้"
+
+#: splitAlbumByTracks.py:899
+msgid "The output folder could not be created."
+msgstr "ไม่สามารถสร้างโฟลเดอร์ขาออกได้"
+
+#: mp3_mixdown.py:1459
+msgid "The preview start is past the end of {name}, which is {length} long"
+msgstr "จุดเริ่มต้นการเล่นตัวอย่างอยู่เลยจุดสิ้นสุดของ {name} ซึ่งมีความยาว {length}"
+
+#: merge.py:718
+#: splitAlbumByTracks.py:852
+#: splitTrackBySilent.py:589
+msgid "The preview was created but could not be played."
+msgstr "สร้างตัวอย่างแล้วแต่ไม่สามารถเล่นได้"
+
+#: profiles.py:86
+msgid "The profile could not be saved"
+msgstr "ไม่สามารถบันทึกโปรไฟล์ได้"
+
+#: merge.py:775
+msgid "The project could not be saved."
+msgstr "ไม่สามารถบันทึกโปรเจกต์ได้"
+
+#: merge.py:798
+msgid "The project could not be updated."
+msgstr "ไม่สามารถอัปเดตโปรเจกต์ได้"
+
+#: record.py:337
+msgid "The recordings could not be merged. The separate recordings were kept."
+msgstr "ไม่สามารถรวมการบันทึกได้ ระบบได้เก็บไฟล์บันทึกแยกกันไว้"
+
+#: merge.py:644
+msgid "The section of {} goes past the end of the track."
+msgstr "ส่วนของ {} เลยจุดสิ้นสุดของแทร็กไปแล้ว"
+
+#: merge.py:642
+msgid "The section of {} is too short."
+msgstr "ส่วนของ {} สั้นเกินไป"
+
+#: Trim.py:695
+msgid "The selected file has no video stream and cannot be previewed as video."
+msgstr "ไฟล์ที่เลือกไม่มีสตรีมวิดีโอและไม่สามารถดูตัวอย่างเป็นวิดีโอได้"
+
+#: Trim.py:697
+msgid "The selected file has no video stream and cannot be trimmed as video. Choose Audio output instead."
+msgstr "ไฟล์ที่เลือกไม่มีสตรีมวิดีโอและไม่สามารถตัดต่อเป็นวิดีโอได้ ให้เลือกเอาต์พุตเสียงแทน"
+
+#: splitTrackBySilent.py:793
+msgid "The track was trimmed"
+msgstr "ตัดแต่งแทร็กแล้ว"
+
+#: resizeImage.py:637
+msgid "There are no files to resize"
+msgstr "ไม่มีไฟล์ให้ปรับขนาด"
+
+#: mp3_mixdown.py:1229
+#: mp3_mixdown.py:1263
+msgid "There is no saved preset to delete."
+msgstr "ไม่มีค่าที่ตั้งไว้ล่วงหน้าที่บันทึกไว้ให้ลบ"
+
+#: mp3_mixdown.py:1223
+#: mp3_mixdown.py:1236
+msgid "There is no saved preset to load."
+msgstr "ไม่มีค่าที่ตั้งไว้ล่วงหน้าที่บันทึกไว้ให้โหลด"
+
+#: mp3_mixdown.py:1372
+msgid "These effects are not available in this ffmpeg: {}"
+msgstr "เอฟเฟกต์เหล่านี้ไม่มีใน ffmpeg นี้: {}"
+
+#: mp3_mixdown.py:65
+msgid "Thickens sound with chorus, modulation, and extra stereo width."
+msgstr "ทำให้เสียงหนาขึ้นด้วยคอรัส, การมอดูเลชัน, และเพิ่มความกว้างสเตอริโอ"
+
+#: splitAlbumByTracks.py:722
+msgid "This CUE sheet refers to several audio files. Only sheets for one album file are supported."
+msgstr "ไฟล์ CUE นี้อ้างถึงไฟล์เสียงหลายไฟล์ รองรับเฉพาะชีตสำหรับไฟล์อัลบั้มเดียวเท่านั้น"
+
+#: convertVideo.py:494
+msgid "This conversion cannot be continued later, because the frame rate of the video is not constant."
+msgstr "การแปลงนี้ไม่สามารถทำต่อภายหลังได้ เนื่องจากอัตราเฟรมของวิดีโอไม่คงที่"
+
+#: audioExtract.py:221
+msgid "This file has no track to use"
+msgstr "ไฟล์นี้ไม่มีแทร็กให้ใช้งาน"
+
+#: merge.py:825
+msgid "This file is not a merge project."
+msgstr "ไฟล์นี้ไม่ใช่โปรเจ็กต์การรวม"
+
+#: splitAlbumByTracks.py:718
+msgid "This file is too large to be a CUE sheet."
+msgstr "ไฟล์นี้ใหญ่เกินกว่าจะเป็นไฟล์ CUE"
+
+#: merge.py:734
+msgid "This mode requires re-encoding"
+msgstr "โหมดนี้จำเป็นต้องเข้ารหัสใหม่"
+
+#: splitTrackBySilent.py:537
+msgid "This track has no silence to trim, so there is nothing to preview."
+msgstr "แทร็กนี้ไม่มีช่วงเงียบให้ตัดแต่ง จึงไม่มีอะไรให้ดูตัวอย่าง"
+
+#: mp3_mixdown.py:798
+msgid "Tilt"
+msgstr "ความลาดเอียง"
+
+#: mp3_mixdown.py:798
+msgid "Tilt (dB, positive is brighter):"
+msgstr "ความลาดเอียง (dB, ค่าบวกคือเสียงสว่างขึ้น):"
+
+#: mp3_mixdown.py:797
+msgid "Tilt EQ (warmer or brighter in one control)"
+msgstr "ทิลต์อีควอไลเซอร์ (อุ่นขึ้นหรือสว่างขึ้นในปุ่มควบคุมเดียว)"
+
+#: mp3_mixdown.py:807
+msgid "Tool:"
+msgstr "เครื่องมือ:"
+
+#: resizeImage.py:213
+msgid "Top (pixels):"
+msgstr "ด้านบน (พิกเซล):"
+
+#: resizeImage.py:288
+msgid "Total progress:"
+msgstr "ความคืบหน้าทั้งหมด:"
+
+#: splitAlbumByTracks.py:449
+#: splitTrackBySilent.py:247
+msgid "Track &title:"
+msgstr "แทร็ก &ชื่อ:"
+
+#: mp3Gain.py:224
+msgid "Track Analysis"
+msgstr "การวิเคราะห์แทร็ก"
+
+#: splitAudio.py:205
+msgid "Track end times must be in increasing order"
+msgstr "เวลาสิ้นสุดของแทร็กต้องเรียงจากน้อยไปมาก"
+
+#: splitAlbumByTracks.py:737
+#: splitAlbumByTracks.py:930
+msgid "Track {:02d}"
+msgstr "แทร็ก {:02d}"
+
+#: splitAlbumByTracks.py:445
+#: splitAudio.py:86
+#: splitTrackBySilent.py:240
+#: splitTrackBySilent.py:243
+msgid "Tracks"
+msgstr "แทร็ก"
+
+#: splitAlbumByTracks.py:442
+msgid "Tracks found"
+msgstr "พบแทร็ก"
+
+#: mp3_mixdown.py:784
+msgid "Treble Gain"
+msgstr "เกนเสียงแหลม"
+
+#: mp3_mixdown.py:784
+msgid "Treble Gain (dB):"
+msgstr "เกนเสียงแหลม (dB):"
+
+#: mp3_mixdown.py:177
+msgid "Tremolo"
+msgstr "เทรโมโล"
+
+#: Trim.py:493
+#: addonCore.py:413
+msgid "Trim"
+msgstr "ตัดแต่ง"
+
+#: Trim.py:77
+#: addonCore.py:260
+msgid "Trim Audio/Video File"
+msgstr "ตัดแต่งไฟล์เสียง/วิดีโอ"
+
+#: Trim.py:138
+msgid "Trim Audio/Video: {}"
+msgstr "ตัดแต่งเสียง/วิดีโอ: {}"
+
+#: Trim.py:136
+msgid "Trim Audio/Video: {} files"
+msgstr "ตัดแต่งเสียง/วิดีโอ: {} ไฟล์"
+
+#: mp3_mixdown.py:732
+msgid "Trim:"
+msgstr "ตัดแต่ง:"
+
+#: splitTrackBySilent.py:627
+msgid "Trimmed"
+msgstr "ตัดแต่งแล้ว"
+
+#: Trim.py:1032
+msgid "Trimming"
+msgstr "กำลังตัดแต่ง"
+
+#: mp3_mixdown.py:917
+msgid "True Peak Limit (dBTP):"
+msgstr "ขีดจำกัดทรูพีค (dBTP):"
+
+#: mp3_mixdown.py:918
+msgid "Two-pass (measure the file first, lands closer to the target)"
+msgstr "สองรอบ (วัดไฟล์ก่อน จะใกล้เคียงค่าเป้าหมายมากกว่า)"
+
+#: mp3_mixdown.py:1442
+msgid "Two-pass loudness could not measure {}, so one pass is used"
+msgstr "ความดังแบบสองรอบไม่สามารถวัด {} ได้ จึงใช้รอบเดียว"
+
+#: mp3_mixdown.py:816
+msgid "Type:"
+msgstr "ชนิด:"
+
+#: convertVideo.py:256
+msgid "Unchecked: each video is converted in a single run. Checked: videos of 10 minutes or longer that are re-encoded are converted in 5-minute parts; if you stop, converting the same file again offers to continue. Shorter videos are always converted in a single run."
+msgstr "ไม่ได้เลือก: แปลงแต่ละวิดีโอในรอบเดียว เลือก: วิดีโอที่มีความยาว 10 นาทีขึ้นไปที่ต้องเข้ารหัสใหม่จะถูกแบ่งแปลงเป็นส่วนๆ ละ 5 นาที หากคุณหยุด การแปลงไฟล์เดิมซ้ำจะมีตัวเลือกให้ทำต่อ ส่วนวิดีโอกั้นสั้นกว่าจะแปลงในรอบเดียวเสมอ"
+
+#: convertAudio.py:259
+#: convertVideo.py:250
+msgid "Unchecked: the converted files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "ไม่ได้เลือก: บันทึกไฟล์ที่แปลงแล้วไว้ร่วมกับไฟล์ต้นฉบับ เลือก: บันทึกในโฟลเดอร์ย่อยชื่อ {}"
+
+#: Trim.py:473
+msgid "Unchecked: the trimmed files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "ไม่ได้เลือก: บันทึกไฟล์ที่ตัดแล้วไว้ร่วมกับไฟล์ต้นฉบับ เลือก: บันทึกในโฟลเดอร์ย่อยชื่อ {}"
+
+#: Trim.py:325
+msgid "Use the same start and end time for all files"
+msgstr "ใช้เวลาเริ่มต้นและสิ้นสุดเดียวกันสำหรับทุกไฟล์"
+
+#: mp3Quality.py:100
+msgid "Variable"
+msgstr "แบบแปรผัน"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Very Good"
+msgstr "ดีมาก"
+
+#: mp3_mixdown.py:177
+msgid "Vibrato"
+msgstr "ไวเบรโต"
+
+#: Trim.py:315
+msgid "Video"
+msgstr "วิดีโอ"
+
+#: Trim.py:408
+msgid "Video Format"
+msgstr "รูปแบบวิดีโอ"
+
+#: addonCore.py:239
+msgid "Video Info"
+msgstr "ข้อมูลวิดีโอ"
+
+#: addonCore.py:288
+msgid "Video Info: {info}"
+msgstr "ข้อมูลวิดีโอ: {info}"
+
+#: mp3_mixdown.py:52
+msgid "Vocal Clarity & Denoise (ANR)"
+msgstr "ความชัดเจนของเสียงร้องและการลดเสียงรบกวน (ANR)"
+
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge"
+msgstr "ขอบบนย่านเสียงพูด"
+
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge (Hz):"
+msgstr "ขอบบนย่านเสียงพูด (เฮิรตซ์):"
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge"
+msgstr "ขอบล่างย่านเสียงพูด"
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge (Hz):"
+msgstr "ขอบล่างย่านเสียงพูด (เฮิรตซ์):"
+
+#: mp3_mixdown.py:791
+msgid "Voice Clarity (lift speech presence)"
+msgstr "ความชัดเจนของเสียง (เพิ่มความโดดเด่นของเสียงพูด)"
+
+#: mp3_mixdown.py:792
+msgid "Voice Clarity Amount"
+msgstr "ระดับความชัดเจนของเสียง"
+
+#: mp3_mixdown.py:885
+#: mp3_mixdown.py:886
+msgid "Volume Gain"
+msgstr "การเพิ่มระดับเสียง"
+
+#: mp3_mixdown.py:202
+msgid "Volume Gain is on together with Loudness Normalization, which will undo the gain."
+msgstr "การเพิ่มระดับเสียงเปิดใช้งานอยู่พร้อมกับการปรับความดังให้เท่ากัน ซึ่งจะทำให้การเพิ่มระดับเสียงถูกยกเลิก"
+
+#: convertAudio.py:227
+msgid "Volume:"
+msgstr "ระดับเสียง:"
+
+#: mp3_mixdown.py:186
+msgid "Walkie-talkie"
+msgstr "วอกี้ทอกี้"
+
+#: mp3_mixdown.py:1294
+msgid "Warning: "
+msgstr "คำเตือน:"
+
+#: resizeImage.py:592
+msgid "Warning: Invalid crop dimensions for {}. Crop disabled for this image."
+msgstr "คำเตือน: ขนาดการครอบตัดสำหรับ {} ไม่ถูกต้อง ปิดใช้งานการครอบตัดสำหรับรูปภาพนี้"
+
+#: Trim.py:999
+msgid "WebM cannot hold this video without re-encoding. Choose MP4 or MKV instead."
+msgstr "WebM ไม่สามารถเก็บบันทึกวิดีโอนี้ได้โดยไม่ต้องเข้ารหัสใหม่ โปรดเลือก MP4 หรือ MKV แทน"
+
+#: Trim.py:328
+msgid "When checked, Start Time is cut off the beginning and End Time is cut off the end of every file, whatever its length. 0 leaves that side untouched."
+msgstr "เมื่อทำเครื่องหมาย เวลาเริ่มต้นจะถูกตัดออกจากตอนต้น และเวลาสิ้นสุดจะถูกตัดออกจากตอนท้ายของทุกไฟล์ ไม่ว่าไฟล์จะมีความยาวเท่าใดก็ตาม ค่า 0 จะคงด้านนั้นไว้ตามเดิม"
+
+#: convertMP3toMP4.py:127
+msgid "White"
+msgstr "สีขาว"
+
+#: mp3_mixdown.py:95
+msgid "Widens the stereo image, applies gentle multi-stage compression, and adds a touch of reverb for a fuller, more polished vocal and music mix."
+msgstr "ขยายมิติเสียงสเตอริโอ ใช้การบีบอัดหลายขั้นตอนอย่างนุ่มนวล และเพิ่มเอฟเฟกต์เสียงสะท้อนเล็กน้อยเพื่อให้เสียงร้องและเพลงผสมผสานกันได้เต็มอิ่มและกลมกล่อมยิ่งขึ้น"
+
+#: resizeImage.py:181
+msgid "Width (pixels):"
+msgstr "ความกว้าง (พิกเซล):"
+
+#: mp3_mixdown.py:810
+msgid "Width Intensity:"
+msgstr "ความเข้มความกว้าง:"
+
+#: convertMP3toMP4.py:128
+msgid "Yellow"
+msgstr "สีเหลือง"
+
+#: mp3_mixdown.py:1209
+msgid "Your last settings could not be saved."
+msgstr "ไม่สามารถบันทึกการตั้งค่าล่าสุดของคุณได้"
+
+#: splitAlbumByTracks.py:608
+msgid "automatic gap {} seconds"
+msgstr "เว้นช่วงอัตโนมัติ {} วินาที"
+
+#: conversionProgress.py:135
+msgid "check this file: its length is {actual} seconds, expected {expected}"
+msgstr "ตรวจสอบไฟล์นี้: ความยาวคือ {actual} วินาที, คาดว่าจะเป็น {expected}"
+
+#: record.py:330
+msgid "continue"
+msgstr "ดำเนินการต่อ"
+
+#: audioExtract.py:73
+msgid "default"
+msgstr "ค่าเริ่มต้น"
+
+#: splitAlbumByTracks.py:683
+msgid "expected {}"
+msgstr "คาดว่าจะเป็น {}"
+
+#: Trim.py:860
+#: conversionProgress.py:172
+#: convertMP3toMP4.py:336
+#: merge.py:697
+#: merge.py:1106
+#: resizeImage.py:706
+#: splitAlbumByTracks.py:591
+#: splitAlbumByTracks.py:828
+#: splitTrackBySilent.py:399
+#: splitTrackBySilent.py:569
+#: videoResume.py:245
+#: videoResume.py:297
+#: videoResume.py:336
+msgid "ffmpeg could not be started"
+msgstr "ไม่สามารถเริ่มการทำงาน ffmpeg ได้"
+
+#: Trim.py:754
+#: audioExtract.py:235
+#: convertAudio.py:356
+#: convertMP3toMP4.py:301
+#: convertVideo.py:384
+#: merge.py:664
+#: merge.py:1029
+#: mp3Gain.py:364
+#: mp3Quality.py:302
+#: mp3_mixdown.py:1561
+#: mp3_mixdown.py:1614
+#: resizeImage.py:640
+#: splitAlbumByTracks.py:553
+#: splitAlbumByTracks.py:886
+#: splitAudio.py:216
+#: splitTrackBySilent.py:359
+#: splitTrackBySilent.py:614
+msgid "ffmpeg.exe not found"
+msgstr "ไม่พบ ffmpeg.exe"
+
+#: addonCore.py:77
+msgid "ffmpeg.exe or ffprobe.exe not found"
+msgstr "ไม่พบ ffmpeg.exe หรือ ffprobe.exe"
+
+#: Trim.py:622
+msgid "invalid"
+msgstr "ไม่ถูกต้อง"
+
+#: Trim.py:601
+msgid "invalid (negative)"
+msgstr "ไม่ถูกต้อง (ค่าติดลบ)"
+
+#: Trim.py:693
+msgid "it has no video stream"
+msgstr "ไม่มีสตรีมวิดีโอ"
+
+#: ffmpegSupport.py:57
+msgid "nothing could be read from this file"
+msgstr "ไม่สามารถอ่านข้อมูลใดๆ จากไฟล์นี้ได้"
+
+#: Trim.py:723
+msgid "nothing is left after applying the common start and end"
+msgstr "ไม่เหลือข้อมูลใดๆ หลังจากใช้จุดเริ่มต้นและจุดสิ้นสุดทั่วไป"
+
+#: Trim.py:258
+msgid "original name"
+msgstr "ชื่อเดิม"
+
+#: Trim.py:258
+#: Trim.py:467
+msgid "original name + _trimmed"
+msgstr "ชื่อเดิม + _trimmed"
+
+#: record.py:320
+msgid "paused"
+msgstr "หยุดชั่วคราว"
+
+#: addonCore.py:580
+msgid "start"
+msgstr "เริ่ม"
+
+#: addonCore.py:601
+msgid "stopped No file saved"
+msgstr "หยุดทำงาน ไม่ได้บันทึกไฟล์"
+
+#: addonCore.py:599
+msgid "stopped Saved to: {}"
+msgstr "หยุดทำงาน บันทึกไปที่: {}"
+
+#: addonCore.py:597
+msgid "stopped, saving the file"
+msgstr "หยุดทำงาน กำลังบันทึกไฟล์"
+
+#: record.py:97
+msgid "the audio backend is not available"
+msgstr "แบ็กอエンドเสียงไม่พร้อมใช้งาน"
+
+#: audioExtract.py:91
+msgid "the audio in this file could not be read"
+msgstr "ไม่สามารถอ่านเสียงในไฟล์นี้ได้"
+
+#: audioExtract.py:96
+msgid "the chosen audio track was not found"
+msgstr "ไม่พบแทร็กเสียงที่เลือก"
+
+#: Trim.py:686
+msgid "the duration could not be read"
+msgstr "ไม่สามารถอ่านระยะเวลาได้"
+
+#: splitAlbumByTracks.py:573
+#: splitTrackBySilent.py:385
+msgid "the duration of this file could not be read"
+msgstr "ไม่สามารถอ่านระยะเวลาของไฟล์นี้ได้"
+
+#: ffmpegSupport.py:55
+msgid "the file looks damaged, incomplete, or is not a real media file"
+msgstr "ไฟล์ดูเหมือนจะเสียหาย ไม่สมบูรณ์ หรือไม่ใช่ไฟล์สื่อจริง"
+
+#: ffmpegSupport.py:61
+msgid "the file was not found"
+msgstr "ไม่พบไฟล์"
+
+#: conversionProgress.py:144
+#: videoResume.py:217
+#: videoResume.py:223
+msgid "the folder for the converted files could not be created"
+msgstr "ไม่สามารถสร้างโฟลเดอร์สำหรับไฟล์ที่แปลงแล้วได้"
+
+#: conversionProgress.py:130
+msgid "the length of the new file could not be checked"
+msgstr "ไม่สามารถตรวจสอบความยาวของไฟล์ใหม่ได้"
+
+#: conversionProgress.py:184
+#: convertMP3toMP4.py:356
+#: ffmpegSupport.py:59
+#: merge.py:1126
+#: resizeImage.py:725
+#: videoResume.py:310
+#: videoResume.py:320
+#: videoResume.py:349
+msgid "the output file could not be written"
+msgstr "ไม่สามารถเขียนไฟล์ผลลัพธ์ได้"
+
+#: Trim.py:869
+msgid "the preview file was not created or is too small"
+msgstr "ไม่ได้สร้างไฟล์ตัวอย่างหรือไฟล์มีขนาดเล็กเกินไป"
+
+#: ffmpegSupport.py:63
+msgid "this ffmpeg build cannot encode the chosen format"
+msgstr "บิวด์ ffmpeg นี้ไม่สามารถเข้ารหัสรูปแบบที่เลือกได้"
+
+#: audioExtract.py:93
+msgid "this file has no audio"
+msgstr "ไฟล์นี้ไม่มีเสียง"
+
+#: Trim.py:592
+#: convertVideo.py:309
+#: mp3_mixdown.py:1540
+msgid "unknown"
+msgstr "ไม่ทราบ"
+
+#: Trim.py:881
+#: ffmpegSupport.py:68
+#: record.py:175
+msgid "unknown error"
+msgstr "เกิดข้อผิดพลาดที่ไม่รู้จัก"
+
+#: audioExtract.py:70
+msgid "{count} channels"
+msgstr "{count} แชนแนล"
+
+#: mp3_mixdown.py:350
+msgid "{count} effects are not available in this ffmpeg and were turned off: {names}"
+msgstr "เอฟเฟกต์ {count} รายการไม่มีใน ffmpeg นี้และถูกปิดใช้งาน: {names}"
+
+#: mp3_mixdown.py:1292
+msgid "{count} effects are switched on:"
+msgstr "เปิดใช้งานเอฟเฟกต์ {count} รายการ:"
+
+#: mp3Quality.py:257
+msgid "{count} files in the list"
+msgstr "{count} ไฟล์ในรายการ"
+
+#: splitTrackBySilent.py:468
+msgid "{count} of {total} files have silence to trim. Review them in the list, then press Split."
+msgstr "{count} จาก {total} ไฟล์มีความเงียบที่ต้องตัด ตรวจสอบในรายการ จากนั้นกด แยก"
+
+#: splitAlbumByTracks.py:995
+#: splitAudio.py:323
+msgid "{count} tracks created. Track {failed} could not be created."
+msgstr "สร้าง {count} แท็กแล้ว ไม่สามารถสร้างแท็ก {failed} ได้"
+
+#: merge.py:858
+msgid "{count} tracks were not found and were left out: {names}"
+msgstr "ไม่พบ {count} แท็กและถูกละเว้น: {names}"
+
+#: conversionSummary.py:15
+msgid "{done} succeeded, {failed} failed"
+msgstr "สำเร็จ {done}, ล้มเหลว {failed}"
+
+#: image.py:218
+#: video.py:133
+msgid "{filename}: {result}"
+msgstr "{filename}: {result}"
+
+#: floatingMenu.py:99
+#: floatingMenu.py:133
+msgid "{index} of {total}"
+msgstr "{index} จาก {total}"
+
+#: mp3Gain.py:269
+msgid "{name} ({db:.1f} dB)"
+msgstr "{name} ({db:.1f} dB)"
+
+#: update.py:159
+msgid "{name} update"
+msgstr "อัปเดต {name}"
+
+#: update.py:164
+msgid ""
+"{name} {new} is available (installed: {old}).\n"
+"Update now?"
+msgstr ""
+"มี {name} {new} ให้ใช้งาน (ที่ติดตั้งไว้: {old})\n"
+"ต้องการอัปเดตตอนนี้เลยหรือไม่"
+
+#: merge.py:527
+msgid "{number}. {name}: from {start} to {end}, length {length}"
+msgstr "{number}. {name}: จาก {start} ถึง {end}, ความยาว {length}"
+
+#: merge.py:525
+msgid "{number}. {name}: from {start}, to the end of the track"
+msgstr "{number}. {name}: จาก {start} ถึงจุดสิ้นสุดของแทร็ก"
+
+#: splitTrackBySilent.py:494
+msgid "{number}. {title}: could not be analyzed ({reason})"
+msgstr "{number}. {title}: ไม่สามารถวิเคราะห์ได้ ({reason})"
+
+#: splitTrackBySilent.py:480
+msgid "{number}. {title}: cut {head} seconds at the start and {tail} seconds at the end, new length {length}"
+msgstr "{number}. {title}: ตัดส่วนต้น {head} วินาที และส่วนท้าย {tail} วินาที ความยาวใหม่ {length}"
+
+#: splitTrackBySilent.py:490
+msgid "{number}. {title}: no change needed, it is copied as it is"
+msgstr "{number}. {title}: ไม่จำเป็นต้องเปลี่ยนแปลง คัดลอกตามเดิมแล้ว"
+
+#: splitTrackBySilent.py:492
+msgid "{number}. {title}: only silence was found, so it is left alone"
+msgstr "{number}. {title}: พบแต่ความเงียบ จึงปล่อยไว้ตามเดิม"
+
+#: splitTrackBySilent.py:495
+msgid "{number}. {title}: waiting for analysis"
+msgstr "{number}. {title}: กำลังรอการวิเคราะห์"
+
+#: splitAlbumByTracks.py:770
+msgid "{number}. {title}: {start} to {end}, length {length}"
+msgstr "{number}. {title}: จาก {start} ถึง {end} ความยาว {length}"
+
+#: audioExtract.py:71
+# keep-identical
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: mp3Quality.py:256
+msgid "{title}: {count} files"
+msgstr "{title}: {count} ไฟล์"
+
+#: image.py:205
+msgid "{width} by {height} pixels, DPI not stored in file"
+msgstr "{width} คูณ {height} พิกเซล ไม่พบค่า DPI ในไฟล์"
+
+#: video.py:118
+msgid "{width} by {height} pixels, size {size}"
+msgstr "{width} คูณ {height} พิกเซล ขนาด {size}"
+
+#: image.py:206
+msgid "{width} by {height} pixels, {dpi} DPI"
+msgstr "{width} คูณ {height} พิกเซล, {dpi} DPI"
+
+#: video.py:119
+msgid "{width} by {height} pixels, {fps} fps, size {size}"
+msgstr "{width} คูณ {height} พิกเซล, {fps} fps, ขนาด {size}"
+
+#: splitTrackBySilent.py:800
+msgid "{} could not be trimmed: {}"
+msgstr "ไม่สามารถตัดแต่ง {} ได้: {}"
+
+#: splitAlbumByTracks.py:758
+msgid "{} entries did not fit this file and were skipped."
+msgstr "{} รายการไม่พอดีกับไฟล์นี้จึงถูกข้ามไป"
+
+#: splitTrackBySilent.py:798
+msgid "{} files needed no change and were copied as they are"
+msgstr "{} ไฟล์ไม่ต้องเปลี่ยนแปลงและถูกคัดลอกตามเดิม"
+
+#: splitTrackBySilent.py:796
+msgid "{} files needed no change and were left where they are"
+msgstr "{} ไฟล์ไม่ต้องเปลี่ยนแปลงและคงไว้ที่เดิม"
+
+#: resizeImage.py:363
+msgid "{} files removed"
+msgstr "ลบ {} ไฟล์แล้ว"
+
+#: merge.py:1051
+msgid "{} is shorter than the cross-fade duration"
+msgstr "{} สั้นกว่าระยะเวลาเฟดทับซ้อน"
+
+#: mp3_mixdown.py:1379
+msgid "{} more warnings."
+msgstr "คำเตือนอื่นๆ อีก {} รายการ"
+
+#: splitTrackBySilent.py:465
+msgid "{} of {} files have silence to trim"
+msgstr "มี {} จาก {} ไฟล์ที่มีความเงียบต้องตัดออก"
+
+#: splitTrackBySilent.py:618
+msgid "{} original tracks will be sent to the Recycle Bin after they have been trimmed. Continue?"
+msgstr "แทร็กต้นฉบับ {} แทร็กจะถูกส่งไปยังถังรีไซเคิลหลังจากการตัดแต่ง ต้องการดำเนินการต่อหรือไม่"
+
+#: splitTrackBySilent.py:802
+msgid "{} originals could not be sent to the Recycle Bin and were kept"
+msgstr "ไม่สามารถส่ง {} ต้นฉบับไปที่ถังรีไซเคิลได้ จึงเก็บไว้ตามเดิม"
+
+#: merge.py:1212
+msgid "{} percent"
+msgstr "{} เปอร์เซ็นต์"
+
+#: splitAlbumByTracks.py:750
+msgid "{} tracks found"
+msgstr "พบ {} แทร็ก"
+
+#: splitAlbumByTracks.py:763
+msgid "{} tracks found, {}. Review them in the list, then press Split."
+msgstr "พบ {} แทร็ก, {} ตรวจสอบในรายการ จากนั้นกด แยก"
+
+#: splitAlbumByTracks.py:761
+msgid "{} tracks found. Review them in the list, then press Split."
+msgstr "พบ {} แทร็ก ตรวจสอบในรายการ จากนั้นกด แยก"
+
+#: splitAlbumByTracks.py:756
+msgid "{} tracks loaded from the CUE sheet. Review them in the list, then press Split."
+msgstr "โหลด {} แทร็กจากไฟล์ CUE แล้ว ตรวจสอบในรายการ จากนั้นกด แยก"
+
+#: splitTrackBySilent.py:793
+msgid "{} tracks trimmed"
+msgstr "ตัด {} แทร็กแล้ว"
+
+#: splitTrackBySilent.py:804
+msgid "{} trimmed copies could not take the name of the original and were saved as: {}"
+msgstr "สำเนาที่ตัดแล้ว {} ชุด ไม่สามารถใช้ชื่อเดิมได้ จึงถูกบันทึกเป็น: {}"
+
+#: merge.py:938
+msgid "{} were already in the list"
+msgstr "{} มีอยู่ในรายการอยู่แล้ว"

@@ -1,0 +1,4218 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: xTrack 2027.1.0\n"
+"Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
+"POT-Creation-Date: 2026-12-26 14:20+0700\n"
+"PO-Revision-Date: \n"
+"Last-Translator: chaiBot and Malee Yamazaki\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: ChaiBot Addon\n"
+
+#: mp3_mixdown.py:344
+msgid " (not available in this ffmpeg)"
+msgstr "(não disponível neste ffmpeg)"
+
+#: splitAudio.py:124
+msgid " {:02d} End Time:"
+msgstr "{:02d} Tempo final:"
+
+#: Trim.py:613
+msgid " | Fade In: {} to {}"
+msgstr "| Fade in: {} até {}"
+
+#: Trim.py:617
+msgid " | Fade Out: {} to {}"
+msgstr "| Fade out: {} até {}"
+
+#: mp3Gain.py:193
+msgid "\"Normal\" Volume (dB):"
+msgstr "Volume \"Normal\" (dB):"
+
+#: splitAlbumByTracks.py:432
+msgid "&Analyze again"
+msgstr "&Analisar novamente"
+
+#: mp3Gain.py:215
+#: record.py:537
+msgid "&Browse..."
+msgstr "P&rocurar..."
+
+#: conversionSummary.py:48
+msgid "&Close"
+msgstr "&Fechar"
+
+#: record.py:526
+msgid "&Count-in before recording"
+msgstr "&Contagem antes de gravar"
+
+#: record.py:532
+msgid "&Destination Folder:"
+msgstr "&Pasta de destino:"
+
+#: merge.py:376
+msgid "&End (mm:ss:ff):"
+msgstr "&Fim (mm:ss:ff):"
+
+#: audioExtract.py:151
+msgid "&Extract"
+msgstr "E&xtrair"
+
+#: audioExtract.py:136
+msgid "&Files:"
+msgstr "&Arquivos:"
+
+#: record.py:467
+msgid "&Format:"
+msgstr "&Formato:"
+
+#: update.py:173
+msgid "&Later"
+msgstr "&Mais tarde"
+
+#: record.py:444
+msgid "&Microphone Device(s) (check none for Automatic; check more than one to record from multiple microphones at once):"
+msgstr "&Dispositivo(s) de microfone (marque nenhum para Automático; marque mais de um para gravar de vários microfones ao mesmo tempo):"
+
+#: record.py:485
+msgid "&Microphone Volume (%):"
+msgstr "&Volume do microfone (%):"
+
+#: splitAlbumByTracks.py:409
+msgid "&Minimum silence between tracks (seconds, 0 = automatic):"
+msgstr "&Silêncio mínimo entre faixas (segundos, 0 = automático):"
+
+#: merge.py:325
+msgid "&Mode:"
+msgstr "&Modo:"
+
+#: record.py:529
+msgid "&Open folder after recording"
+msgstr "&Abrir pasta após a gravação"
+
+#: conversionSummary.py:45
+msgid "&Open output folder"
+msgstr "&Abrir pasta de saída"
+
+#: splitAlbumByTracks.py:462
+msgid "&Preview 15 seconds"
+msgstr "&Ouvir prévia de 15 segundos"
+
+#: merge.py:398
+msgid "&Preview Section"
+msgstr "&Visualizar seção"
+
+#: splitTrackBySilent.py:265
+msgid "&Preview beginning"
+msgstr "&Visualizar início"
+
+#: splitTrackBySilent.py:255
+msgid "&Remove original track (sent to the Recycle Bin)"
+msgstr "&Remover faixa original (enviada para a Lixeira)"
+
+#: conversionSummary.py:41
+msgid "&Retry failed files"
+msgstr "&Tentar novamente arquivos com falha"
+
+#: splitAlbumByTracks.py:465
+#: splitTrackBySilent.py:271
+msgid "&Split"
+msgstr "&Dividir"
+
+#: merge.py:372
+msgid "&Start (mm:ss:ff):"
+msgstr "&Início (mm:ss:ff):"
+
+#: record.py:486
+msgid "&System Volume (%):"
+msgstr "&Volume do Sistema (%):"
+
+#: merge.py:338
+msgid "&Update Project"
+msgstr "&Atualizar Projeto"
+
+#: update.py:171
+msgid "&Update now"
+msgstr "&Atualizar agora"
+
+#: audioExtract.py:148
+msgid "&Use for all files"
+msgstr "&Usar para todos os arquivos"
+
+#: ffmpegSupport.py:49
+msgid "(truncated)"
+msgstr "(truncado)"
+
+#: splitTrackBySilent.py:485
+msgid ", added {head} seconds of silence at the start and {tail} seconds at the end"
+msgstr ", adicionados {head} segundos de silêncio no início e {tail} segundos no final"
+
+#: merge.py:531
+msgid ", fade in {fadeIn} seconds, fade out {fadeOut} seconds"
+msgstr ", fade in de {fadeIn} segundos, fade out de {fadeOut} segundos"
+
+#: convertVideo.py:284
+#: convertVideo.py:289
+msgid "..."
+msgstr "..."
+
+#: convertVideo.py:305
+#: convertVideo.py:312
+msgid "?"
+msgstr "?"
+
+#: mp3_mixdown.py:1250
+msgid "A preset named {} already exists. Replace it?"
+msgstr "Já existe uma predefinição com o nome {}. Deseja substituí-la?"
+
+#: mp3_mixdown.py:1247
+msgid "A preset needs a name."
+msgstr "Uma predefinição precisa de um nome."
+
+#: record.py:589
+msgid "AAC Bitrate (kbps):"
+msgstr "Taxa de bits AAC (kbps):"
+
+#: convertAudio.py:81
+msgid "AAC Quality:"
+msgstr "Qualidade AAC:"
+
+#: merge.py:871
+msgid "Add Folder..."
+msgstr "Adicionar pasta..."
+
+#: convertMP3toMP4.py:102
+msgid "Add Photo..."
+msgstr "Adicionar Foto..."
+
+#: merge.py:870
+msgid "Add Track..."
+msgstr "Adicionar Faixa..."
+
+#: mp3Quality.py:219
+msgid "Add files"
+msgstr "Adicionar arquivos"
+
+#: mp3Quality.py:298
+msgid "Add files first"
+msgstr "Adicionar arquivos primeiro"
+
+#: mp3Quality.py:210
+msgid "Add files..."
+msgstr "Adicionar arquivos..."
+
+#: mp3Quality.py:226
+msgid "Add folder"
+msgstr "Adicionar pasta"
+
+#: mp3Quality.py:211
+msgid "Add folder..."
+msgstr "Adicionar pasta..."
+
+#: merge.py:927
+msgid "Add tracks"
+msgstr "Adicionar faixas"
+
+#: merge.py:956
+msgid "Added {count} tracks from {folder}"
+msgstr "{count} faixas adicionadas de {folder}"
+
+#: merge.py:936
+msgid "Added {} tracks"
+msgstr "{} faixas adicionadas"
+
+#: merge.py:438
+msgid "Additional fade-in duration for the beginning of each track (except the first track)"
+msgstr "Duração adicional de fade-in para o início de cada faixa (exceto a primeira faixa)"
+
+#: mp3_mixdown.py:101
+msgid "Adds punchy low-end weight and bright, clear highs."
+msgstr "Adiciona peso encorpado aos graves e agudos brilhantes e claros."
+
+#: mp3_mixdown.py:742
+msgid "Adjust Tempo"
+msgstr "Ajustar andamento"
+
+#: mp3_mixdown.py:786
+msgid "Advanced Parametric Equalizer (3-Band)"
+msgstr "Equalizador paramétrico avançado (3 bandas)"
+
+#: mp3_mixdown.py:860
+#: mp3_mixdown.py:879
+msgid "Advanced Time-Based Panning"
+msgstr "Panorama baseado em tempo avançado"
+
+#: mp3Gain.py:225
+msgid "Album Analysis"
+msgstr "Análise de álbum"
+
+#: mp3Gain.py:591
+msgid "Album analysis complete for {count} folder(s)"
+msgstr "Análise de álbum concluída para {count} pasta(s)"
+
+#: splitAlbumByTracks.py:999
+msgid "Album split into {count} tracks, saved in the folder {folder}"
+msgstr "Álbum dividido em {count} faixas, salvo na pasta {folder}"
+
+#: mp3_mixdown.py:184
+msgid "Algebraic"
+msgstr "Algébrico"
+
+#: mp3_mixdown.py:1275
+msgid "All effects were reset to their defaults"
+msgstr "Todos os efeitos foram redefinidos para os padrões"
+
+#: resizeImage.py:782
+msgid "All images processed!"
+msgstr "Todas as imagens processadas!"
+
+#: audioExtract.py:202
+msgid "All tracks"
+msgstr "Todas as faixas"
+
+#: merge.py:956
+msgid "All tracks of that folder were already in the list"
+msgstr "Todas as faixas dessa pasta já estavam na lista"
+
+#: mp3_mixdown.py:775
+#: mp3_mixdown.py:829
+msgid "Amount (%):"
+msgstr "Quantidade (%):"
+
+#: mp3_mixdown.py:792
+#: mp3_mixdown.py:795
+msgid "Amount (1-10):"
+msgstr "Quantidade (1-10):"
+
+#: convertVideo.py:522
+msgid "An unfinished conversion of {name} was found ({percent}% done). Do you want to continue it?"
+msgstr "Foi encontrada uma conversão inacabada de {name} ({percent}% concluída). Deseja continuar?"
+
+#: splitTrackBySilent.py:235
+msgid "Analy&ze again"
+msgstr "Ana&lisar novamente"
+
+#: mp3Gain.py:223
+msgid "Analysis"
+msgstr "Análise"
+
+#: mp3Gain.py:361
+msgid "Analysis cleared"
+msgstr "Análise limpa"
+
+#: splitAlbumByTracks.py:692
+msgid "Analysis failed"
+msgstr "Falha na análise"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing the file for silence at the start and end"
+msgstr "Analisando o arquivo em busca de silêncio no início e no fim"
+
+#: splitAlbumByTracks.py:565
+msgid "Analyzing the file for silent gaps"
+msgstr "Analisando o arquivo em busca de intervalos silenciosos"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing {} files for silence at the start and end"
+msgstr "Analisando {} arquivos em busca de silêncio no início e no fim"
+
+#: splitTrackBySilent.py:380
+msgid "Analyzing {} of {}: {}"
+msgstr "Analisando {}: {}: {}"
+
+#: splitAlbumByTracks.py:564
+#: splitTrackBySilent.py:371
+msgid "Analyzing..."
+msgstr "Analisando..."
+
+#: mp3Gain.py:557
+msgid "Analyzing: {}"
+msgstr "Analisando: {}"
+
+#: record.py:559
+msgid "Appl&y"
+msgstr "A&plicar"
+
+#: mp3_mixdown.py:1308
+msgid "Applies a genre-tuned EQ curve for the selected music style."
+msgstr "Aplica uma curva de EQ ajustada ao gênero para o estilo de música selecionado."
+
+#: mp3Gain.py:243
+#: mp3_mixdown.py:627
+msgid "Apply"
+msgstr "Aplicar"
+
+#: mp3Gain.py:240
+msgid "Apply Album Gain"
+msgstr "Aplicar Ganho do Álbum"
+
+#: mp3_mixdown.py:899
+msgid "Apply Compressor"
+msgstr "Aplicar Compressor"
+
+#: mp3_mixdown.py:920
+msgid "Apply Limiter"
+msgstr "Aplicar Limitador"
+
+#: mp3Gain.py:239
+msgid "Apply Track Gain"
+msgstr "Aplicar Ganho da Faixa"
+
+#: mp3_mixdown.py:183
+msgid "Arctangent (smooth)"
+msgstr "Arco-tangente (suave)"
+
+#: mp3_mixdown.py:902
+msgid "Attack (ms):"
+msgstr "Ataque (ms):"
+
+#: record.py:517
+msgid "Au&tomatic microphone level (for quiet microphones)"
+msgstr "Nível de microfone au&tomático (para microfones baixos)"
+
+#: Trim.py:314
+msgid "Audio"
+msgstr "Áudio"
+
+#: record.py:495
+msgid "Audio &Processing:"
+msgstr "&Processamento de áudio:"
+
+#: audioExtract.py:141
+msgid "Audio &track:"
+msgstr "&Faixa de áudio:"
+
+#: record.py:542
+msgid "Audio Backend Status: "
+msgstr "Status do backend de áudio:"
+
+#: Trim.py:430
+msgid "Audio Channels:"
+msgstr "Canais de áudio:"
+
+#: Trim.py:440
+#: convertVideo.py:237
+msgid "Audio Codec:"
+msgstr "Codec de áudio:"
+
+#: mp3_mixdown.py:936
+msgid "Audio Enhancer (crisper sound)"
+msgstr "Melhorador de áudio (som mais nítido)"
+
+#: mp3_mixdown.py:937
+msgid "Audio Enhancer Intensity"
+msgstr "Intensidade do melhorador de áudio"
+
+#: mp3_mixdown.py:531
+msgid "Audio Files"
+msgstr "Arquivos de áudio"
+
+#: Trim.py:345
+msgid "Audio Format"
+msgstr "Formato de áudio"
+
+#: Trim.py:353
+msgid "Audio Quality"
+msgstr "Qualidade de áudio"
+
+#: merge.py:455
+msgid "Audio Quality:"
+msgstr "Qualidade de áudio:"
+
+#: Trim.py:416
+#: convertVideo.py:220
+msgid "Audio Settings"
+msgstr "Configurações de áudio"
+
+#: splitAudio.py:327
+msgid "Audio file split into {} tracks"
+msgstr "Arquivo de áudio dividido em {} faixas"
+
+#: merge.py:925
+msgid "Audio files"
+msgstr "Arquivos de áudio"
+
+#: mp3Gain.py:276
+msgid "Audio files (*.mp3;*.wav)|*.mp3;*.wav"
+msgstr "Arquivos de áudio (*.mp3;*.wav)|*.mp3;*.wav"
+
+#: libInstaller.py:288
+#: libInstaller.py:292
+msgid "Audio libraries could not be downloaded"
+msgstr "Não foi possível baixar as bibliotecas de áudio"
+
+#: libInstaller.py:297
+msgid "Audio libraries ready"
+msgstr "Bibliotecas de áudio prontas"
+
+#: convertMP3toMP4.py:136
+msgid "Auto crop images to 16:9 aspect ratio"
+msgstr "Cortar imagens automaticamente para a proporção 16:9"
+
+#: mp3_mixdown.py:837
+# keep-identical
+msgid "Auto-Pan Loop (Circular, Dance Style)"
+msgstr "Auto-Pan Loop (Circular, Dance Style)"
+
+#: mp3_mixdown.py:839
+msgid "Auto-Pan Loop Direction"
+msgstr "Direção do Loop de Auto-Pan"
+
+#: mp3_mixdown.py:838
+msgid "Auto-Pan Loop Speed"
+msgstr "Velocidade do Loop de Auto-Pan"
+
+#: mp3_mixdown.py:208
+msgid "Auto-Pan Loop and Advanced Time-Based Panning are both on; their movements will fight each other."
+msgstr "O Loop de Auto-Pan e a panorâmica avançada baseada em tempo estão ativados simultaneamente; seus movimentos entrarão em conflito."
+
+#: record.py:436
+msgid "Automatic (Default)"
+msgstr "Automático (Padrão)"
+
+#: record.py:544
+msgid "Available"
+msgstr "Disponível"
+
+#: mp3Quality.py:100
+#: mp3Quality.py:124
+msgid "Average"
+msgstr "Médio"
+
+#: convertMP3toMP4.py:124
+msgid "Background Color:"
+msgstr "Cor de Fundo:"
+
+#: mp3_mixdown.py:100
+msgid "Bass & Treble Boost"
+msgstr "Amplificação de Graves e Agudos"
+
+#: mp3_mixdown.py:932
+msgid "Bass Boost (strong sub-bass)"
+msgstr "Reforço de Graves (sub-graves fortes)"
+
+#: mp3_mixdown.py:933
+msgid "Bass Boost Amount"
+msgstr "Intensidade do Reforço de Graves"
+
+#: mp3_mixdown.py:934
+msgid "Bass Boost Cutoff"
+msgstr "Corte do Reforço de Graves"
+
+#: mp3_mixdown.py:46
+msgid "Bass Boosted Warmth"
+msgstr "Calor com Graves Reforçados"
+
+#: mp3_mixdown.py:783
+msgid "Bass Gain"
+msgstr "Ganho de Graves"
+
+#: mp3_mixdown.py:783
+msgid "Bass Gain (dB):"
+msgstr "Ganho de Graves (dB):"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Best (No loss)"
+msgstr "Melhor (Sem perda)"
+
+#: mp3_mixdown.py:190
+# keep-identical
+msgid "Binaural"
+msgstr "Binaural"
+
+#: mp3_mixdown.py:809
+msgid "Binaural Audio (3D Headphone Simulation)"
+msgstr "Áudio Binaural (Simulação de Fones 3D)"
+
+#: mp3_mixdown.py:810
+msgid "Binaural Width Intensity"
+msgstr "Intensidade da Largura Binaural"
+
+#: mp3_mixdown.py:912
+msgid "Bit Depth (bits):"
+msgstr "Profundidade de Bits (bits):"
+
+#: mp3Quality.py:98
+msgid "Bitrate"
+msgstr "Taxa de bits"
+
+#: convertMP3toMP4.py:127
+msgid "Black"
+msgstr "Preto"
+
+#: convertMP3toMP4.py:127
+msgid "Blue"
+msgstr "Azul"
+
+#: mp3_mixdown.py:933
+msgid "Boost (1-12):"
+msgstr "Amplificação (1-12):"
+
+#: mp3_mixdown.py:173
+msgid "Both"
+msgstr "Ambos"
+
+#: resizeImage.py:220
+msgid "Bottom (pixels):"
+msgstr "Inferior (pixels):"
+
+#: mp3_mixdown.py:82
+msgid "Broadcast Standard (EBU R128)"
+msgstr "Padrão de transmissão (EBU R128)"
+
+#: mp3Gain.py:180
+#: mp3_mixdown.py:534
+msgid "Browse Files..."
+msgstr "Procurar arquivos..."
+
+#: mp3Gain.py:183
+#: mp3_mixdown.py:537
+msgid "Browse Folder..."
+msgstr "Procurar pasta..."
+
+#: mp3Quality.py:86
+#: resizeImage.py:167
+msgid "Browse..."
+msgstr "Procurar..."
+
+#: splitAlbumByTracks.py:706
+msgid "CUE sheets (*.cue)|*.cue"
+msgstr "Arquivos CUE (*.cue)|*.cue"
+
+#: convertAudio.py:292
+#: convertAudio.py:328
+#: merge.py:504
+#: resizeImage.py:466
+#: resizeImage.py:499
+msgid "Calculating..."
+msgstr "Calculando..."
+
+#: Trim.py:496
+#: audioExtract.py:155
+#: conversionProgress.py:77
+#: convertAudio.py:268
+#: convertMP3toMP4.py:154
+#: convertVideo.py:266
+#: merge.py:476
+#: mp3Quality.py:146
+#: resizeImage.py:304
+#: splitAudio.py:99
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: convertVideo.py:428
+msgid "Cannot read the video size of {}"
+msgstr "Não é possível ler o tamanho de vídeo de {}"
+
+#: mp3_mixdown.py:179
+msgid "Cathedral"
+msgstr "Catedral"
+
+#: mp3_mixdown.py:999
+msgid "Center"
+msgstr "Centro"
+
+#: mp3Quality.py:106
+msgid "Change channel mode"
+msgstr "Alterar modo de canal"
+
+#: mp3Quality.py:113
+msgid "Change sample frequency"
+msgstr "Alterar frequência de amostragem"
+
+#: mp3_mixdown.py:806
+msgid "Channel Tools (mono, stereo, swap sides)"
+msgstr "Ferramentas de canal (mono, estéreo, inverter lados)"
+
+#: mp3Quality.py:108
+msgid "Channel mode:"
+msgstr "Modo de canal:"
+
+#: convertVideo.py:230
+msgid "Channels:"
+msgstr "Canais:"
+
+#: mp3Gain.py:230
+msgid "Check"
+msgstr "Marcar"
+
+#: record.py:454
+msgid "Check a specific microphone if it is not your system's default recording device, for example when the microphone is on a separate sound card. Check more than one to record from several microphones at the same time; they are mixed together into a single microphone track."
+msgstr "Marque um microfone específico se ele não for o dispositivo de gravação padrão do seu sistema, por exemplo, quando o microfone estiver em uma placa de som separada. Marque mais de um para gravar de vários microfones ao mesmo tempo; eles são misturados em uma única faixa de microfone."
+
+#: splitAlbumByTracks.py:645
+msgid "Checking fade outs..."
+msgstr "Verificando desvanecimentos..."
+
+#: profiles.py:75
+msgid "Choose another name"
+msgstr "Escolher outro nome"
+
+#: resizeImage.py:514
+msgid "Choose output folder"
+msgstr "Escolher pasta de saída"
+
+#: record.py:463
+msgid "Choose which output device's audio to record, for example when speech and music play through different speakers than the system default."
+msgstr "Escolher o áudio de qual dispositivo de saída gravar, por exemplo, quando a fala e a música são reproduzidas em alto-falantes diferentes do padrão do sistema."
+
+#: mp3_mixdown.py:812
+msgid "Chorus"
+msgstr "Coro"
+
+#: mp3_mixdown.py:813
+msgid "Chorus Delay"
+msgstr "Atraso do coro"
+
+#: mp3_mixdown.py:813
+msgid "Chorus Delay (ms):"
+msgstr "Atraso do coro (ms):"
+
+#: mp3_mixdown.py:58
+msgid "Cinematic Binaural Space"
+msgstr "Espaço binaural cinematográfico"
+
+#: mp3_mixdown.py:150
+msgid "Classical"
+msgstr "Clássico"
+
+#: mp3_mixdown.py:41
+msgid "Clean audio export with no added filters."
+msgstr "Exportação de áudio limpa sem filtros adicionados."
+
+#: mp3Gain.py:226
+msgid "Clear Analysis"
+msgstr "Limpar análise"
+
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold"
+msgstr "Limiar de detecção de cliques"
+
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold (higher finds fewer clicks):"
+msgstr "Limiar de detecção de cliques (valores mais altos encontram menos cliques):"
+
+#: mp3_mixdown.py:723
+msgid "Click and Crackle Remover"
+msgstr "Removedor de cliques e estalos"
+
+#: mp3_mixdown.py:173
+msgid "Clicks and crackle"
+msgstr "Cliques e estalos"
+
+#: mp3_mixdown.py:173
+msgid "Clipping (distorted peaks)"
+msgstr "Clipping (picos distorcidos)"
+
+#: mp3Gain.py:254
+#: mp3_mixdown.py:634
+#: splitAlbumByTracks.py:468
+#: splitTrackBySilent.py:274
+msgid "Close"
+msgstr "Fechar"
+
+#: record.py:490
+msgid "Communications"
+msgstr "Comunicações"
+
+#: record.py:499
+msgid "Communications requests Windows voice-processing features such as noise suppression, echo cancellation, and automatic gain control when supported by the operating system and audio driver."
+msgstr "Comunicações solicita recursos de processamento de voz do Windows, como supressão de ruído, cancelamento de eco e controle automático de ganho, quando suportados pelo sistema operacional e driver de áudio."
+
+#: resizeImage.py:755
+msgid "Completed"
+msgstr "Concluído"
+
+#: mp3_mixdown.py:902
+msgid "Compressor Attack"
+msgstr "Ataque do compressor"
+
+#: mp3_mixdown.py:905
+msgid "Compressor Knee"
+msgstr "Joelho do compressor"
+
+#: mp3_mixdown.py:904
+msgid "Compressor Makeup Gain"
+msgstr "Ganho de maquiagem do compressor"
+
+#: mp3_mixdown.py:901
+msgid "Compressor Ratio"
+msgstr "Taxa do compressor"
+
+#: mp3_mixdown.py:903
+msgid "Compressor Release"
+msgstr "Liberação do compressor"
+
+#: mp3_mixdown.py:900
+msgid "Compressor Threshold"
+msgstr "Limiar do compressor"
+
+#: mp3_mixdown.py:900
+msgid "Compressor Threshold (dB):"
+msgstr "Limiar do compressor (dB):"
+
+#: mp3Quality.py:100
+msgid "Constant"
+msgstr "Constante"
+
+#: mp3_mixdown.py:1382
+msgid "Continue anyway?"
+msgstr "Continuar mesmo assim?"
+
+#: convertVideo.py:525
+msgid "Continue conversion"
+msgstr "Continuar conversão"
+
+#: convertAudio.py:194
+#: convertVideo.py:193
+msgid "Conversion Settings"
+msgstr "Configurações de conversão"
+
+#: conversionProgress.py:270
+msgid "Conversion canceled"
+msgstr "Conversão cancelada"
+
+#: convertMP3toMP4.py:373
+msgid "Conversion complete!"
+msgstr "Conversão concluída!"
+
+#: convertMP3toMP4.py:375
+msgid "Conversion complete: {}"
+msgstr "Conversão concluída: {}"
+
+#: convertMP3toMP4.py:380
+msgid "Conversion failed."
+msgstr "Falha na conversão."
+
+#: convertMP3toMP4.py:382
+msgid "Conversion failed: {}"
+msgstr "Falha na conversão: {}"
+
+#: addonCore.py:467
+msgid "Conversion progress"
+msgstr "Progresso da conversão"
+
+#: conversionProgress.py:268
+msgid "Conversion stopped. The finished parts were kept. Convert this file again to continue."
+msgstr "Conversão parada. As partes concluídas foram mantidas. Converta este arquivo novamente para continuar."
+
+#: convertAudio.py:264
+#: convertMP3toMP4.py:150
+#: convertMP3toMP4.py:367
+#: convertVideo.py:263
+#: mp3Quality.py:143
+msgid "Convert"
+msgstr "Converter"
+
+#: addonCore.py:252
+#: addonCore.py:431
+#: convertAudio.py:127
+msgid "Convert Audio"
+msgstr "Converter áudio"
+
+#: convertAudio.py:138
+msgid "Convert Audio: {} files"
+msgstr "Converter áudio: {} arquivos"
+
+#: addonCore.py:255
+#: addonCore.py:501
+#: convertMP3toMP4.py:59
+msgid "Convert MP3 to MP4"
+msgstr "Converter MP3 para MP4"
+
+#: convertMP3toMP4.py:73
+msgid "Convert MP3 to MP4: {}"
+msgstr "Converter MP3 para MP4: {}"
+
+#: addonCore.py:253
+#: addonCore.py:443
+#: convertVideo.py:105
+msgid "Convert Video"
+msgstr "Converter Vídeo"
+
+#: convertVideo.py:118
+msgid "Convert Video: {} files"
+msgstr "Converter Vídeo: {} arquivos"
+
+#: convertVideo.py:254
+msgid "Convert in 5-minute parts so a long conversion can be continued later"
+msgstr "Converter em partes de 5 minutos para que uma conversão longa possa ser continuada depois"
+
+#: conversionProgress.py:41
+msgid "Converting"
+msgstr "Convertendo"
+
+#: convertMP3toMP4.py:362
+msgid "Converting: {}%"
+msgstr "Convertendo: {}%"
+
+#: merge.py:447
+msgid "Copy without re-encoding (faster)"
+msgstr "Copiar sem recodificar (mais rápido)"
+
+#: splitAlbumByTracks.py:694
+msgid "Could not analyze the file: {}"
+msgstr "Não foi possível analisar o arquivo: {}"
+
+#: mp3Gain.py:431
+#: mp3Gain.py:444
+msgid "Could not analyze {}"
+msgstr "Não foi possível analisar {}"
+
+#: mp3Gain.py:470
+msgid "Could not create the destination folder for {}"
+msgstr "Não foi possível criar a pasta de destino para {}"
+
+#: update.py:255
+msgid "Could not download the update. Opening the releases page."
+msgstr "Não foi possível baixar a atualização. Abrindo a página de lançamentos."
+
+#: Trim.py:881
+msgid "Could not play preview: {}"
+msgstr "Não foi possível reproduzir a prévia: {}"
+
+#: mp3Gain.py:600
+#: mp3_mixdown.py:506
+msgid "Could not process any of the selected files"
+msgstr "Não foi possível processar nenhum dos arquivos selecionados"
+
+#: image.py:201
+msgid "Could not read image dimensions"
+msgstr "Não foi possível ler as dimensões da imagem"
+
+#: audioExtract.py:194
+msgid "Could not read this file"
+msgstr "Não foi possível ler este arquivo"
+
+#: video.py:109
+msgid "Could not read video dimensions"
+msgstr "Não foi possível ler as dimensões do vídeo"
+
+#: mp3Gain.py:505
+msgid "Created {name} at {target:.1f} dB"
+msgstr "Criado {name} em {target:.1f} dB"
+
+#: mp3_mixdown.py:1646
+msgid "Created {}"
+msgstr "Criado {}"
+
+#: mp3_mixdown.py:593
+#: mp3_mixdown.py:927
+msgid "Creative"
+msgstr "Criativo"
+
+#: resizeImage.py:204
+msgid "Crop Image"
+msgstr "Cortar Imagem"
+
+#: merge.py:426
+msgid "Cross-fade Duration (seconds):"
+msgstr "Duração do fade cruzado (segundos):"
+
+#: merge.py:418
+msgid "Cross-fade Settings"
+msgstr "Configurações de Fade Cruzado"
+
+#: merge.py:734
+msgid "Cross-fade requires re-encoding mode"
+msgstr "Transição cruzada requer o modo de recodificação"
+
+#: mp3_mixdown.py:183
+msgid "Cubic"
+msgstr "Cúbica"
+
+#: convertAudio.py:186
+#: convertVideo.py:180
+msgid "Current File"
+msgstr "Arquivo Atual"
+
+#: resizeImage.py:282
+msgid "Current file:"
+msgstr "Arquivo atual:"
+
+#: mp3_mixdown.py:908
+msgid "Curve:"
+msgstr "Curva:"
+
+#: profiles.py:49
+#: profiles.py:74
+msgid "Custom"
+msgstr "Personalizado"
+
+#: mp3_mixdown.py:555
+msgid "Custom (use effect settings below)"
+msgstr "Personalizado (usar configurações de efeito abaixo)"
+
+#: mp3_mixdown.py:1280
+msgid "Custom effect settings were reset"
+msgstr "Configurações de efeito personalizadas foram redefinidas"
+
+#: mp3_mixdown.py:721
+msgid "Cut Everything Below (Hz):"
+msgstr "Cortar tudo abaixo (Hz):"
+
+#: mp3_mixdown.py:934
+msgid "Cutoff (Hz):"
+msgstr "Corte (Hz):"
+
+#: mp3_mixdown.py:89
+msgid "Cuts rumble below 80 Hz, lifts vocal presence around 2-4 kHz, gates out background noise between words, and applies a dynamic limiter for clear, consistent speech."
+msgstr "Corta ruídos graves abaixo de 80 Hz, realça a presença vocal em torno de 2-4 kHz, elimina ruídos de fundo entre as palavras e aplica um limitador dinâmico para uma fala clara e consistente."
+
+#: convertMP3toMP4.py:128
+msgid "Cyan"
+msgstr "Ciano"
+
+#: mp3_mixdown.py:123
+msgid "Dance / EDM"
+msgstr "Dança / EDM"
+
+#: mp3_mixdown.py:727
+msgid "De-esser (Soften Harsh S Sounds)"
+msgstr "De-esser (Suavizar Sons S Asperos)"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency"
+msgstr "Frequência do De-esser"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency (0 low to 100 high):"
+msgstr "Frequência do De-esser (0 grave a 100 agudo):"
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity"
+msgstr "Intensidade do De-esser"
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity (%):"
+msgstr "Intensidade do De-esser (%):"
+
+#: record.py:489
+msgid "Default"
+msgstr "Padrão"
+
+#: mp3_mixdown.py:821
+msgid "Delay (ms):"
+msgstr "Atraso (ms):"
+
+#: mp3_mixdown.py:822
+msgid "Delayed Side:"
+msgstr "Lado com Atraso:"
+
+#: mp3_mixdown.py:455
+msgid "Delete"
+msgstr "Excluir"
+
+#: mp3_mixdown.py:1265
+msgid "Delete My Preset"
+msgstr "Excluir meu perfil"
+
+#: mp3_mixdown.py:1227
+msgid "Delete Preset"
+msgstr "Excluir perfil"
+
+#: mp3_mixdown.py:1229
+msgid "Delete Preset (none saved)"
+msgstr "Excluir perfil (nenhum salvo)"
+
+#: resizeImage.py:147
+#: resizeImage.py:332
+msgid "Delete Selected Files"
+msgstr "Excluir arquivos selecionados"
+
+#: merge.py:869
+msgid "Delete Track"
+msgstr "Excluir faixa"
+
+#: profiles.py:32
+msgid "Delete profile"
+msgstr "Excluir perfil"
+
+#: mp3_mixdown.py:1265
+msgid "Delete the preset {}?"
+msgstr "Deseja excluir o perfil {}?"
+
+#: mp3_mixdown.py:818
+msgid "Depth (%):"
+msgstr "Profundidade (%):"
+
+#: mp3Gain.py:212
+msgid "Destination Folder"
+msgstr "Pasta de destino"
+
+#: splitAlbumByTracks.py:406
+#: splitTrackBySilent.py:212
+msgid "Detection"
+msgstr "Detecção"
+
+#: resizeImage.py:273
+msgid "Dimensions"
+msgstr "Dimensões"
+
+#: mp3_mixdown.py:755
+msgid "Direction"
+msgstr "Direção"
+
+#: mp3_mixdown.py:752
+msgid "Direction:"
+msgstr "Direção:"
+
+#: mp3Gain.py:598
+#: mp3Gain.py:602
+#: mp3_mixdown.py:503
+msgid "Done"
+msgstr "Concluído"
+
+#: conversionSummary.py:18
+msgid "Done: {name}, saved as {output}"
+msgstr "Concluído: {name}, salvo como {output}"
+
+#: libInstaller.py:282
+msgid "Downloading audio libraries"
+msgstr "Baixando bibliotecas de áudio"
+
+#: update.py:244
+msgid "Downloading {name} {version}"
+msgstr "Baixando {name} {version}"
+
+#: mp3_mixdown.py:64
+msgid "Dreamy Chorus & Wide"
+msgstr "Refrão sonhado e amplo"
+
+#: mp3_mixdown.py:909
+msgid "Drive (dB):"
+msgstr "Nível de saturação (dB):"
+
+#: mp3_mixdown.py:77
+msgid "Dull, muffled ambience as if heard through a wall or in a tiled room."
+msgstr "Ambiente opaco e abafado, como se fosse ouvido através de uma parede ou em uma sala com azulejos."
+
+#: merge.py:429
+msgid "Duration in seconds for cross-fading between tracks. Recommended value is 5 seconds."
+msgstr "Duração em segundos para a transição suave entre as faixas. O valor recomendado é 5 segundos."
+
+#: convertVideo.py:183
+msgid "Duration: ..."
+msgstr "Duração: ..."
+
+#: convertMP3toMP4.py:92
+#: splitAlbumByTracks.py:402
+#: splitAudio.py:69
+msgid "Duration: Calculating..."
+msgstr "Duração: Calculando..."
+
+#: splitAudio.py:145
+msgid "Duration: unknown"
+msgstr "Duração: desconhecida"
+
+#: convertMP3toMP4.py:169
+#: convertVideo.py:305
+#: splitAlbumByTracks.py:576
+#: splitAudio.py:147
+msgid "Duration: {}"
+msgstr "Duração: {}"
+
+#: mp3_mixdown.py:891
+msgid "Dynamic Normalizer (even out loud and quiet parts)"
+msgstr "Normalizador dinâmico (nivelar partes altas e baixas)"
+
+#: mp3_mixdown.py:892
+msgid "Dynamic Normalizer Frame Length"
+msgstr "Comprimento do quadro do normalizador dinâmico"
+
+#: mp3_mixdown.py:893
+msgid "Dynamic Normalizer Maximum Gain"
+msgstr "Ganho máximo do normalizador dinâmico"
+
+#: mp3_mixdown.py:592
+msgid "Dynamics"
+msgstr "Dinâmica"
+
+#: mp3_mixdown.py:883
+msgid "Dynamics && Limiter"
+msgstr "Dinâmica e Limitador"
+
+#: splitAlbumByTracks.py:413
+msgid "E&xpected number of tracks (0 = not known, used in automatic mode):"
+msgstr "&Número esperado de faixas (0 = desconhecido, usado no modo automático):"
+
+#: mp3_mixdown.py:825
+msgid "Echo Delay"
+msgstr "Atraso do eco"
+
+#: mp3_mixdown.py:825
+msgid "Echo Delay (ms):"
+msgstr "Atraso do eco (ms):"
+
+#: mp3_mixdown.py:586
+msgid "Effect settings"
+msgstr "Configurações de efeito"
+
+#: mp3_mixdown.py:584
+msgid "Effect settings (use Ctrl+Tab to change tab):"
+msgstr "Configurações de efeito (use Ctrl+Tab para mudar de aba):"
+
+#: mp3_mixdown.py:1295
+msgid "Effect summary"
+msgstr "Resumo do efeito"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix"
+msgstr "Mixagem de efeitos"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix (% of Chorus, Modulation, Haas, Reverb, Room, Muffled, Frequency Shift):"
+msgstr "Mixagem de efeitos (% de Coro, Modulação, Haas, Reeverb, Sala, Abafado, Deslocamento de frequência):"
+
+#: mp3_mixdown.py:216
+msgid "Effects Mix is 0 percent, so Chorus, Modulation, Haas, Reverb and Room effects will not be heard."
+msgstr "A mixagem de efeitos está em 0 porcento, portanto os efeitos Coro, Modulação, Haas, Reverb e Sala não serão ouvidos."
+
+#: mp3_mixdown.py:1383
+msgid "Effects that conflict"
+msgstr "Efeitos que entram em conflito"
+
+#: mp3_mixdown.py:782
+msgid "Enable Bass / Treble Equalization"
+msgstr "Ativar equalização de Graves / Agudos"
+
+#: merge.py:419
+msgid "Enable Cross-fade between tracks"
+msgstr "Ativar transição suave entre as faixas"
+
+#: Trim.py:365
+msgid "Enable Fade In/Out"
+msgstr "Ativar esmaecer ao entrar/sair"
+
+#: merge.py:445
+msgid "Encoding Method"
+msgstr "Método de codificação"
+
+#: mp3_mixdown.py:992
+#: mp3_mixdown.py:1064
+msgid "End Second:"
+msgstr "Segundo final:"
+
+#: Trim.py:376
+msgid "End Time (100% volume):"
+msgstr "Tempo final (100% de volume):"
+
+#: Trim.py:194
+msgid "End Time (cut off this much from the end of each file):"
+msgstr "Tempo final (cortar esta quantidade do final de cada arquivo):"
+
+#: Trim.py:194
+#: Trim.py:323
+#: Trim.py:391
+msgid "End Time:"
+msgstr "Tempo final:"
+
+#: Trim.py:730
+msgid "End time cannot be greater than file duration"
+msgstr "O tempo final não pode ser maior que a duração do arquivo"
+
+#: mp3_mixdown.py:47
+msgid "Enhanced low frequencies with controlled peaks."
+msgstr "Baixas frequências melhoradas com picos controlados."
+
+#: mp3_mixdown.py:780
+msgid "Equalization"
+msgstr "Equalização"
+
+#: mp3_mixdown.py:590
+msgid "Equalizer"
+msgstr "Equalizador"
+
+#: mp3_mixdown.py:555
+msgid "Equalizer (choose a music style)"
+msgstr "Equalizador (escolha um estilo musical)"
+
+#: Trim.py:660
+#: resizeImage.py:93
+#: splitAudio.py:179
+msgid "Error"
+msgstr "Erro"
+
+#: mp3_mixdown.py:184
+msgid "Error function"
+msgstr "Função de erro"
+
+#: video.py:115
+msgid "Error getting video information"
+msgstr "Erro ao obter informações do vídeo"
+
+#: mp3_mixdown.py:888
+msgid "Expander / Compand (Night Mode)"
+msgstr "Expansor / Compressor (Modo Noturno)"
+
+#: mp3_mixdown.py:183
+msgid "Exponential"
+msgstr "Exponencial"
+
+#: addonCore.py:254
+#: addonCore.py:452
+#: audioExtract.py:123
+msgid "Extract Audio"
+msgstr "Extrair áudio"
+
+#: audioExtract.py:258
+msgid "Extracting"
+msgstr "Extraindo"
+
+#: convertAudio.py:74
+msgid "FLAC Compression:"
+msgstr "Compressão FLAC:"
+
+#: merge.py:384
+msgid "Fade &in (seconds):"
+msgstr "Esmaecer na &entrada (segundos):"
+
+#: Trim.py:371
+msgid "Fade In"
+msgstr "Esmaecer na entrada"
+
+#: Trim.py:386
+msgid "Fade Out"
+msgstr "Esmaecer"
+
+#: Trim.py:361
+msgid "Fade Settings"
+msgstr "Configurações de esmaecimento"
+
+#: merge.py:389
+msgid "Fade o&ut (seconds):"
+msgstr "Esmaecer e&ntre (segundos):"
+
+#: merge.py:435
+msgid "Fade-in for Next Track (seconds):"
+msgstr "Esmaecer entrada para a próxima faixa (segundos):"
+
+#: resizeImage.py:762
+msgid "Failed"
+msgstr "Falhou"
+
+#: mp3Gain.py:493
+msgid "Failed to apply gain to {name}: {reason}"
+msgstr "Falha ao aplicar ganho a {name}: {reason}"
+
+#: mp3Gain.py:483
+#: mp3Gain.py:502
+msgid "Failed to apply gain to {}"
+msgstr "Falha ao aplicar ganho a {}"
+
+#: convertMP3toMP4.py:311
+#: merge.py:1078
+msgid "Failed to create file list"
+msgstr "Falha ao criar lista de arquivos"
+
+#: addonCore.py:545
+msgid "Failed to get image info: {}"
+msgstr "Falha ao obter informações da imagem: {}"
+
+#: addonCore.py:557
+msgid "Failed to get video info: {}"
+msgstr "Falha ao obter informações do vídeo: {}"
+
+#: addonCore.py:387
+msgid "Failed to open {name} dialog: {error}"
+msgstr "Falha ao abrir a caixa de diálogo {name}: {error}"
+
+#: mp3_mixdown.py:1506
+msgid "Failed to process {name}: {reason}"
+msgstr "Falha ao processar {name}: {reason}"
+
+#: mp3_mixdown.py:1496
+#: mp3_mixdown.py:1515
+msgid "Failed to process {}"
+msgstr "Falha ao processar {}"
+
+#: splitAudio.py:310
+msgid "Failed to split audio file"
+msgstr "Falha ao dividir arquivo de áudio"
+
+#: splitAlbumByTracks.py:990
+msgid "Failed to split the audio file"
+msgstr "Falha ao dividir o arquivo de áudio"
+
+#: splitTrackBySilent.py:790
+msgid "Failed to trim the audio files"
+msgstr "Falha ao cortar os arquivos de áudio"
+
+#: resizeImage.py:764
+msgid "Failed: {name} ({reason})"
+msgstr "Falhou: {name} ({reason})"
+
+#: conversionSummary.py:16
+msgid "Failed: {name}. {reason}"
+msgstr "Falhou: {name}. {reason}"
+
+#: mp3_mixdown.py:749
+#: mp3_mixdown.py:767
+msgid "Fast Speed"
+msgstr "Velocidade rápida"
+
+#: mp3_mixdown.py:765
+msgid "Fast Speed (fast-forward)"
+msgstr "Velocidade rápida (avanço rápido)"
+
+#: mp3_mixdown.py:766
+msgid "Fast Speed ({low}x to {high}x):"
+msgstr "Velocidade alta ({low}x a {high}x):"
+
+#: mp3_mixdown.py:753
+msgid "Fast-forward (normal direction)"
+msgstr "Avanço rápido (direção normal)"
+
+#: Trim.py:479
+#: convertAudio.py:189
+msgid "File Duration: Calculating..."
+msgstr "Duração do arquivo: Calculando..."
+
+#: convertAudio.py:329
+msgid "File Duration: {}"
+msgstr "Duração do arquivo: {}"
+
+#: resizeImage.py:274
+msgid "File Size"
+msgstr "Tamanho do arquivo"
+
+#: Trim.py:625
+msgid "File duration: {duration}; Trim period: {period} seconds{fade_info}"
+msgstr "Duração do arquivo: {duration}; Período de corte: {period} segundos{fade_info}"
+
+#: image.py:197
+#: video.py:105
+msgid "File not found"
+msgstr "Arquivo não encontrado"
+
+#: merge.py:1033
+msgid "File not found: {}"
+msgstr "Arquivo não encontrado: {}"
+
+#: mp3_mixdown.py:455
+#: resizeImage.py:332
+msgid "Files"
+msgstr "Arquivos"
+
+#: convertAudio.py:180
+#: convertVideo.py:174
+msgid "Files to Convert"
+msgstr "Arquivos para converter"
+
+#: merge.py:349
+#: merge.py:876
+msgid "Files to Merge"
+msgstr "Arquivos para mesclar"
+
+#: Trim.py:298
+msgid "Files to Trim"
+msgstr "Arquivos para cortar"
+
+#: mp3Quality.py:90
+msgid "Files:"
+msgstr "Arquivos:"
+
+#: resizeImage.py:778
+msgid "Finished with errors"
+msgstr "Concluído com erros"
+
+#: mp3_mixdown.py:177
+# keep-identical
+msgid "Flanger"
+msgstr "Flanger"
+
+#: mp3_mixdown.py:815
+# keep-identical
+msgid "Flanger / Phaser / Tremolo / Vibrato"
+msgstr "Flanger / Phaser / Tremolo / Vibrato"
+
+#: mp3_mixdown.py:40
+msgid "Flat / Default"
+msgstr "Plano / Padrão"
+
+#: mp3_mixdown.py:142
+msgid "Folk / Acoustic"
+msgstr "Folk / Acústico"
+
+#: resizeImage.py:157
+msgid "For single file only"
+msgstr "Apenas para arquivo único"
+
+#: resizeImage.py:258
+msgid "Format:"
+msgstr "Formato:"
+
+#: mp3_mixdown.py:892
+msgid "Frame Length (ms):"
+msgstr "Comprimento do quadro (ms):"
+
+#: convertVideo.py:185
+msgid "Frame rate: ..."
+msgstr "Taxa de quadros: ..."
+
+#: convertVideo.py:311
+msgid "Frame rate: {}"
+msgstr "Taxa de quadros: {}"
+
+#: mp3_mixdown.py:940
+msgid "Frequency Shift"
+msgstr "Deslocamento de frequência"
+
+#: mp3_mixdown.py:939
+msgid "Frequency Shift (robot voice)"
+msgstr "Deslocamento de frequência (voz de robô)"
+
+#: mp3Quality.py:115
+msgid "Frequency:"
+msgstr "Frequência:"
+
+#: mp3_mixdown.py:999
+msgid "Full Left"
+msgstr "Totalmente à esquerda"
+
+#: mp3_mixdown.py:999
+msgid "Full Right"
+msgstr "Totalmente à direita"
+
+#: mp3_mixdown.py:886
+msgid "Gain (dB):"
+msgstr "Ganho (dB):"
+
+#: merge.py:358
+msgid "Gap Between Tracks"
+msgstr "Intervalo entre faixas"
+
+#: mp3_mixdown.py:718
+msgid "Gate Threshold (dB):"
+msgstr "Limite da porta de ruído (dB):"
+
+#: mp3_mixdown.py:1579
+msgid "Generating preview: {}"
+msgstr "Gerando pré-visualização: {}"
+
+#: mp3_mixdown.py:181
+msgid "Gentle (lower very quiet noise)"
+msgstr "Suave (reduzir ruídos muito baixos)"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Good"
+msgstr "Bom"
+
+#: convertMP3toMP4.py:128
+msgid "Gray"
+msgstr "Cinza"
+
+#: convertMP3toMP4.py:127
+msgid "Green"
+msgstr "Verde"
+
+#: mp3_mixdown.py:821
+msgid "Haas Delay"
+msgstr "Atraso Haas"
+
+#: mp3_mixdown.py:191
+msgid "Haas Effect"
+msgstr "Efeito Haas"
+
+#: mp3_mixdown.py:820
+msgid "Haas Effect (wide stereo without an echo)"
+msgstr "Efeito Haas (estéreo amplo sem eco)"
+
+#: mp3_mixdown.py:179
+# keep-identical
+msgid "Hall"
+msgstr "Hall"
+
+#: resizeImage.py:188
+msgid "Height (pixels):"
+msgstr "Altura (pixels):"
+
+#: mp3_mixdown.py:789
+msgid "High Gain @ 8 kHz (dB):"
+msgstr "Ganho de agudos em 8 kHz (dB):"
+
+#: mp3_mixdown.py:128
+msgid "Hip-Hop"
+msgstr "Hip-Hop"
+
+#: addonCore.py:238
+msgid "Image Info"
+msgstr "Informações da imagem"
+
+#: addonCore.py:286
+msgid "Image Info: {info}"
+msgstr "Informações da imagem: {info}"
+
+#: convertMP3toMP4.py:172
+msgid "Image files (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
+msgstr "Arquivos de imagem (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
+
+#: resizeImage.py:784
+msgid "Image processing complete! Check the output information list for results."
+msgstr "Processamento de imagem concluído! Verifique a lista de informações de saída para ver os resultados."
+
+#: resizeImage.py:780
+msgid "Image processing finished, {count} file(s) failed. Check the output information list for results."
+msgstr "Processamento de imagem concluído, {count} arquivo(s) falharam. Verifique a lista de informações de saída para ver os resultados."
+
+#: mp3_mixdown.py:59
+msgid "Immersive 3D headphone experience with real stereo width and warm reverb."
+msgstr "Experiência imersiva de fone de ouvido 3D com largura estéreo real e reverberação aconchegante."
+
+#: splitAlbumByTracks.py:434
+msgid "Import &CUE sheet..."
+msgstr "Importar &CUE sheet..."
+
+#: merge.py:640
+msgid "In {}, the end must come after the start."
+msgstr "Em {}, o fim deve vir depois do início."
+
+#: resizeImage.py:137
+msgid "Input Files"
+msgstr "Arquivos de entrada"
+
+#: mp3_mixdown.py:937
+msgid "Intensity:"
+msgstr "Intensidade:"
+
+#: Trim.py:741
+msgid "Invalid fade-in range"
+msgstr "Intervalo de fade-in inválido"
+
+#: Trim.py:745
+msgid "Invalid fade-out range"
+msgstr "Intervalo de fade-out inválido"
+
+#: convertMP3toMP4.py:184
+msgid "Invalid image file: {}"
+msgstr "Arquivo de imagem inválido: {}"
+
+#: convertVideo.py:422
+msgid "Invalid target size"
+msgstr "Tamanho de destino inválido"
+
+#: splitAudio.py:200
+msgid "Invalid time format for track {:02d}"
+msgstr "Formato de tempo inválido para a faixa {:02d}"
+
+#: Trim.py:711
+#: splitAudio.py:176
+msgid "Invalid time format. Use seconds (e.g., 10), MM:SS (e.g., 1:30), or HH:MM:SS (e.g., 1:30:45)"
+msgstr "Formato de tempo inválido. Use segundos (ex.: 10), MM:SS (ex.: 1:30) ou HH:MM:SS (ex.: 1:30:45)"
+
+#: Trim.py:749
+msgid "Invalid time values"
+msgstr "Valores de tempo inválidos"
+
+#: mp3_mixdown.py:135
+# keep-identical
+msgid "Jazz"
+msgstr "Jazz"
+
+#: mp3Quality.py:108
+# keep-identical
+msgid "Joint Stereo"
+msgstr "Joint Stereo"
+
+#: mp3Gain.py:202
+msgid "Keep in Same Folder"
+msgstr "Manter na mesma pasta"
+
+#: mp3Gain.py:208
+msgid "Keep the original &file names (save in a Gain subfolder)"
+msgstr "Manter os &nomes de arquivos originais (salvar em uma subpasta Gain)"
+
+#: mp3_mixdown.py:746
+msgid "Keep the original pitch (key)"
+msgstr "Manter o tom original (tecla)"
+
+#: mp3_mixdown.py:840
+msgid "Keep the singer's voice in the center (only the music moves)"
+msgstr "Manter a voz do cantor no centro (apenas a música se move)"
+
+#: mp3_mixdown.py:192
+msgid "Keep voice in the center"
+msgstr "Manter a voz no centro"
+
+#: mp3_mixdown.py:905
+msgid "Knee Softness (dB, 9 is the default):"
+msgstr "Suavidade do joelho (dB, 9 é o padrão):"
+
+#: splitAudio.py:211
+msgid "Last track end time cannot exceed file duration"
+msgstr "O tempo de término da última faixa não pode exceder a duração do arquivo"
+
+#: mp3_mixdown.py:178
+msgid "Left"
+msgstr "Esquerda"
+
+#: resizeImage.py:227
+msgid "Left (pixels):"
+msgstr "Esquerda (pixels):"
+
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
+msgid "Left to Right"
+msgstr "Esquerda para direita"
+
+#: splitAlbumByTracks.py:419
+#: splitTrackBySilent.py:223
+msgid "Level of complete silence at the e&nd of a track (dB, lower keeps more of a fade out):"
+msgstr "Nível de silêncio completo no fi&nal de uma faixa (dB, valores menores mantêm mais o fade out):"
+
+#: mp3_mixdown.py:921
+msgid "Limit (dB):"
+msgstr "Limite (dB):"
+
+#: mp3_mixdown.py:921
+msgid "Limiter Limit"
+msgstr "Limite do limitador"
+
+#: mp3_mixdown.py:911
+# keep-identical
+msgid "Lo-fi / Bitcrusher"
+msgstr "Lo-fi / Bitcrusher"
+
+#: mp3_mixdown.py:912
+msgid "Lo-fi Bit Depth"
+msgstr "Profundidade de bits Lo-fi"
+
+#: mp3_mixdown.py:913
+msgid "Lo-fi Sample Reduction"
+msgstr "Redução de amostragem Lo-fi"
+
+#: mp3_mixdown.py:1221
+msgid "Load Preset"
+msgstr "Carregar predefinição"
+
+#: mp3_mixdown.py:1223
+msgid "Load Preset (none saved)"
+msgstr "Carregar predefinição (nenhuma salva)"
+
+#: merge.py:756
+msgid "Load Project..."
+msgstr "Carregar projeto..."
+
+#: merge.py:816
+msgid "Load merge project"
+msgstr "Carregar projeto de mesclagem"
+
+#: mp3_mixdown.py:1239
+msgid "Loaded preset {}"
+msgstr "Predefinição {} carregada"
+
+#: resizeImage.py:195
+msgid "Lock Aspect Ratio"
+msgstr "Bloquear proporção"
+
+#: mp3_mixdown.py:839
+#: mp3_mixdown.py:1068
+msgid "Loop Direction:"
+msgstr "Direção do loop:"
+
+#: convertMP3toMP4.py:115
+msgid "Loop Duration (seconds):"
+msgstr "Duração do loop (segundos):"
+
+#: mp3_mixdown.py:1057
+msgid "Loop Section {}"
+msgstr "Seção de loop {}"
+
+#: mp3_mixdown.py:1070
+msgid "Loop Section {} Direction"
+msgstr "Direção da seção de loop {}"
+
+#: mp3_mixdown.py:1066
+msgid "Loop Section {} End Second"
+msgstr "Segundo final da seção de loop {}"
+
+#: mp3_mixdown.py:1080
+msgid "Loop Section {} Speed"
+msgstr "Velocidade da seção de loop {}"
+
+#: mp3_mixdown.py:1062
+msgid "Loop Section {} Start Second"
+msgstr "Segundo inicial da seção de loop {}"
+
+#: mp3_mixdown.py:838
+#: mp3_mixdown.py:1073
+msgid "Loop Speed (Hz):"
+msgstr "Velocidade do loop (Hz):"
+
+#: mp3_mixdown.py:844
+msgid "Loop sections change the speed or turn the loop around for a time range. Outside the sections the loop above is used."
+msgstr "As seções de loop alteram a velocidade ou invertem o loop para um intervalo de tempo. Fora das seções, o loop acima é usado."
+
+#: convertAudio.py:68
+#: convertAudio.py:69
+msgid "Lossless (16-bit PCM)"
+msgstr "Sem perdas (PCM de 16 bits)"
+
+#: convertAudio.py:113
+#: convertAudio.py:114
+msgid "Lossless (ALAC)"
+msgstr "Sem perdas (ALAC)"
+
+#: mp3_mixdown.py:794
+msgid "Loudness Contour (smile curve for quiet listening)"
+msgstr "Contorno de sonoridade (curva em sorriso para audição silenciosa)"
+
+#: mp3_mixdown.py:795
+msgid "Loudness Contour Amount"
+msgstr "Intensidade do contorno de sonoridade"
+
+#: mp3_mixdown.py:915
+msgid "Loudness Normalization (EBU R128)"
+msgstr "Normalização de sonoridade (EBU R128)"
+
+#: mp3_mixdown.py:916
+msgid "Loudness Normalization Target"
+msgstr "Alvo de normalização de sonoridade"
+
+#: mp3_mixdown.py:917
+msgid "Loudness Normalization True Peak"
+msgstr "Pico verdadeiro de normalização de sonoridade"
+
+#: mp3_mixdown.py:1541
+msgid "Loudness of {name}: before {before}, after {after} LUFS"
+msgstr "Sonoridade de {name}: antes {before}, depois {after} LUFS"
+
+#: mp3_mixdown.py:787
+msgid "Low Gain @ 100 Hz (dB):"
+msgstr "Ganho de graves a 100 Hz (dB):"
+
+#: record.py:513
+msgid "Lowers steady background noise picked up between spoken words. Only applies when Audio Processing is set to Default."
+msgstr "Reduz o ruído de fundo constante captado entre as palavras faladas. Aplica-se apenas quando o Processamento de Áudio está definido como Padrão."
+
+#: convertAudio.py:102
+msgid "M4R Quality:"
+msgstr "Qualidade M4R:"
+
+#: addonCore.py:256
+#: addonCore.py:509
+#: mp3Gain.py:111
+msgid "MP3 Gain"
+msgstr "Ganho de MP3"
+
+#: mp3Gain.py:605
+msgid "MP3 Gain finished: {ok} done, {failed} failed"
+msgstr "Ganho de MP3 concluído: {ok} concluídos, {failed} falharam"
+
+#: mp3Gain.py:353
+msgid "MP3 Gain is already processing files"
+msgstr "O MP3 Gain já está processando arquivos"
+
+#: mp3Gain.py:607
+msgid "MP3 Gain processing complete"
+msgstr "Processamento do MP3 Gain concluído"
+
+#: mp3Gain.py:135
+#: mp3Gain.py:284
+#: mp3Gain.py:299
+msgid "MP3 Gain: {} files"
+msgstr "MP3 Gain: {} arquivos"
+
+#: record.py:472
+#: record.py:587
+msgid "MP3 Quality (kbps):"
+msgstr "Qualidade MP3 (kbps):"
+
+#: addonCore.py:257
+#: addonCore.py:516
+#: mp3Quality.py:67
+msgid "MP3 Quality Modifier"
+msgstr "Modificador de qualidade MP3"
+
+#: convertAudio.py:60
+#: convertAudio.py:210
+msgid "MP3 Quality:"
+msgstr "Qualidade MP3:"
+
+#: mp3Gain.py:178
+msgid "MP3/WAV Files"
+msgstr "Arquivos MP3/WAV"
+
+#: mp3_mixdown.py:418
+msgid "MP3/WAV files (*.mp3;*.wav)|*.mp3;*.wav"
+msgstr "Arquivos MP3/WAV (*.mp3;*.wav)|*.mp3;*.wav"
+
+#: convertMP3toMP4.py:128
+# keep-identical
+msgid "Magenta"
+msgstr "Magenta"
+
+#: mp3_mixdown.py:904
+msgid "Makeup Gain (dB):"
+msgstr "Ganho de compensação (dB):"
+
+#: mp3_mixdown.py:897
+msgid "Maximum Expansion (times):"
+msgstr "Expansão máxima (vezes):"
+
+#: mp3_mixdown.py:893
+msgid "Maximum Gain (times):"
+msgstr "Ganho máximo (vezes):"
+
+#: mp3_mixdown.py:1428
+#: mp3_mixdown.py:1532
+msgid "Measuring loudness: {}"
+msgstr "Medindo a intensidade: {}"
+
+#: mp3_mixdown.py:179
+msgid "Medium Room"
+msgstr "Sala média"
+
+#: addonCore.py:422
+#: merge.py:473
+#: merge.py:1217
+msgid "Merge"
+msgstr "Mesclar"
+
+#: addonCore.py:259
+#: merge.py:280
+msgid "Merge MP3"
+msgstr "Mesclar MP3"
+
+#: merge.py:1223
+msgid "Merge complete!"
+msgstr "Mesclagem concluída!"
+
+#: merge.py:1230
+msgid "Merge failed."
+msgstr "Falha na mesclagem."
+
+#: merge.py:1232
+msgid "Merge failed: {}"
+msgstr "Falha na mesclagem: {}"
+
+#: merge.py:765
+msgid "Merge projects (*.json)|*.json|Text files (*.txt)|*.txt"
+msgstr "Projetos de mesclagem (*.json)|*.json|Arquivos de texto (*.txt)|*.txt"
+
+#: merge.py:817
+msgid "Merge projects (*.json;*.txt)|*.json;*.txt"
+msgstr "Mesclar projetos (*.json;*.txt)|*.json;*.txt"
+
+#: merge.py:327
+msgid "Merge selected sections of tracks"
+msgstr "Mesclar seções selecionadas de faixas"
+
+#: merge.py:590
+msgid "Merge selected sections of tracks. Select a track, then set where its section starts and ends."
+msgstr "Mesclar seções selecionadas de faixas. Selecione uma faixa e defina onde a seção começa e termina."
+
+#: merge.py:1225
+msgid "Merge successful. Saved as: {}"
+msgstr "Mesclagem bem-sucedida. Salvo como: {}"
+
+#: merge.py:327
+#: merge.py:589
+msgid "Merge whole tracks"
+msgstr "Mesclar faixas inteiras"
+
+#: merge.py:592
+msgid "Merge with a fade at each section. Select a track, then set its section and its fade in and fade out."
+msgstr "Mesclar com um fade em cada seção. Selecione uma faixa e defina sua seção, além do fade in e fade out."
+
+#: merge.py:328
+msgid "Merge with fade at each section"
+msgstr "Mesclar com fade em cada seção"
+
+#: merge.py:328
+msgid "Merge with gap or silence between tracks"
+msgstr "Mesclar com intervalo ou silêncio entre as faixas"
+
+#: merge.py:591
+msgid "Merge with silence between tracks. Set how many seconds of silence to leave between the tracks."
+msgstr "Mesclar com silêncio entre as faixas. Defina quantos segundos de silêncio deixar entre as faixas."
+
+#: merge.py:1209
+msgid "Merging: {}%"
+msgstr "Mesclando: {}%"
+
+#: mp3_mixdown.py:160
+# keep-identical
+msgid "Metal"
+msgstr "Metal"
+
+#: record.py:417
+msgid "Microphone Only"
+msgstr "Apenas microfone"
+
+#: record.py:485
+msgid "Microphone Volume"
+msgstr "Volume do microfone"
+
+#: mp3_mixdown.py:788
+msgid "Mid Gain @ 1 kHz (dB):"
+msgstr "Ganho de médios @ 1 kHz (dB):"
+
+#: addonCore.py:258
+#: addonCore.py:524
+#: mp3_mixdown.py:258
+# keep-identical
+msgid "Mixdown"
+msgstr "Mixdown"
+
+#: mp3_mixdown.py:510
+msgid "Mixdown finished: {ok} done, {failed} failed"
+msgstr "Mixdown concluído: {ok} concluído(s), {failed} falha(s)"
+
+#: mp3_mixdown.py:460
+#: mp3_mixdown.py:1558
+#: mp3_mixdown.py:1611
+msgid "Mixdown is already processing files"
+msgstr "O Mixdown já está processando arquivos"
+
+#: mp3_mixdown.py:512
+msgid "Mixdown processing complete"
+msgstr "Processamento do Mixdown concluído"
+
+#: mp3_mixdown.py:287
+#: mp3_mixdown.py:426
+#: mp3_mixdown.py:441
+#: mp3_mixdown.py:472
+msgid "Mixdown: {} files"
+msgstr "Mixdown: {} arquivos"
+
+#: merge.py:330
+msgid "Mode"
+msgstr "Modo"
+
+#: mp3Quality.py:100
+msgid "Mode:"
+msgstr "Modo:"
+
+#: mp3Gain.py:238
+msgid "Modify Gain"
+msgstr "Modificar ganho"
+
+#: mp3_mixdown.py:818
+msgid "Modulation Depth"
+msgstr "Profundidade de modulação"
+
+#: mp3_mixdown.py:817
+msgid "Modulation Rate"
+msgstr "Taxa de modulação"
+
+#: mp3Quality.py:105
+msgid "Modus"
+msgstr "Modo"
+
+#: mp3Quality.py:108
+#: mp3Quality.py:126
+# keep-identical
+msgid "Mono"
+msgstr "Mono"
+
+#: mp3_mixdown.py:176
+msgid "Mono to Stereo (same sound in both ears)"
+msgstr "Mono para estéreo (mesmo som em ambos os ouvidos)"
+
+#: mp3_mixdown.py:210
+msgid "More than one speed effect is on; together they change the speed {factor:.2f} times."
+msgstr "Mais de um efeito de velocidade está ativo; juntos eles alteram a velocidade em {factor:.2f} vezes."
+
+#: merge.py:868
+msgid "Move Down"
+msgstr "Mover para baixo"
+
+#: merge.py:867
+msgid "Move Up"
+msgstr "Mover para cima"
+
+#: merge.py:978
+msgid "Moved down to position {}"
+msgstr "Movido para baixo para a posição {}"
+
+#: merge.py:968
+msgid "Moved up to position {}"
+msgstr "Movido para cima para a posição {}"
+
+#: mp3_mixdown.py:832
+msgid "Muffle Cutoff"
+msgstr "Corte de abafamento"
+
+#: mp3_mixdown.py:832
+msgid "Muffle Cutoff (Hz):"
+msgstr "Corte de abafamento (Hz):"
+
+#: mp3_mixdown.py:76
+#: mp3_mixdown.py:831
+msgid "Muffled Room (Pub / Bathroom)"
+msgstr "Sala abafada (pub / banheiro)"
+
+#: mp3_mixdown.py:827
+msgid "Multi-Room Reverb"
+msgstr "Reverb multi-sala"
+
+#: convertAudio.py:250
+#: mp3Quality.py:127
+msgid "Music"
+msgstr "Música"
+
+#: mp3_mixdown.py:94
+msgid "Music Master"
+msgstr "Mestre de música"
+
+#: mp3_mixdown.py:564
+msgid "Music Style"
+msgstr "Estilo musical"
+
+#: mp3_mixdown.py:562
+msgid "Music Style:"
+msgstr "Estilo musical:"
+
+#: mp3_mixdown.py:1242
+msgid "Name for this preset:"
+msgstr "Nome para esta predefinição:"
+
+#: mp3_mixdown.py:181
+msgid "Night Mode (quiet parts up, loud parts down)"
+msgstr "Modo noturno (partes baixas mais altas, partes altas mais baixas)"
+
+#: mp3_mixdown.py:175
+msgid "Nightcore (faster and higher)"
+msgstr "Nightcore (mais rápido e mais alto)"
+
+#: mp3_mixdown.py:773
+msgid "Nightcore / Slowed (pitch follows speed)"
+msgstr "Nightcore / Lento (o tom acompanha a velocidade)"
+
+#: mp3_mixdown.py:775
+msgid "Nightcore Amount"
+msgstr "Intensidade do Nightcore"
+
+#: mp3_mixdown.py:771
+msgid "Nightcore and Slowed"
+msgstr "Nightcore e Lento"
+
+#: mp3Gain.py:301
+#: mp3_mixdown.py:443
+msgid "No MP3 or WAV files found in the selected folder."
+msgstr "Nenhum arquivo MP3 ou WAV encontrado na pasta selecionada."
+
+#: audioExtract.py:196
+msgid "No audio"
+msgstr "Sem áudio"
+
+#: merge.py:952
+msgid "No audio files were found in that folder."
+msgstr "Nenhum arquivo de áudio foi encontrado nessa pasta."
+
+#: mp3_mixdown.py:1290
+msgid "No effects are switched on."
+msgstr "Nenhum efeito está ativado."
+
+#: record.py:366
+msgid "No file saved"
+msgstr "Nenhum arquivo salvo"
+
+#: image.py:228
+#: video.py:142
+msgid "No files selected"
+msgstr "Nenhum arquivo selecionado"
+
+#: mp3Quality.py:250
+msgid "No new files found"
+msgstr "Nenhum arquivo novo encontrado"
+
+#: splitTrackBySilent.py:471
+msgid "No silence to trim was found with these settings."
+msgstr "Nenhum silêncio para cortar foi encontrado com estas configurações."
+
+#: splitAlbumByTracks.py:747
+msgid "No silent gaps found"
+msgstr "Nenhuma pausa silenciosa encontrada"
+
+#: splitAlbumByTracks.py:748
+msgid "No silent gaps were found in this file. Try a higher silence level, or set the minimum silence to 0.5."
+msgstr "Nenhuma pausa silenciosa foi encontrada neste arquivo. Tente um nível de silêncio maior ou defina o silêncio mínimo como 0,5."
+
+#: splitTrackBySilent.py:610
+msgid "No track has silence to trim."
+msgstr "Nenhuma faixa tem silêncio para cortar."
+
+#: merge.py:936
+msgid "No track was added"
+msgstr "Nenhuma faixa foi adicionada"
+
+#: splitAlbumByTracks.py:726
+msgid "No usable tracks were found in this CUE sheet for this file."
+msgstr "Nenhuma faixa utilizável foi encontrada nesta folha CUE para este arquivo."
+
+#: mp3_mixdown.py:588
+msgid "Noise"
+msgstr "Ruído"
+
+#: mp3_mixdown.py:715
+msgid "Noise Floor Level"
+msgstr "Nível do piso de ruído"
+
+#: mp3_mixdown.py:715
+msgid "Noise Floor Level (dB):"
+msgstr "Nível do piso de ruído (dB):"
+
+#: mp3_mixdown.py:717
+msgid "Noise Gate (Cut Background Noise Between Words)"
+msgstr "Porta de ruído (cortar ruído de fundo entre as palavras)"
+
+#: mp3_mixdown.py:718
+msgid "Noise Gate Threshold"
+msgstr "Limite da porta de ruído"
+
+#: mp3_mixdown.py:204
+msgid "Noise Gate and Expander both lower quiet sounds, so they may cut them twice."
+msgstr "O Gate de Ruído e o Expansor reduzem sons baixos, portanto podem cortá-los duas vezes."
+
+#: mp3_mixdown.py:712
+msgid "Noise Reduction"
+msgstr "Redução de Ruído"
+
+#: mp3_mixdown.py:714
+msgid "Noise Reduction / Suppression (ANR)"
+msgstr "Redução / Supressão de Ruído (ANR)"
+
+#: convertMP3toMP4.py:127
+#: convertMP3toMP4.py:131
+#: convertMP3toMP4.py:292
+msgid "None"
+msgstr "Nenhum"
+
+#: Trim.py:1018
+msgid "None of the selected files can be trimmed with these settings."
+msgstr "Nenhum dos arquivos selecionados pode ser cortado com estas configurações."
+
+#: merge.py:834
+msgid "None of the tracks of this project could be found."
+msgstr "Nenhuma das faixas deste projeto pôde ser encontrada."
+
+#: resizeImage.py:249
+#: resizeImage.py:251
+#: resizeImage.py:540
+#: resizeImage.py:541
+# keep-identical
+msgid "Normal"
+msgstr "Normal"
+
+#: mp3_mixdown.py:83
+msgid "Normalizes loudness to the international streaming/broadcast standard (-16 LUFS, -1.5 dBTP true peak) so exports sound consistent on YouTube and podcast platforms."
+msgstr "Normaliza a intensidade sonora para o padrão internacional de streaming/transmissão (-16 LUFS, -1.5 dBTP de pico verdadeiro) para que as exportações soem consistentes no YouTube e em plataformas de podcast."
+
+#: record.py:546
+msgid "Not available - check libs/recorder_backend.py"
+msgstr "Indisponível - verifique libs/recorder_backend.py"
+
+#: Trim.py:451
+msgid "Note: Video trimming preserves original quality by default. No re-encoding is performed."
+msgstr "Nota: O corte de vídeo preserva a qualidade original por padrão. Nenhuma re-codificação é realizada."
+
+#: record.py:583
+msgid "Note: WAV format uses uncompressed audio"
+msgstr "Nota: O formato WAV usa áudio não compactado"
+
+#: convertAudio.py:236
+msgid "Note: You can now convert files to the same format (e.g., MP3 to MP3) to change quality, volume, or sample rate."
+msgstr "Nota: Agora você pode converter arquivos para o mesmo formato (por exemplo, MP3 para MP3) para alterar a qualidade, o volume ou a taxa de amostragem."
+
+#: Trim.py:725
+msgid "Nothing is left of this file after applying the common start and end time."
+msgstr "Não sobra nada deste arquivo após a aplicação do tempo de início e fim comum."
+
+#: mp3_mixdown.py:851
+msgid "Number of Loop Sections"
+msgstr "Número de Seções de Loop"
+
+#: mp3_mixdown.py:848
+msgid "Number of Loop Sections (0 = one steady loop):"
+msgstr "Número de Seções de Loop (0 = um loop contínuo):"
+
+#: mp3_mixdown.py:868
+msgid "Number of Sections"
+msgstr "Número de Seções"
+
+#: mp3_mixdown.py:865
+msgid "Number of Sections:"
+msgstr "Número de Seções:"
+
+#: splitAudio.py:75
+msgid "Number of tracks:"
+msgstr "Número de faixas:"
+
+#: convertAudio.py:88
+msgid "OGG Quality:"
+msgstr "Qualidade OGG:"
+
+#: convertVideo.py:533
+msgid "Only the unfinished conversions will run now. Convert the other files again afterwards."
+msgstr "Apenas as conversões inacabadas serão executadas agora. Converta os outros arquivos novamente depois."
+
+#: profiles.py:92
+msgid "Only your own profiles can be deleted"
+msgstr "Apenas seus próprios perfis podem ser excluídos"
+
+#: convertAudio.py:95
+msgid "Opus Quality:"
+msgstr "Qualidade Opus:"
+
+#: convertMP3toMP4.py:128
+msgid "Orange"
+msgstr "Laranja"
+
+#: convertAudio.py:17
+msgid "Original audio (no re-encoding)"
+msgstr "Áudio original (sem re-codificação)"
+
+#: resizeImage.py:154
+msgid "Output Filename Pattern:"
+msgstr "Padrão de nome do arquivo de saída:"
+
+#: Trim.py:461
+#: merge.py:411
+msgid "Output Filename:"
+msgstr "Nome do arquivo de saída:"
+
+#: convertAudio.py:198
+#: convertVideo.py:196
+msgid "Output Format:"
+msgstr "Formato de saída:"
+
+#: resizeImage.py:270
+msgid "Output Information"
+msgstr "Informações de saída"
+
+#: resizeImage.py:272
+msgid "Output Name"
+msgstr "Nome de saída"
+
+#: Trim.py:461
+msgid "Output Names (automatic):"
+msgstr "Nomes de saída (automático):"
+
+#: Trim.py:313
+msgid "Output Type"
+msgstr "Tipo de saída"
+
+#: resizeImage.py:163
+msgid "Output folder:"
+msgstr "Pasta de saída:"
+
+#: merge.py:420
+msgid "Overlap the end of each track with the beginning of the next: the first track fades out while the next one plays"
+msgstr "Sobrepor o final de cada faixa com o começo da próxima: a primeira faixa desaparece gradualmente enquanto a próxima é reproduzida"
+
+#: mp3_mixdown.py:1010
+msgid "Pan Amount (%):"
+msgstr "Quantidade de panorama (%):"
+
+#: mp3_mixdown.py:996
+msgid "Pan Direction:"
+msgstr "Direção do panorama:"
+
+#: mp3_mixdown.py:212
+msgid "Panning sections are counted on the timeline after speed, rewind or silence trimming, not on the original file."
+msgstr "As seções de panorama são contadas na linha do tempo após a velocidade, retrocesso ou corte de silêncio, e não no arquivo original."
+
+#: mp3_mixdown.py:789
+msgid "Parametric EQ High Gain"
+msgstr "Ganho alto do EQ paramétrico"
+
+#: mp3_mixdown.py:787
+msgid "Parametric EQ Low Gain"
+msgstr "Ganho baixo do EQ paramétrico"
+
+#: mp3_mixdown.py:788
+msgid "Parametric EQ Mid Gain"
+msgstr "Ganho médio do EQ paramétrico"
+
+#: conversionProgress.py:74
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:235
+#: convertMP3toMP4.py:317
+#: merge.py:1004
+#: merge.py:1085
+msgid "Pause"
+msgstr "Pausar"
+
+#: conversionProgress.py:243
+#: convertMP3toMP4.py:228
+msgid "Pause is not available for this conversion"
+msgstr "A pausa não está disponível para esta conversão"
+
+#: merge.py:997
+msgid "Pause is not available for this merge"
+msgstr "A pausa não está disponível para esta mesclagem"
+
+#: conversionProgress.py:234
+msgid "Pause is not available right now"
+msgstr "A pausa não está disponível no momento"
+
+#: conversionProgress.py:247
+msgid "Paused"
+msgstr "Pausado"
+
+#: convertMP3toMP4.py:233
+#: merge.py:1002
+msgid "Paused."
+msgstr "Pausado."
+
+#: mp3_mixdown.py:896
+msgid "Peak Level (%):"
+msgstr "Nível de Pico (%):"
+
+#: mp3_mixdown.py:177
+# keep-identical
+msgid "Phaser"
+msgstr "Phaser"
+
+#: convertMP3toMP4.py:97
+msgid "Photo List"
+msgstr "Lista de fotos"
+
+#: Trim.py:883
+msgid "Playing a {} second preview"
+msgstr "Reproduzindo uma prévia de {} segundos"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the beginning of the track"
+msgstr "Reproduzindo o início da faixa"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the end of the track"
+msgstr "Reproduzindo o final da faixa"
+
+#: merge.py:720
+msgid "Playing the section"
+msgstr "Reproduzindo a seção"
+
+#: splitAlbumByTracks.py:857
+msgid "Playing {seconds} seconds of track {number}"
+msgstr "Reproduzindo {seconds} segundos da faixa {number}"
+
+#: mp3_mixdown.py:1604
+msgid "Playing {}-second preview"
+msgstr "Reproduzindo prévia de {}- segundo"
+
+#: mp3_mixdown.py:1602
+msgid "Playing {}-second preview of the original"
+msgstr "Reproduzindo prévia de {}- segundo do original"
+
+#: mp3_mixdown.py:71
+msgid "Plays audio backward at an increased tempo."
+msgstr "Reproduzindo áudio para trás em ritmo acelerado."
+
+#: mp3Gain.py:372
+msgid "Please choose a destination folder, or turn on Keep in Same Folder."
+msgstr "Escolha uma pasta de destino ou ative Manter na Mesma Pasta."
+
+#: merge.py:1019
+msgid "Please enter an output filename."
+msgstr "Digite um nome de arquivo de saída."
+
+#: resizeImage.py:645
+msgid "Please enter an output folder"
+msgstr "Digite uma pasta de saída"
+
+#: record.py:651
+msgid "Please enter the full path of the destination folder."
+msgstr "Digite o caminho completo da pasta de destino."
+
+#: splitAudio.py:195
+msgid "Please fill in all time entries"
+msgstr "Preencha todas as entradas de tempo"
+
+#: mp3Gain.py:356
+msgid "Please select MP3 or WAV files first, using the Browse button."
+msgstr "Selecione arquivos MP3 ou WAV primeiro, usando o botão Procurar."
+
+#: addonCore.py:496
+msgid "Please select an MP3 file first."
+msgstr "Selecione um arquivo MP3 primeiro."
+
+#: addonCore.py:528
+msgid "Please select an audio file first"
+msgstr "Selecione um arquivo de áudio primeiro"
+
+#: addonCore.py:408
+msgid "Please select an audio or video file first"
+msgstr "Por favor, selecione um arquivo de áudio ou vídeo primeiro"
+
+#: addonCore.py:417
+msgid "Please select at least 2 MP3 files first."
+msgstr "Por favor, selecione pelo menos 2 arquivos MP3 primeiro."
+
+#: merge.py:1015
+msgid "Please select at least 2 files"
+msgstr "Por favor, selecione pelo menos 2 arquivos"
+
+#: mp3_mixdown.py:1555
+#: mp3_mixdown.py:1608
+msgid "Please select at least one MP3 or WAV file first."
+msgstr "Por favor, selecione pelo menos um arquivo MP3 ou WAV primeiro."
+
+#: convertMP3toMP4.py:293
+msgid "Please select at least one photo or choose a background color."
+msgstr "Por favor, selecione pelo menos uma foto ou escolha uma cor de fundo."
+
+#: addonCore.py:426
+msgid "Please select audio or video files first."
+msgstr "Por favor, selecione arquivos de áudio ou vídeo primeiro."
+
+#: addonCore.py:487
+#: addonCore.py:537
+msgid "Please select image files first."
+msgstr "Por favor, selecione arquivos de imagem primeiro."
+
+#: addonCore.py:435
+#: addonCore.py:447
+#: addonCore.py:549
+msgid "Please select video files first."
+msgstr "Por favor, selecione arquivos de vídeo primeiro."
+
+#: merge.py:653
+msgid "Please wait until the current work is finished."
+msgstr "Por favor, aguarde até que o trabalho atual seja concluído."
+
+#: merge.py:761
+#: merge.py:803
+#: merge.py:813
+msgid "Please wait until the merge is finished."
+msgstr "Por favor, aguarde até que a mesclagem seja concluída."
+
+#: mp3_mixdown.py:88
+msgid "Podcast Clarity"
+msgstr "Clareza de Podcast"
+
+#: mp3_mixdown.py:113
+# keep-identical
+msgid "Pop"
+msgstr "Pop"
+
+#: Trim.py:849
+#: merge.py:686
+#: splitAlbumByTracks.py:820
+#: splitTrackBySilent.py:561
+msgid "Preparing preview..."
+msgstr "Preparando visualização..."
+
+#: mp3_mixdown.py:553
+#: mp3_mixdown.py:557
+msgid "Preset"
+msgstr "Predefinição"
+
+#: mp3_mixdown.py:576
+msgid "Preset &Actions"
+msgstr "Predefinição e &Ações"
+
+#: mp3_mixdown.py:1232
+msgid "Preset Actions"
+msgstr "Ações predefinidas"
+
+#: mp3_mixdown.py:1259
+msgid "Preset {} could not be written to disk and is only kept until this window closes"
+msgstr "A predefinição {} não pôde ser gravada no disco e será mantida apenas até o fechamento desta janela"
+
+#: mp3_mixdown.py:1271
+msgid "Preset {} deleted"
+msgstr "Predefinição {} excluída"
+
+#: mp3_mixdown.py:1257
+msgid "Preset {} saved"
+msgstr "Predefinição {} salva"
+
+#: mp3_mixdown.py:621
+msgid "Preview"
+msgstr "Visualização"
+
+#: splitTrackBySilent.py:268
+msgid "Preview &ending"
+msgstr "&Fim da visualização"
+
+#: Trim.py:484
+msgid "Preview (end {} seconds)"
+msgstr "Visualizar (fim de {} segundos)"
+
+#: Trim.py:481
+msgid "Preview (first {} seconds)"
+msgstr "Visualizar (primeiros {} segundos)"
+
+#: mp3_mixdown.py:624
+msgid "Preview Original (A/B)"
+msgstr "Visualizar original (A/B)"
+
+#: mp3_mixdown.py:1599
+msgid "Preview created but could not be opened automatically"
+msgstr "Visualização criada, mas não pôde ser aberta automaticamente"
+
+#: Trim.py:888
+msgid "Preview failed"
+msgstr "Falha na visualização"
+
+#: Trim.py:890
+#: merge.py:712
+#: splitAlbumByTracks.py:842
+#: splitTrackBySilent.py:583
+msgid "Preview failed: {}"
+msgstr "Falha na visualização: {}"
+
+#: mp3_mixdown.py:616
+msgid "Preview length"
+msgstr "Duração da visualização"
+
+#: mp3_mixdown.py:613
+msgid "Preview length (seconds):"
+msgstr "Duração da visualização (segundos):"
+
+#: mp3_mixdown.py:611
+msgid "Preview start"
+msgstr "Início da prévia"
+
+#: mp3_mixdown.py:608
+msgid "Preview start (seconds):"
+msgstr "Início da visualização (segundos):"
+
+#: resizeImage.py:757
+msgid "Processed: {} - New size: {}, Dimensions: {} x {}"
+msgstr "Processado: {} - Novo tamanho: {}, Dimensões: {} x {}"
+
+#: splitAlbumByTracks.py:936
+#: splitAudio.py:244
+msgid "Processing track {} of {}"
+msgstr "Processando faixa {} de {}"
+
+#: splitTrackBySilent.py:694
+msgid "Processing {} of {}: {}"
+msgstr "Processando {} de {}: {}"
+
+#: resizeImage.py:749
+msgid "Processing..."
+msgstr "Processando..."
+
+#: mp3Gain.py:413
+#: mp3_mixdown.py:1486
+#: mp3_mixdown.py:1636
+#: resizeImage.py:748
+msgid "Processing: {}"
+msgstr "Processando: {}"
+
+#: profiles.py:97
+msgid "Profile deleted"
+msgstr "Perfil excluído"
+
+#: profiles.py:70
+msgid "Profile name:"
+msgstr "Nome do perfil:"
+
+#: profiles.py:84
+msgid "Profile saved"
+msgstr "Perfil salvo"
+
+#: profiles.py:25
+msgid "Profile:"
+msgstr "Perfil:"
+
+#: conversionProgress.py:205
+msgid "Progress: {}%"
+msgstr "Progresso: {}%"
+
+#: merge.py:335
+msgid "Project &Actions"
+msgstr "&Ações do projeto"
+
+#: merge.py:754
+msgid "Project Actions"
+msgstr "Ações do projeto"
+
+#: merge.py:772
+msgid "Project saved as {}"
+msgstr "Projeto salvo como {}"
+
+#: merge.py:1013
+msgid "Project updated"
+msgstr "Projeto atualizado"
+
+#: merge.py:856
+msgid "Project {name} loaded: {count} tracks"
+msgstr "Projeto {name} carregado: {count} faixas"
+
+#: merge.py:809
+msgid "Project {} updated"
+msgstr "Projeto {} atualizado"
+
+#: convertMP3toMP4.py:128
+msgid "Purple"
+msgstr "Roxo"
+
+#: convertAudio.py:67
+#: convertAudio.py:112
+#: resizeImage.py:247
+msgid "Quality:"
+msgstr "Qualidade:"
+
+#: mp3_mixdown.py:184
+msgid "Quintic"
+msgstr "Cúbico"
+
+#: mp3_mixdown.py:155
+# keep-identical
+msgid "R&B / Soul"
+msgstr "R&B / Soul"
+
+#: mp3_mixdown.py:186
+msgid "Radio"
+msgstr "Rádio"
+
+#: record.py:519
+msgid "Raises the volume of a quiet or inexpensive microphone while you speak, so the recording is clear and loud enough. A microphone that is already loud is left unchanged. Only applies when Audio Processing is set to Default."
+msgstr "Aumenta o volume de um microfone silencioso ou de baixo custo enquanto você fala, para que a gravação fique clara e com volume suficiente. Um microfone que já esteja alto não é alterado. Aplica-se apenas quando o processamento de áudio está definido como Padrão."
+
+#: mp3_mixdown.py:817
+msgid "Rate (Hz):"
+msgstr "Taxa (Hz):"
+
+#: mp3Quality.py:103
+msgid "Rate (kbps):"
+msgstr "Taxa (kbps):"
+
+#: mp3_mixdown.py:901
+msgid "Ratio (to 1):"
+msgstr "Razão (para 1):"
+
+#: merge.py:446
+msgid "Re-encode with quality (slower)"
+msgstr "Recomprimir com qualidade (mais lento)"
+
+#: mp3_mixdown.py:1231
+msgid "Read Effect Summary"
+msgstr "Ler resumo do efeito"
+
+#: convertVideo.py:122
+msgid "Reading file information..."
+msgstr "Lendo informações do arquivo..."
+
+#: audioExtract.py:192
+msgid "Reading tracks"
+msgstr "Lendo faixas"
+
+#: mp3_mixdown.py:1592
+#: resizeImage.py:295
+#: resizeImage.py:467
+#: resizeImage.py:676
+msgid "Ready"
+msgstr "Pronto"
+
+#: addonCore.py:267
+#: addonCore.py:572
+#: record.py:398
+msgid "Record Settings"
+msgstr "Configurações de gravação"
+
+#: addonCore.py:606
+msgid "Record Settings..."
+msgstr "Configurações de gravação..."
+
+#: record.py:641
+msgid "Record settings applied"
+msgstr "Configurações de gravação aplicadas"
+
+#: addonCore.py:570
+#: record.py:643
+msgid "Record settings could not be saved"
+msgstr "Não foi possível salvar as configurações de gravação"
+
+#: addonCore.py:568
+msgid "Record settings saved"
+msgstr "Configurações de gravação salvas"
+
+#: record.py:422
+msgid "Recording &Mode:"
+msgstr "M&odo de gravação:"
+
+#: record.py:200
+msgid "Recording could not continue after the pause. What was recorded so far is being saved."
+msgstr "A gravação não pôde continuar após a pausa. O que foi gravado até agora está sendo salvo."
+
+#: record.py:175
+msgid "Recording could not start: {}"
+msgstr "Não foi possível iniciar a gravação: {}"
+
+#: record.py:215
+msgid "Recording error: {}"
+msgstr "Erro na gravação: {}"
+
+#: convertMP3toMP4.py:127
+msgid "Red"
+msgstr "Vermelho"
+
+#: record.py:511
+msgid "Reduce background &noise (Noise gate)"
+msgstr "Reduzir ruído de &fundo (Porta de ruído)"
+
+#: record.py:505
+msgid "Reduce low-frequency noise (&High-pass filter)"
+msgstr "Reduzir ruído de baixa frequência (Filtro &passa-alta)"
+
+#: mp3_mixdown.py:903
+msgid "Release (ms):"
+msgstr "Liberação (ms):"
+
+#: convertMP3toMP4.py:106
+msgid "Remove Photo"
+msgstr "Remover foto"
+
+#: splitTrackBySilent.py:619
+msgid "Remove original track"
+msgstr "Remover faixa original"
+
+#: mp3_mixdown.py:724
+msgid "Remove:"
+msgstr "Remover:"
+
+#: merge.py:918
+msgid "Removed {name}. {count} tracks left."
+msgstr "{name} removida. Restam {count} faixas."
+
+#: mp3_mixdown.py:474
+msgid "Removed {} file(s) from the list"
+msgstr "{} arquivo(s) removido(s) da lista"
+
+#: merge.py:920
+msgid "Removed {}. The list is empty."
+msgstr "{} removido. A lista está vazia."
+
+#: mp3_mixdown.py:53
+msgid "Removes background hiss and boosts vocal presence."
+msgstr "Remove o chiado de fundo e realça a presença vocal."
+
+#: record.py:507
+msgid "Removes low-frequency rumble, such as fan or handling noise, from the microphone. Only applies when Audio Processing is set to Default."
+msgstr "Remove ruídos graves de baixa frequência, como som de ventoinha ou manuseio, do microfone. Aplica-se apenas quando o processamento de áudio está definido como Padrão."
+
+#: mp3_mixdown.py:923
+msgid "Report loudness before and after (LUFS) when applying"
+msgstr "Relatar a intensidade sonora antes e depois (LUFS) ao aplicar"
+
+#: mp3_mixdown.py:1230
+msgid "Reset All Effects"
+msgstr "Redefinir todos os efeitos"
+
+#: mp3_mixdown.py:630
+msgid "Reset Custom Effect"
+msgstr "Redefinir efeito personalizado"
+
+#: addonCore.py:264
+#: addonCore.py:492
+#: resizeImage.py:51
+msgid "Resize Image"
+msgstr "Redimensionar imagem"
+
+#: resizeImage.py:344
+msgid "Resize Image is already processing files"
+msgstr "O Redimensionar imagem já está processando arquivos"
+
+#: resizeImage.py:67
+#: resizeImage.py:360
+msgid "Resize Image: {} files"
+msgstr "Redimensionar imagem: {} arquivos"
+
+#: resizeImage.py:175
+msgid "Resize Settings"
+msgstr "Configurações de redimensionamento"
+
+#: convertVideo.py:184
+msgid "Resolution: ..."
+msgstr "Resolução: ..."
+
+#: convertVideo.py:310
+msgid "Resolution: unknown"
+msgstr "Resolução: desconhecida"
+
+#: convertVideo.py:310
+msgid "Resolution: {}x{}"
+msgstr "Resolução: {}x{}"
+
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:232
+#: merge.py:1001
+msgid "Resume"
+msgstr "Retomar"
+
+#: conversionProgress.py:247
+msgid "Resumed"
+msgstr "Retomado"
+
+#: convertMP3toMP4.py:236
+#: merge.py:1005
+msgid "Resuming..."
+msgstr "Retomando..."
+
+#: mp3_mixdown.py:824
+msgid "Reverb / Echo"
+msgstr "Reverberação / Eco"
+
+#: mp3_mixdown.py:206
+msgid "Reverb / Echo and Multi-Room Reverb are both on and will pile up."
+msgstr "A reverberação/eco e a reverberação multiamputada estão ativadas e vão se sobrepor."
+
+#: mp3_mixdown.py:70
+msgid "Reversed & Accelerated"
+msgstr "Invertido e acelerado"
+
+#: mp3_mixdown.py:753
+#: mp3_mixdown.py:763
+msgid "Rewind (backwards)"
+msgstr "Retroceder (para trás)"
+
+#: mp3_mixdown.py:1470
+msgid "Rewind is limited to files up to {minutes} minutes: {name}"
+msgstr "O retrocesso é limitado a arquivos de até {minutes} minutos: {name}"
+
+#: mp3_mixdown.py:178
+msgid "Right"
+msgstr "Direita"
+
+#: resizeImage.py:234
+msgid "Right (pixels):"
+msgstr "Direita (pixels):"
+
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
+msgid "Right to Left"
+msgstr "Direita para esquerda"
+
+#: mp3_mixdown.py:118
+# keep-identical
+msgid "Rock"
+msgstr "Rock"
+
+#: mp3_mixdown.py:829
+msgid "Room Reverb Amount"
+msgstr "Quantidade de reverberação da sala"
+
+#: mp3_mixdown.py:828
+msgid "Room:"
+msgstr "Sala:"
+
+#: mp3_mixdown.py:721
+msgid "Rumble Cutoff"
+msgstr "Corte de graves"
+
+#: mp3_mixdown.py:720
+msgid "Rumble Filter (Cut Low Rumble)"
+msgstr "Filtro de ruído grave (Cortar graves)"
+
+#: mp3_mixdown.py:913
+msgid "Sample Rate Reduction (times):"
+msgstr "Redução de taxa de amostragem (vezes):"
+
+#: Trim.py:420
+#: convertAudio.py:218
+#: convertVideo.py:223
+msgid "Sample Rate:"
+msgstr "Taxa de amostragem:"
+
+#: mp3Quality.py:112
+msgid "Sample frequency"
+msgstr "Frequência de amostragem"
+
+#: mp3_mixdown.py:1224
+msgid "Save Current Settings..."
+msgstr "Salvar configurações atuais..."
+
+#: mp3_mixdown.py:1242
+#: mp3_mixdown.py:1251
+msgid "Save My Preset"
+msgstr "Salvar minha predefinição"
+
+#: merge.py:755
+msgid "Save Project..."
+msgstr "Salvar projeto..."
+
+#: convertAudio.py:257
+#: convertVideo.py:248
+#: mp3Quality.py:139
+msgid "Save converted files in a separate subfolder"
+msgstr "Salvar arquivos convertidos em uma subpasta separada"
+
+#: merge.py:764
+msgid "Save merge project"
+msgstr "Salvar projeto de mesclagem"
+
+#: profiles.py:70
+msgid "Save profile"
+msgstr "Salvar perfil"
+
+#: profiles.py:29
+msgid "Save profile..."
+msgstr "Salvar perfil..."
+
+#: merge.py:806
+msgid "Save the project first, or load one."
+msgstr "Salve o projeto primeiro ou carregue um."
+
+#: Trim.py:470
+msgid "Save trimmed files in a separate subfolder"
+msgstr "Salvar arquivos aparados em uma subpasta separada"
+
+#: splitTrackBySilent.py:806
+msgid "Saved in the folder {} next to the originals"
+msgstr "Salvo na pasta {} ao lado dos originais"
+
+#: record.py:364
+msgid "Saved to: {}"
+msgstr "Salvo em: {}"
+
+#: merge.py:378
+msgid "Section end, minutes seconds hundredths"
+msgstr "Fim da seção, minutos segundos centésimos"
+
+#: merge.py:387
+msgid "Section fade in"
+msgstr "Fade in da seção"
+
+#: merge.py:392
+msgid "Section fade out"
+msgstr "Fade out da seção"
+
+#: merge.py:369
+msgid "Section of the Selected Track"
+msgstr "Seção da faixa selecionada"
+
+#: merge.py:374
+msgid "Section start, minutes seconds hundredths"
+msgstr "Início da seção, minutos segundos centésimos"
+
+#: mp3_mixdown.py:985
+msgid "Section {}"
+msgstr "Seção {}"
+
+#: mp3_mixdown.py:994
+msgid "Section {} End Second"
+msgstr "Fim do Segundo da Seção {}"
+
+#: mp3_mixdown.py:1013
+msgid "Section {} Pan Amount"
+msgstr "Intensidade do Pan da Seção {}"
+
+#: mp3_mixdown.py:1002
+msgid "Section {} Pan Direction"
+msgstr "Direção do Pan da Seção {}"
+
+#: mp3_mixdown.py:990
+msgid "Section {} Start Second"
+msgstr "Início do Segundo da Seção {}"
+
+#: record.py:627
+msgid "Select Destination Folder"
+msgstr "Selecionar pasta de destino"
+
+#: mp3_mixdown.py:419
+msgid "Select MP3 or WAV files"
+msgstr "Selecionar arquivos MP3 ou WAV"
+
+#: mp3Gain.py:277
+msgid "Select MP3/WAV files"
+msgstr "Selecionar arquivos MP3/WAV"
+
+#: splitAlbumByTracks.py:704
+msgid "Select a CUE sheet"
+msgstr "Selecionar uma folha CUE"
+
+#: mp3Gain.py:215
+msgid "Select a directory"
+msgstr "Selecione um diretório"
+
+#: mp3_mixdown.py:430
+msgid "Select a folder containing MP3 or WAV files"
+msgstr "Selecionar uma pasta contendo arquivos MP3 ou WAV"
+
+#: mp3Gain.py:288
+msgid "Select a folder containing MP3/WAV files"
+msgstr "Selecionar uma pasta contendo arquivos MP3/WAV"
+
+#: merge.py:945
+msgid "Select a folder with audio files"
+msgstr "Selecionar uma pasta com arquivos de áudio"
+
+#: merge.py:650
+#: splitAlbumByTracks.py:802
+#: splitTrackBySilent.py:534
+msgid "Select a track in the list first."
+msgstr "Selecione uma faixa na lista primeiro."
+
+#: convertMP3toMP4.py:173
+msgid "Select photos"
+msgstr "Selecionar fotos"
+
+#: Trim.py:298
+#: splitAlbumByTracks.py:399
+#: splitAudio.py:66
+msgid "Selected File"
+msgstr "Arquivo selecionado"
+
+#: convertMP3toMP4.py:89
+msgid "Selected MP3 File"
+msgstr "Arquivo MP3 selecionado"
+
+#: resizeImage.py:139
+msgid "Selected files:"
+msgstr "Arquivos selecionados:"
+
+#: audioExtract.py:230
+msgid "Set for {count} of {total} files"
+msgstr "Definido para {count} de {total} arquivos"
+
+#: mp3_mixdown.py:200
+msgid "Several loudness normalizers are on together ({names}); they work against each other."
+msgstr "Vários normalizadores de volume estão ativados juntos ({names}); eles anulam uns aos outros."
+
+#: splitTrackBySilent.py:217
+msgid "Sh&ortest silence to trim (seconds):"
+msgstr "Silêncio mais c&urto para cortar (segundos):"
+
+#: mp3_mixdown.py:940
+msgid "Shift (Hz):"
+msgstr "Deslocamento (Hz):"
+
+#: splitAlbumByTracks.py:428
+msgid "Shortest &track (seconds):"
+msgstr "Faixa mais &curta (segundos):"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove"
+msgstr "Menor lacuna a remover"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove (seconds):"
+msgstr "Menor lacuna a remover (segundos):"
+
+#: splitAlbumByTracks.py:425
+#: splitTrackBySilent.py:230
+msgid "Silence &after each track (seconds, 0 = none):"
+msgstr "Silêncio &após cada faixa (segundos, 0 = nenhum):"
+
+#: splitAlbumByTracks.py:422
+#: splitTrackBySilent.py:226
+msgid "Silence &before each track (seconds, 0 = none):"
+msgstr "Silêncio &antes de cada faixa (segundos, 0 = nenhum):"
+
+#: splitAlbumByTracks.py:416
+#: splitTrackBySilent.py:220
+msgid "Silence &level (dB, higher finds quieter gaps less):"
+msgstr "Nível de &silêncio (dB, quanto maior, menos detecta silêncios):"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level"
+msgstr "Nível de silêncio"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level (dB):"
+msgstr "Nível de silêncio (dB):"
+
+#: mp3_mixdown.py:731
+msgid "Silence Trimmer"
+msgstr "Aparador de silêncio"
+
+#: splitAlbumByTracks.py:925
+msgid "Silence around tracks is not supported for {} files; the tracks are cut without it."
+msgstr "Silêncio ao redor das faixas não é suportado para arquivos {}; as faixas serão cortadas sem ele."
+
+#: merge.py:363
+msgid "Silence between tracks"
+msgstr "Silêncio entre faixas"
+
+#: merge.py:360
+msgid "Silence between tracks (seconds):"
+msgstr "Silêncio entre faixas (segundos):"
+
+#: mp3_mixdown.py:184
+msgid "Sine"
+msgstr "Seno"
+
+#: convertVideo.py:186
+msgid "Size: ..."
+msgstr "Tamanho: ..."
+
+#: convertVideo.py:312
+msgid "Size: {}"
+msgstr "Tamanho: {}"
+
+#: resizeImage.py:665
+msgid "Skipped"
+msgstr "Ignorado"
+
+#: resizeImage.py:668
+msgid "Skipped {count} file(s): unsupported or unreadable image format"
+msgstr "{count} arquivo(s) ignorado(s): formato de imagem não suportado ou ilegível"
+
+#: mp3_mixdown.py:175
+msgid "Slowed (slower and lower)"
+msgstr "Mais lento (mais lento e mais grave)"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Small"
+msgstr "Pequeno"
+
+#: mp3_mixdown.py:179
+msgid "Small Room"
+msgstr "Sala pequena"
+
+#: convertAudio.py:251
+#: mp3Quality.py:128
+msgid "Small for mobile"
+msgstr "Pequeno para celular"
+
+#: mp3_mixdown.py:907
+msgid "Soft Clipper / Saturation (warmth)"
+msgstr "Soft Clipper / Saturação (calor)"
+
+#: mp3_mixdown.py:909
+msgid "Soft Clipper Drive"
+msgstr "Drive do Soft Clipper"
+
+#: mp3_mixdown.py:591
+msgid "Spatial and Panning"
+msgstr "Espacial e Panorâmica"
+
+#: mp3_mixdown.py:803
+msgid "Spatial, Modulation && Panning"
+msgstr "Espacial, Modulação e Panorâmica"
+
+#: convertAudio.py:249
+#: mp3Quality.py:126
+msgid "Speech"
+msgstr "Fala"
+
+#: mp3_mixdown.py:895
+msgid "Speech Normalizer (even out speech)"
+msgstr "Normalizador de fala (nivelar fala)"
+
+#: mp3_mixdown.py:897
+msgid "Speech Normalizer Expansion"
+msgstr "Expansão do normalizador de fala"
+
+#: mp3_mixdown.py:896
+msgid "Speech Normalizer Peak"
+msgstr "Pico do normalizador de fala"
+
+#: splitAudio.py:96
+msgid "Split"
+msgstr "Dividir"
+
+#: addonCore.py:262
+#: addonCore.py:398
+#: splitAlbumByTracks.py:358
+msgid "Split Album By Tracks"
+msgstr "Dividir álbum por faixas"
+
+#: splitAlbumByTracks.py:381
+msgid "Split Album By Tracks: {}"
+msgstr "Dividir álbum por faixas: {}"
+
+#: addonCore.py:261
+#: addonCore.py:533
+msgid "Split Audio"
+msgstr "Dividir áudio"
+
+#: splitAudio.py:35
+msgid "Split Audio File"
+msgstr "Dividir arquivo de áudio"
+
+#: splitAudio.py:51
+msgid "Split Audio: {}"
+msgstr "Dividir áudio: {}"
+
+#: splitAudio.py:73
+msgid "Split Settings"
+msgstr "Configurações de divisão"
+
+#: addonCore.py:263
+#: addonCore.py:404
+#: splitTrackBySilent.py:166
+msgid "Split Track by Silent"
+msgstr "Dividir faixa por silêncio"
+
+#: splitTrackBySilent.py:192
+msgid "Split Track by Silent: {}"
+msgstr "Dividir faixa por silêncio: {}"
+
+#: splitTrackBySilent.py:194
+msgid "Split Track by Silent: {} files"
+msgstr "Dividir faixa por silêncio: {} arquivos"
+
+#: splitAlbumByTracks.py:998
+#: splitAudio.py:326
+msgid "Split complete! {} tracks created"
+msgstr "Divisão concluída! {} faixas criadas"
+
+#: splitAlbumByTracks.py:988
+#: splitAudio.py:308
+#: splitTrackBySilent.py:788
+msgid "Split failed!"
+msgstr "Falha na divisão!"
+
+#: splitAlbumByTracks.py:994
+#: splitAudio.py:321
+msgid "Split finished with errors"
+msgstr "Divisão concluída com erros"
+
+#: resizeImage.py:300
+msgid "Start"
+msgstr "Iniciar"
+
+#: mp3_mixdown.py:988
+#: mp3_mixdown.py:1060
+msgid "Start Second:"
+msgstr "Segundo inicial:"
+
+#: Trim.py:388
+msgid "Start Time (100% volume):"
+msgstr "Tempo de início (volume a 100%):"
+
+#: Trim.py:192
+msgid "Start Time (cut off this much from the beginning of each file):"
+msgstr "Tempo inicial (cortar esta quantidade do início de cada arquivo):"
+
+#: Trim.py:192
+#: Trim.py:322
+#: Trim.py:373
+msgid "Start Time:"
+msgstr "Hora de início:"
+
+#: mp3_mixdown.py:174
+msgid "Start and silent gaps"
+msgstr "Iniciar e silenciar pausas"
+
+#: mp3_mixdown.py:174
+msgid "Start of the file only"
+msgstr "Início do arquivo apenas"
+
+#: addonCore.py:575
+msgid "Start recording; press again to pause; press again to continue"
+msgstr "Iniciar gravação; pressione novamente para pausar; pressione novamente para continuar"
+
+#: Trim.py:727
+msgid "Start time must be less than end time"
+msgstr "O horário de início deve ser menor que o horário de término"
+
+#: convertMP3toMP4.py:319
+msgid "Starting conversion..."
+msgstr "Iniciando conversão..."
+
+#: merge.py:1087
+msgid "Starting merge..."
+msgstr "Iniciando mesclagem..."
+
+#: splitAlbumByTracks.py:915
+#: splitAudio.py:223
+#: splitTrackBySilent.py:626
+msgid "Starting split operation..."
+msgstr "Iniciando operação de divisão..."
+
+#: resizeImage.py:275
+# keep-identical
+msgid "Status"
+msgstr "Status"
+
+#: mp3Quality.py:108
+msgid "Stereo"
+msgstr "Estéreo"
+
+#: mp3_mixdown.py:176
+msgid "Stereo to Mono"
+msgstr "Estéreo para mono"
+
+#: mp3_mixdown.py:214
+msgid "Stereo to Mono is on together with stereo-only effects ({names}), which will then have little or no effect."
+msgstr "Estéreo para mono está ativado junto com efeitos exclusivos de estéreo ({names}), que portanto terão pouco ou nenhum efeito."
+
+#: convertVideo.py:483
+msgid "Still reading file information, please try again in a moment."
+msgstr "Ainda lendo as informações do arquivo, tente novamente em instantes."
+
+#: convertMP3toMP4.py:296
+msgid "Still reading the audio length, please try again in a moment."
+msgstr "Ainda lendo a duração do áudio, tente novamente em instantes."
+
+#: splitAudio.py:185
+msgid "Still reading the file duration, please try again in a moment."
+msgstr "Ainda lendo a duração do arquivo, tente novamente em instantes."
+
+#: Trim.py:234
+#: Trim.py:682
+msgid "Still reading the file information, please try again in a moment."
+msgstr "Ainda lendo as informações do arquivo, tente novamente em instantes."
+
+#: audioExtract.py:217
+msgid "Still reading the files, try again"
+msgstr "Ainda lendo os arquivos, tente novamente"
+
+#: record.py:287
+msgid "Still saving the previous recording"
+msgstr "Ainda salvando a gravação anterior"
+
+#: addonCore.py:588
+msgid "Stop recording"
+msgstr "Parar gravação"
+
+#: mp3_mixdown.py:181
+msgid "Strong (close to a gate)"
+msgstr "Forte (perto de um limiter/gate)"
+
+#: mp3_mixdown.py:774
+#: mp3_mixdown.py:889
+#: mp3_mixdown.py:930
+msgid "Style:"
+msgstr "Estilo:"
+
+#: addonCore.py:483
+#: conversionSummary.py:30
+msgid "Summary"
+msgstr "Resumo"
+
+#: mp3_mixdown.py:176
+msgid "Swap Left and Right"
+msgstr "Inverter Esquerda e Direita"
+
+#: record.py:460
+msgid "System Audio De&vice:"
+msgstr "Dispositivo de Á&udio do Sistema:"
+
+#: record.py:416
+msgid "System Only"
+msgstr "Apenas Sistema"
+
+#: record.py:486
+msgid "System Volume"
+msgstr "Volume do Sistema"
+
+#: record.py:414
+msgid "System and Microphone (Merged)"
+msgstr "Sistema e Microfone (Mesclados)"
+
+#: record.py:415
+msgid "System and Microphone (Separate Files)"
+msgstr "Sistema e Microfone (Arquivos Separados)"
+
+#: mp3_mixdown.py:183
+msgid "Tanh (smooth)"
+msgstr "Tanh (suave)"
+
+#: mp3_mixdown.py:916
+msgid "Target Loudness (LUFS):"
+msgstr "Loudness Alvo (LUFS):"
+
+#: convertVideo.py:203
+msgid "Target Size:"
+msgstr "Tamanho Alvo:"
+
+#: mp3_mixdown.py:186
+msgid "Telephone"
+msgstr "Telefone"
+
+#: mp3_mixdown.py:929
+msgid "Telephone / Radio Voice"
+msgstr "Voz de Telefone / Rádio"
+
+#: mp3_mixdown.py:740
+msgid "Tempo"
+msgstr "Andamento"
+
+#: mp3_mixdown.py:743
+msgid "Tempo Factor"
+msgstr "Fator de Andamento"
+
+#: mp3_mixdown.py:743
+msgid "Tempo Factor (0.5-2.0):"
+msgstr "Fator de Andamento (0.5-2.0):"
+
+#: mp3_mixdown.py:589
+msgid "Tempo and Speed"
+msgstr "Andamento e Velocidade"
+
+#: merge.py:633
+msgid "That is not a time. Use minutes, seconds and hundredths, for example 01:30:00."
+msgstr "Isso não é um tempo. Use minutos, segundos e centésimos, por exemplo 01:30:00."
+
+#: splitAlbumByTracks.py:715
+msgid "The CUE sheet could not be read."
+msgstr "Não foi possível ler o arquivo CUE."
+
+#: record.py:658
+msgid "The destination folder could not be created."
+msgstr "Não foi possível criar a pasta de destino."
+
+#: splitTrackBySilent.py:604
+msgid "The detection settings changed. Press Analyze again first."
+msgstr "As configurações de detecção foram alteradas. Pressione Analisar novamente primeiro."
+
+#: Trim.py:284
+#: Trim.py:687
+#: splitAudio.py:188
+msgid "The duration of this file could not be read."
+msgstr "Não foi possível ler a duração deste arquivo."
+
+#: merge.py:674
+msgid "The fade in and fade out are longer than the section."
+msgstr "Ofade in e o fade out são mais longos do que a seção."
+
+#: merge.py:1177
+msgid "The fade in and fade out of {} are longer than its section."
+msgstr "O fade in e o fade out de {} são mais longos do que a sua seção."
+
+#: splitAudio.py:208
+msgid "The first track must end after 0:00"
+msgstr "A primeira faixa deve terminar após 0:00"
+
+#: conversionSummary.py:62
+msgid "The folder could not be opened"
+msgstr "Não foi possível abrir a pasta"
+
+#: merge.py:381
+msgid "The last part is hundredths of a second: 01:30:50 is one minute and 30.5 seconds."
+msgstr "A última parte são centésimos de segundo: 01:30:50 é um minuto e 30,5 segundos."
+
+#: splitAlbumByTracks.py:700
+msgid "The length of this file is not known yet, so a CUE sheet cannot be checked against it."
+msgstr "A duração deste arquivo ainda não é conhecida, portanto, um arquivo CUE não pode ser verificado com relação a ele."
+
+#: merge.py:1169
+msgid "The length of {} is not known yet. Please wait a moment."
+msgstr "A duração de {} ainda não é conhecida. Aguarde um momento."
+
+#: splitTrackBySilent.py:618
+msgid "The original track will be sent to the Recycle Bin after it has been trimmed. Continue?"
+msgstr "A faixa original será enviada para a Lixeira após ser cortada. Continuar?"
+
+#: Trim.py:981
+#: merge.py:1022
+#: resizeImage.py:650
+msgid "The output filename contains characters that are not allowed."
+msgstr "O nome do arquivo de saída contém caracteres não permitidos."
+
+#: resizeImage.py:656
+msgid "The output folder could not be created"
+msgstr "Não foi possível criar a pasta de saída"
+
+#: splitAlbumByTracks.py:899
+msgid "The output folder could not be created."
+msgstr "Não foi possível criar a pasta de saída."
+
+#: mp3_mixdown.py:1459
+msgid "The preview start is past the end of {name}, which is {length} long"
+msgstr "O início da pré-previa ultrapassa o fim de {name}, que tem {length} de duração"
+
+#: merge.py:718
+#: splitAlbumByTracks.py:852
+#: splitTrackBySilent.py:589
+msgid "The preview was created but could not be played."
+msgstr "A pré-previa foi criada, mas não pôde ser reproduzida."
+
+#: profiles.py:86
+msgid "The profile could not be saved"
+msgstr "Não foi possível salvar o perfil"
+
+#: merge.py:775
+msgid "The project could not be saved."
+msgstr "Não foi possível salvar o projeto."
+
+#: merge.py:798
+msgid "The project could not be updated."
+msgstr "Não foi possível atualizar o projeto."
+
+#: record.py:337
+msgid "The recordings could not be merged. The separate recordings were kept."
+msgstr "Não foi possível mesclar as gravações. As gravações separadas foram mantidas."
+
+#: merge.py:644
+msgid "The section of {} goes past the end of the track."
+msgstr "A seção de {} ultrapassa o fim da faixa."
+
+#: merge.py:642
+msgid "The section of {} is too short."
+msgstr "A seção de {} é muito curta."
+
+#: Trim.py:695
+msgid "The selected file has no video stream and cannot be previewed as video."
+msgstr "O arquivo selecionado não tem fluxo de vídeo e não pode ser visualizado como vídeo."
+
+#: Trim.py:697
+msgid "The selected file has no video stream and cannot be trimmed as video. Choose Audio output instead."
+msgstr "O arquivo selecionado não tem fluxo de vídeo e não pode ser cortado como vídeo. Escolha a saída de áudio."
+
+#: splitTrackBySilent.py:793
+msgid "The track was trimmed"
+msgstr "A faixa foi cortada"
+
+#: resizeImage.py:637
+msgid "There are no files to resize"
+msgstr "Não há arquivos para redimensionar"
+
+#: mp3_mixdown.py:1229
+#: mp3_mixdown.py:1263
+msgid "There is no saved preset to delete."
+msgstr "Não há predefinição salva para excluir."
+
+#: mp3_mixdown.py:1223
+#: mp3_mixdown.py:1236
+msgid "There is no saved preset to load."
+msgstr "Não há predefinição salva para carregar."
+
+#: mp3_mixdown.py:1372
+msgid "These effects are not available in this ffmpeg: {}"
+msgstr "Estes efeitos não estão disponíveis neste ffmpeg: {}"
+
+#: mp3_mixdown.py:65
+msgid "Thickens sound with chorus, modulation, and extra stereo width."
+msgstr "Engrossa o som com coro, modulação e largura estéreo extra."
+
+#: splitAlbumByTracks.py:722
+msgid "This CUE sheet refers to several audio files. Only sheets for one album file are supported."
+msgstr "Esta folha CUE refere-se a vários arquivos de áudio. Apenas folhas para um único arquivo de álbum são suportadas."
+
+#: convertVideo.py:494
+msgid "This conversion cannot be continued later, because the frame rate of the video is not constant."
+msgstr "Esta conversão não pode ser continuada mais tarde porque a taxa de quadros do vídeo não é constante."
+
+#: audioExtract.py:221
+msgid "This file has no track to use"
+msgstr "Este arquivo não tem faixa para usar"
+
+#: merge.py:825
+msgid "This file is not a merge project."
+msgstr "Este arquivo não é um projeto de mesclagem."
+
+#: splitAlbumByTracks.py:718
+msgid "This file is too large to be a CUE sheet."
+msgstr "Este arquivo é muito grande para ser uma folha CUE."
+
+#: merge.py:734
+msgid "This mode requires re-encoding"
+msgstr "Este modo requer re-codificação"
+
+#: splitTrackBySilent.py:537
+msgid "This track has no silence to trim, so there is nothing to preview."
+msgstr "Esta faixa não tem silêncio para cortar, portanto não há nada para visualizar."
+
+#: mp3_mixdown.py:798
+msgid "Tilt"
+msgstr "Inclinação"
+
+#: mp3_mixdown.py:798
+msgid "Tilt (dB, positive is brighter):"
+msgstr "Inclinação (dB, positivo é mais brilhante):"
+
+#: mp3_mixdown.py:797
+msgid "Tilt EQ (warmer or brighter in one control)"
+msgstr "EQ de inclinação (mais quente ou mais brilhante em um único controle)"
+
+#: mp3_mixdown.py:807
+msgid "Tool:"
+msgstr "Ferramenta:"
+
+#: resizeImage.py:213
+msgid "Top (pixels):"
+msgstr "Topo (pixels):"
+
+#: resizeImage.py:288
+msgid "Total progress:"
+msgstr "Progresso total:"
+
+#: splitAlbumByTracks.py:449
+#: splitTrackBySilent.py:247
+msgid "Track &title:"
+msgstr "Faixa &título:"
+
+#: mp3Gain.py:224
+msgid "Track Analysis"
+msgstr "Análise de faixa"
+
+#: splitAudio.py:205
+msgid "Track end times must be in increasing order"
+msgstr "Os horários de término das faixas devem estar em ordem crescente"
+
+#: splitAlbumByTracks.py:737
+#: splitAlbumByTracks.py:930
+msgid "Track {:02d}"
+msgstr "Faixa {:02d}"
+
+#: splitAlbumByTracks.py:445
+#: splitAudio.py:86
+#: splitTrackBySilent.py:240
+#: splitTrackBySilent.py:243
+msgid "Tracks"
+msgstr "Faixas"
+
+#: splitAlbumByTracks.py:442
+msgid "Tracks found"
+msgstr "Faixas encontradas"
+
+#: mp3_mixdown.py:784
+msgid "Treble Gain"
+msgstr "Ganho de agudos"
+
+#: mp3_mixdown.py:784
+msgid "Treble Gain (dB):"
+msgstr "Ganho de agudos (dB):"
+
+#: mp3_mixdown.py:177
+# keep-identical
+msgid "Tremolo"
+msgstr "Tremolo"
+
+#: Trim.py:493
+#: addonCore.py:413
+msgid "Trim"
+msgstr "Aparar"
+
+#: Trim.py:77
+#: addonCore.py:260
+msgid "Trim Audio/Video File"
+msgstr "Aparar arquivo de áudio/vídeo"
+
+#: Trim.py:138
+msgid "Trim Audio/Video: {}"
+msgstr "Aparar áudio/vídeo: {}"
+
+#: Trim.py:136
+msgid "Trim Audio/Video: {} files"
+msgstr "Aparar áudio/vídeo: {} arquivos"
+
+#: mp3_mixdown.py:732
+msgid "Trim:"
+msgstr "Aparar:"
+
+#: splitTrackBySilent.py:627
+msgid "Trimmed"
+msgstr "Cortado"
+
+#: Trim.py:1032
+msgid "Trimming"
+msgstr "Cortando"
+
+#: mp3_mixdown.py:917
+msgid "True Peak Limit (dBTP):"
+msgstr "Limite de pico verdadeiro (dBTP):"
+
+#: mp3_mixdown.py:918
+msgid "Two-pass (measure the file first, lands closer to the target)"
+msgstr "Duas passagens (mede o arquivo primeiro, aproxima-se mais do alvo)"
+
+#: mp3_mixdown.py:1442
+msgid "Two-pass loudness could not measure {}, so one pass is used"
+msgstr "A intensidade sonora em duas passagens não pôde medir {}, portanto uma passagem será usada"
+
+#: mp3_mixdown.py:816
+msgid "Type:"
+msgstr "Tipo:"
+
+#: convertVideo.py:256
+msgid "Unchecked: each video is converted in a single run. Checked: videos of 10 minutes or longer that are re-encoded are converted in 5-minute parts; if you stop, converting the same file again offers to continue. Shorter videos are always converted in a single run."
+msgstr "Desmarcado: cada vídeo é convertido em uma única execução. Marcado: vídeos com 10 minutos ou mais que são reencodados são convertidos em partes de 5 minutos; se você parar, converter o mesmo arquivo novamente oferece continuar. Vídeos mais curtos são sempre convertidos em uma única execução."
+
+#: convertAudio.py:259
+#: convertVideo.py:250
+msgid "Unchecked: the converted files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "Desmarcado: os arquivos convertidos são salvos junto com os originais. Marcado: eles são salvos em uma subpasta chamada {}."
+
+#: Trim.py:473
+msgid "Unchecked: the trimmed files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "Desmarcado: os arquivos cortados são salvos junto com os originais. Marcado: eles são salvos em uma subpasta chamada {}."
+
+#: Trim.py:325
+msgid "Use the same start and end time for all files"
+msgstr "Usar o mesmo tempo de início e fim para todos os arquivos"
+
+#: mp3Quality.py:100
+msgid "Variable"
+msgstr "Variável"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Very Good"
+msgstr "Muito Bom"
+
+#: mp3_mixdown.py:177
+# keep-identical
+msgid "Vibrato"
+msgstr "Vibrato"
+
+#: Trim.py:315
+msgid "Video"
+msgstr "Vídeo"
+
+#: Trim.py:408
+msgid "Video Format"
+msgstr "Formato de Vídeo"
+
+#: addonCore.py:239
+msgid "Video Info"
+msgstr "Informações do Vídeo"
+
+#: addonCore.py:288
+msgid "Video Info: {info}"
+msgstr "Informações do Vídeo: {info}"
+
+#: mp3_mixdown.py:52
+msgid "Vocal Clarity & Denoise (ANR)"
+msgstr "Clareza Vocal e Redução de Ruído (ANR)"
+
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge"
+msgstr "Borda Superior da Banda de Voz"
+
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge (Hz):"
+msgstr "Borda superior da banda de voz (Hz):"
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge"
+msgstr "Limite inferior da faixa de voz"
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge (Hz):"
+msgstr "Limite inferior da faixa de voz (Hz):"
+
+#: mp3_mixdown.py:791
+msgid "Voice Clarity (lift speech presence)"
+msgstr "Clareza da voz (realçar presença da fala)"
+
+#: mp3_mixdown.py:792
+msgid "Voice Clarity Amount"
+msgstr "Intensidade da clareza da voz"
+
+#: mp3_mixdown.py:885
+#: mp3_mixdown.py:886
+msgid "Volume Gain"
+msgstr "Ganho de volume"
+
+#: mp3_mixdown.py:202
+msgid "Volume Gain is on together with Loudness Normalization, which will undo the gain."
+msgstr "O ganho de volume está ativado junto com a normalização de intensidade, o que anulará o ganho."
+
+#: convertAudio.py:227
+# keep-identical
+msgid "Volume:"
+msgstr "Volume:"
+
+#: mp3_mixdown.py:186
+msgid "Walkie-talkie"
+msgstr "Walkie-talkie"
+
+#: mp3_mixdown.py:1294
+msgid "Warning: "
+msgstr "Aviso:"
+
+#: resizeImage.py:592
+msgid "Warning: Invalid crop dimensions for {}. Crop disabled for this image."
+msgstr "Aviso: Dimensões de corte inválidas para {}. Corte desativado para esta imagem."
+
+#: Trim.py:999
+msgid "WebM cannot hold this video without re-encoding. Choose MP4 or MKV instead."
+msgstr "WebM não pode conter este vídeo sem recodificação. Escolha MP4 ou MKV."
+
+#: Trim.py:328
+msgid "When checked, Start Time is cut off the beginning and End Time is cut off the end of every file, whatever its length. 0 leaves that side untouched."
+msgstr "Quando marcado, o Tempo de início é cortado do começo e o Tempo de término é cortado do final de cada arquivo, independentemente de seu comprimento. 0 deixa esse lado inalterado."
+
+#: convertMP3toMP4.py:127
+msgid "White"
+msgstr "Branco"
+
+#: mp3_mixdown.py:95
+msgid "Widens the stereo image, applies gentle multi-stage compression, and adds a touch of reverb for a fuller, more polished vocal and music mix."
+msgstr "Alarga a imagem estéreo, aplica compressão suave em múltiplos estágios e adiciona um toque de reverberação para uma mixagem vocal e musical mais encorpada e polida."
+
+#: resizeImage.py:181
+msgid "Width (pixels):"
+msgstr "Largura (pixels):"
+
+#: mp3_mixdown.py:810
+msgid "Width Intensity:"
+msgstr "Intensidade da largura:"
+
+#: convertMP3toMP4.py:128
+msgid "Yellow"
+msgstr "Amarelo"
+
+#: mp3_mixdown.py:1209
+msgid "Your last settings could not be saved."
+msgstr "Suas últimas configurações não puderam ser salvas."
+
+#: splitAlbumByTracks.py:608
+msgid "automatic gap {} seconds"
+msgstr "intervalo automático de {} segundos"
+
+#: conversionProgress.py:135
+msgid "check this file: its length is {actual} seconds, expected {expected}"
+msgstr "verificar este arquivo: sua duração é de {actual} segundos, o esperado era {expected}"
+
+#: record.py:330
+msgid "continue"
+msgstr "continuar"
+
+#: audioExtract.py:73
+msgid "default"
+msgstr "padrão"
+
+#: splitAlbumByTracks.py:683
+msgid "expected {}"
+msgstr "esperado {}"
+
+#: Trim.py:860
+#: conversionProgress.py:172
+#: convertMP3toMP4.py:336
+#: merge.py:697
+#: merge.py:1106
+#: resizeImage.py:706
+#: splitAlbumByTracks.py:591
+#: splitAlbumByTracks.py:828
+#: splitTrackBySilent.py:399
+#: splitTrackBySilent.py:569
+#: videoResume.py:245
+#: videoResume.py:297
+#: videoResume.py:336
+msgid "ffmpeg could not be started"
+msgstr "não foi possível iniciar o ffmpeg"
+
+#: Trim.py:754
+#: audioExtract.py:235
+#: convertAudio.py:356
+#: convertMP3toMP4.py:301
+#: convertVideo.py:384
+#: merge.py:664
+#: merge.py:1029
+#: mp3Gain.py:364
+#: mp3Quality.py:302
+#: mp3_mixdown.py:1561
+#: mp3_mixdown.py:1614
+#: resizeImage.py:640
+#: splitAlbumByTracks.py:553
+#: splitAlbumByTracks.py:886
+#: splitAudio.py:216
+#: splitTrackBySilent.py:359
+#: splitTrackBySilent.py:614
+msgid "ffmpeg.exe not found"
+msgstr "ffmpeg.exe não encontrado"
+
+#: addonCore.py:77
+msgid "ffmpeg.exe or ffprobe.exe not found"
+msgstr "ffmpeg.exe ou ffprobe.exe não encontrado"
+
+#: Trim.py:622
+msgid "invalid"
+msgstr "inválido"
+
+#: Trim.py:601
+msgid "invalid (negative)"
+msgstr "inválido (negativo)"
+
+#: Trim.py:693
+msgid "it has no video stream"
+msgstr "ele não possui fluxo de vídeo"
+
+#: ffmpegSupport.py:57
+msgid "nothing could be read from this file"
+msgstr "nada pôde ser lido deste arquivo"
+
+#: Trim.py:723
+msgid "nothing is left after applying the common start and end"
+msgstr "nada resta após aplicar o início e o fim comuns"
+
+#: Trim.py:258
+msgid "original name"
+msgstr "nome original"
+
+#: Trim.py:258
+#: Trim.py:467
+msgid "original name + _trimmed"
+msgstr "nome original + _trimmed"
+
+#: record.py:320
+msgid "paused"
+msgstr "pausado"
+
+#: addonCore.py:580
+msgid "start"
+msgstr "iniciar"
+
+#: addonCore.py:601
+msgid "stopped No file saved"
+msgstr "parado Nenhum arquivo salvo"
+
+#: addonCore.py:599
+msgid "stopped Saved to: {}"
+msgstr "parado Salvo em: {}"
+
+#: addonCore.py:597
+msgid "stopped, saving the file"
+msgstr "parado, salvando o arquivo"
+
+#: record.py:97
+msgid "the audio backend is not available"
+msgstr "o sistema de áudio não está disponível"
+
+#: audioExtract.py:91
+msgid "the audio in this file could not be read"
+msgstr "o áudio neste arquivo não pôde ser lido"
+
+#: audioExtract.py:96
+msgid "the chosen audio track was not found"
+msgstr "a faixa de áudio escolhida não foi encontrada"
+
+#: Trim.py:686
+msgid "the duration could not be read"
+msgstr "a duração não pôde ser lida"
+
+#: splitAlbumByTracks.py:573
+#: splitTrackBySilent.py:385
+msgid "the duration of this file could not be read"
+msgstr "a duração deste arquivo não pôde ser lida"
+
+#: ffmpegSupport.py:55
+msgid "the file looks damaged, incomplete, or is not a real media file"
+msgstr "o arquivo parece danificado, incompleto ou não é um arquivo de mídia real"
+
+#: ffmpegSupport.py:61
+msgid "the file was not found"
+msgstr "o arquivo não foi encontrado"
+
+#: conversionProgress.py:144
+#: videoResume.py:217
+#: videoResume.py:223
+msgid "the folder for the converted files could not be created"
+msgstr "não foi possível criar a pasta para os arquivos convertidos"
+
+#: conversionProgress.py:130
+msgid "the length of the new file could not be checked"
+msgstr "não foi possível verificar a duração do novo arquivo"
+
+#: conversionProgress.py:184
+#: convertMP3toMP4.py:356
+#: ffmpegSupport.py:59
+#: merge.py:1126
+#: resizeImage.py:725
+#: videoResume.py:310
+#: videoResume.py:320
+#: videoResume.py:349
+msgid "the output file could not be written"
+msgstr "não foi possível gravar o arquivo de saída"
+
+#: Trim.py:869
+msgid "the preview file was not created or is too small"
+msgstr "o arquivo de visualização não foi criado ou é muito pequeno"
+
+#: ffmpegSupport.py:63
+msgid "this ffmpeg build cannot encode the chosen format"
+msgstr "esta versão do ffmpeg não pode codificar o formato escolhido"
+
+#: audioExtract.py:93
+msgid "this file has no audio"
+msgstr "este arquivo não possui áudio"
+
+#: Trim.py:592
+#: convertVideo.py:309
+#: mp3_mixdown.py:1540
+msgid "unknown"
+msgstr "desconhecido"
+
+#: Trim.py:881
+#: ffmpegSupport.py:68
+#: record.py:175
+msgid "unknown error"
+msgstr "erro desconhecido"
+
+#: audioExtract.py:70
+msgid "{count} channels"
+msgstr "{count} canais"
+
+#: mp3_mixdown.py:350
+msgid "{count} effects are not available in this ffmpeg and were turned off: {names}"
+msgstr "{count} efeitos não estão disponíveis neste ffmpeg e foram desativados: {names}"
+
+#: mp3_mixdown.py:1292
+msgid "{count} effects are switched on:"
+msgstr "{count} efeitos estão ativados:"
+
+#: mp3Quality.py:257
+msgid "{count} files in the list"
+msgstr "{count} arquivos na lista"
+
+#: splitTrackBySilent.py:468
+msgid "{count} of {total} files have silence to trim. Review them in the list, then press Split."
+msgstr "{count} de {total} arquivos têm silêncio para cortar. Revise-os na lista e pressione Dividir."
+
+#: splitAlbumByTracks.py:995
+#: splitAudio.py:323
+msgid "{count} tracks created. Track {failed} could not be created."
+msgstr "{count} faixas criadas. A faixa {failed} não pôde ser criada."
+
+#: merge.py:858
+msgid "{count} tracks were not found and were left out: {names}"
+msgstr "{count} faixas não foram encontradas e foram ignoradas: {names}"
+
+#: conversionSummary.py:15
+msgid "{done} succeeded, {failed} failed"
+msgstr "{done} com êxito, {failed} falharam"
+
+#: image.py:218
+#: video.py:133
+msgid "{filename}: {result}"
+msgstr "{filename}: {result}"
+
+#: floatingMenu.py:99
+#: floatingMenu.py:133
+msgid "{index} of {total}"
+msgstr "{index} de {total}"
+
+#: mp3Gain.py:269
+msgid "{name} ({db:.1f} dB)"
+msgstr "{name} ({db:.1f} dB)"
+
+#: update.py:159
+msgid "{name} update"
+msgstr "atualização de {name}"
+
+#: update.py:164
+msgid ""
+"{name} {new} is available (installed: {old}).\n"
+"Update now?"
+msgstr ""
+"{name} {new} está disponível (instalado: {old}).\n"
+"Atualizar agora?"
+
+#: merge.py:527
+msgid "{number}. {name}: from {start} to {end}, length {length}"
+msgstr "{number}. {name}: de {start} a {end}, duração {length}"
+
+#: merge.py:525
+msgid "{number}. {name}: from {start}, to the end of the track"
+msgstr "{number}. {name}: de {start} até o final da faixa"
+
+#: splitTrackBySilent.py:494
+msgid "{number}. {title}: could not be analyzed ({reason})"
+msgstr "{number}. {title}: não pôde ser analisado ({reason})"
+
+#: splitTrackBySilent.py:480
+msgid "{number}. {title}: cut {head} seconds at the start and {tail} seconds at the end, new length {length}"
+msgstr "{number}. {title}: corte de {head} segundos no início e {tail} segundos no final, nova duração {length}"
+
+#: splitTrackBySilent.py:490
+msgid "{number}. {title}: no change needed, it is copied as it is"
+msgstr "{number}. {title}: nenhuma alteração necessária, copiado como está"
+
+#: splitTrackBySilent.py:492
+msgid "{number}. {title}: only silence was found, so it is left alone"
+msgstr "{number}. {title}: apenas silêncio foi encontrado, mantido inalterado"
+
+#: splitTrackBySilent.py:495
+msgid "{number}. {title}: waiting for analysis"
+msgstr "{number}. {title}: aguardando análise"
+
+#: splitAlbumByTracks.py:770
+msgid "{number}. {title}: {start} to {end}, length {length}"
+msgstr "{number}. {title}: {start} a {end}, duração {length}"
+
+#: audioExtract.py:71
+# keep-identical
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: mp3Quality.py:256
+msgid "{title}: {count} files"
+msgstr "{title}: {count} arquivos"
+
+#: image.py:205
+msgid "{width} by {height} pixels, DPI not stored in file"
+msgstr "{width} por {height} pixels, DPI não armazenado no arquivo"
+
+#: video.py:118
+msgid "{width} by {height} pixels, size {size}"
+msgstr "{width} por {height} pixels, tamanho {size}"
+
+#: image.py:206
+msgid "{width} by {height} pixels, {dpi} DPI"
+msgstr "{width} por {height} pixels, {dpi} DPI"
+
+#: video.py:119
+msgid "{width} by {height} pixels, {fps} fps, size {size}"
+msgstr "{width} por {height} pixels, {fps} fps, tamanho {size}"
+
+#: splitTrackBySilent.py:800
+msgid "{} could not be trimmed: {}"
+msgstr "{} não pôde ser cortado: {}"
+
+#: splitAlbumByTracks.py:758
+msgid "{} entries did not fit this file and were skipped."
+msgstr "{} entradas não couberam neste arquivo e foram ignoradas."
+
+#: splitTrackBySilent.py:798
+msgid "{} files needed no change and were copied as they are"
+msgstr "{} arquivos não precisaram de alterações e foram copiados como estão"
+
+#: splitTrackBySilent.py:796
+msgid "{} files needed no change and were left where they are"
+msgstr "{} arquivos não precisaram de alterações e foram deixados onde estão"
+
+#: resizeImage.py:363
+msgid "{} files removed"
+msgstr "{} arquivos removidos"
+
+#: merge.py:1051
+msgid "{} is shorter than the cross-fade duration"
+msgstr "{} é mais curto que a duração do cross-fade"
+
+#: mp3_mixdown.py:1379
+msgid "{} more warnings."
+msgstr "mais {} avisos."
+
+#: splitTrackBySilent.py:465
+msgid "{} of {} files have silence to trim"
+msgstr "{} de {} arquivos têm silêncio para cortar"
+
+#: splitTrackBySilent.py:618
+msgid "{} original tracks will be sent to the Recycle Bin after they have been trimmed. Continue?"
+msgstr "{} faixas originais serão enviadas para a Lixeira após serem cortadas. Continuar?"
+
+#: splitTrackBySilent.py:802
+msgid "{} originals could not be sent to the Recycle Bin and were kept"
+msgstr "{} originais não puderam ser enviados para a Lixeira e foram mantidos"
+
+#: merge.py:1212
+msgid "{} percent"
+msgstr "{} por cento"
+
+#: splitAlbumByTracks.py:750
+msgid "{} tracks found"
+msgstr "{} faixas encontradas"
+
+#: splitAlbumByTracks.py:763
+msgid "{} tracks found, {}. Review them in the list, then press Split."
+msgstr "{} faixas encontradas, {}. Revise-as na lista e pressione Dividir."
+
+#: splitAlbumByTracks.py:761
+msgid "{} tracks found. Review them in the list, then press Split."
+msgstr "{} faixas encontradas. Revise-as na lista e pressione Dividir."
+
+#: splitAlbumByTracks.py:756
+msgid "{} tracks loaded from the CUE sheet. Review them in the list, then press Split."
+msgstr "{} faixas carregadas do arquivo CUE. Revise-as na lista e pressione Dividir."
+
+#: splitTrackBySilent.py:793
+msgid "{} tracks trimmed"
+msgstr "{} faixas cortadas"
+
+#: splitTrackBySilent.py:804
+msgid "{} trimmed copies could not take the name of the original and were saved as: {}"
+msgstr "{} cópias cortadas não puderam usar o nome do original e foram salvas como: {}"
+
+#: merge.py:938
+msgid "{} were already in the list"
+msgstr "{} já estavam na lista"

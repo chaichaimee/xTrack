@@ -11,6 +11,7 @@ from logHandler import log
 VENDOR_FOLDER_NAME = "ChaiChaimee"
 ADDON_FOLDER_NAME = "xTrack"
 SETTINGS_FILE_NAME = "xTrack.json"
+INI_SECTION_NAME = "xTrack"
 GAIN_FILE_NAME = "gain.json"
 SHARED_BIN_FOLDER_NAME = "bin"
 SHARED_TOOL_NAMES = ("ffmpeg.exe", "ffprobe.exe")
@@ -219,6 +220,70 @@ def normalize_record_settings(record, dropUnknown=False):
 			if key not in settings:
 				settings[key] = source[key]
 	return settings, dropped
+
+
+def _coerce_ini_value(key, value):
+	"""nvda.ini stores everything as text; give the value back the type its default has."""
+	default = RECORD_SETTING_DEFAULTS[key]
+	if isinstance(default, bool):
+		return value.strip().lower() == "true" if isinstance(value, str) else bool(value)
+	if isinstance(default, int):
+		try:
+			return int(value)
+		except (TypeError, ValueError):
+			return default
+	if isinstance(default, list):
+		if isinstance(value, str):
+			return [value] if value else []
+		return list(value)
+	return value
+
+
+def read_ini_record_settings(profiles):
+	"""Record settings an earlier release left in the [xTrack] section of NVDA's configuration, typed."""
+	found = {}
+	for profile in profiles:
+		try:
+			section = profile[INI_SECTION_NAME]["record"]
+		except (KeyError, TypeError):
+			continue
+		for key in section:
+			if key in RECORD_SETTING_DEFAULTS and not hasattr(section[key], "keys"):
+				found[key] = _coerce_ini_value(key, section[key])
+	return found
+
+
+def migrate_ini_record_settings(configPath, profiles):
+	"""Move the [xTrack] section of nvda.ini into the add-on's own settings file. Returns what was done.
+
+	Values already in the settings file win. The section is removed from the
+	loaded profiles only after the settings file was written, and NVDA drops it
+	from nvda.ini the next time it saves its configuration.
+	"""
+	if not any(INI_SECTION_NAME in profile for profile in profiles):
+		return []
+	actions = []
+	iniRecord = read_ini_record_settings(profiles)
+	configData = load_config(configPath)
+	savedRecord = configData.get("record") if isinstance(configData.get("record"), dict) else {}
+	missing = {key: value for key, value in iniRecord.items() if key not in savedRecord}
+	if missing:
+		configData["record"] = {**savedRecord, **missing}
+		if not save_config(configPath, configData):
+			return ["could not copy record settings from nvda.ini; the section was left in place"]
+		actions.append(f"copied {len(missing)} record setting(s) from nvda.ini to {configPath}")
+	for profile in profiles:
+		if INI_SECTION_NAME in profile:
+			del profile[INI_SECTION_NAME]
+	actions.append("removed the [xTrack] section from the loaded NVDA configuration")
+	return actions
+
+
+def load_record_settings():
+	"""Current record settings, complete and typed, read from the add-on's settings file."""
+	record = load_config(get_config_path()).get("record")
+	settings, _unused = normalize_record_settings(record)
+	return settings
 
 
 def remove_obsolete_settings(configData):

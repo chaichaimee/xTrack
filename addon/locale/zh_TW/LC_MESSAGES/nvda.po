@@ -1,0 +1,4197 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: xTrack 2027.1.0\n"
+"Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
+"POT-Creation-Date: 2026-12-26 14:20+0700\n"
+"PO-Revision-Date: \n"
+"Last-Translator: chaiBot and Malee Yamazaki\n"
+"Language-Team: Chinese (Traditional)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: ChaiBot Addon\n"
+
+#: mp3_mixdown.py:344
+msgid " (not available in this ffmpeg)"
+msgstr "(此 ffmpeg 版本不支援)"
+
+#: splitAudio.py:124
+msgid " {:02d} End Time:"
+msgstr "{:02d} 結束時間："
+
+#: Trim.py:613
+msgid " | Fade In: {} to {}"
+msgstr "| 淡入：{} 至 {}"
+
+#: Trim.py:617
+msgid " | Fade Out: {} to {}"
+msgstr "| 淡出：{} 至 {}"
+
+#: mp3Gain.py:193
+msgid "\"Normal\" Volume (dB):"
+msgstr "「正常」音量 (dB)："
+
+#: splitAlbumByTracks.py:432
+msgid "&Analyze again"
+msgstr "重新分析(&A)"
+
+#: mp3Gain.py:215
+#: record.py:537
+msgid "&Browse..."
+msgstr "瀏覽...(&B)"
+
+#: conversionSummary.py:48
+msgid "&Close"
+msgstr "關閉(&C)"
+
+#: record.py:526
+msgid "&Count-in before recording"
+msgstr "錄音前預備拍(&C)"
+
+#: record.py:532
+msgid "&Destination Folder:"
+msgstr "目標資料夾(&D)："
+
+#: merge.py:376
+msgid "&End (mm:ss:ff):"
+msgstr "結束(&E) (分:秒:格)："
+
+#: audioExtract.py:151
+msgid "&Extract"
+msgstr "擷取(&E)"
+
+#: audioExtract.py:136
+msgid "&Files:"
+msgstr "檔案(&F)："
+
+#: record.py:467
+msgid "&Format:"
+msgstr "格式(&F)："
+
+#: update.py:173
+msgid "&Later"
+msgstr "稍後(&L)"
+
+#: record.py:444
+msgid "&Microphone Device(s) (check none for Automatic; check more than one to record from multiple microphones at once):"
+msgstr "麥克風裝置(&M) (不勾選則為自動；勾選多個可同時從多個麥克風錄音)："
+
+#: record.py:485
+msgid "&Microphone Volume (%):"
+msgstr "麥克風音量 (%)："
+
+#: splitAlbumByTracks.py:409
+msgid "&Minimum silence between tracks (seconds, 0 = automatic):"
+msgstr "曲目間最小靜音時間 (秒，0 = 自動)(&M)："
+
+#: merge.py:325
+msgid "&Mode:"
+msgstr "模式(&M)："
+
+#: record.py:529
+msgid "&Open folder after recording"
+msgstr "錄音後開啟資料夾(&O)"
+
+#: conversionSummary.py:45
+msgid "&Open output folder"
+msgstr "開啟輸出資料夾(&O)"
+
+#: splitAlbumByTracks.py:462
+msgid "&Preview 15 seconds"
+msgstr "預覽 15 秒(&P)"
+
+#: merge.py:398
+msgid "&Preview Section"
+msgstr "預覽選段(&P)"
+
+#: splitTrackBySilent.py:265
+msgid "&Preview beginning"
+msgstr "預覽開頭(&P)"
+
+#: splitTrackBySilent.py:255
+msgid "&Remove original track (sent to the Recycle Bin)"
+msgstr "移除原始音軌（移至資源回收筒）(&R)"
+
+#: conversionSummary.py:41
+msgid "&Retry failed files"
+msgstr "重試失敗的檔案(&R)"
+
+#: splitAlbumByTracks.py:465
+#: splitTrackBySilent.py:271
+msgid "&Split"
+msgstr "分割(&S)"
+
+#: merge.py:372
+msgid "&Start (mm:ss:ff):"
+msgstr "開始 (mm:ss:ff)(&S):"
+
+#: record.py:486
+msgid "&System Volume (%):"
+msgstr "系統音量 (%)(&S):"
+
+#: merge.py:338
+msgid "&Update Project"
+msgstr "更新專案(&U)"
+
+#: update.py:171
+msgid "&Update now"
+msgstr "立即更新(&U)"
+
+#: audioExtract.py:148
+msgid "&Use for all files"
+msgstr "套用至所有檔案(&U)"
+
+#: ffmpegSupport.py:49
+msgid "(truncated)"
+msgstr "(已截斷)"
+
+#: splitTrackBySilent.py:485
+msgid ", added {head} seconds of silence at the start and {tail} seconds at the end"
+msgstr "，開頭已加入 {head} 秒靜音，結尾已加入 {tail} 秒靜音"
+
+#: merge.py:531
+msgid ", fade in {fadeIn} seconds, fade out {fadeOut} seconds"
+msgstr "，淡入 {fadeIn} 秒，淡出 {fadeOut} 秒"
+
+#: convertVideo.py:284
+#: convertVideo.py:289
+msgid "..."
+msgstr "..."
+
+#: convertVideo.py:305
+#: convertVideo.py:312
+msgid "?"
+msgstr "？"
+
+#: mp3_mixdown.py:1250
+msgid "A preset named {} already exists. Replace it?"
+msgstr "名為 {} 的預設集已存在。要取代它嗎？"
+
+#: mp3_mixdown.py:1247
+msgid "A preset needs a name."
+msgstr "預設集需要名稱。"
+
+#: record.py:589
+msgid "AAC Bitrate (kbps):"
+msgstr "AAC 位元率 (kbps):"
+
+#: convertAudio.py:81
+msgid "AAC Quality:"
+msgstr "AAC 品質:"
+
+#: merge.py:871
+msgid "Add Folder..."
+msgstr "新增資料夾..."
+
+#: convertMP3toMP4.py:102
+msgid "Add Photo..."
+msgstr "新增相片..."
+
+#: merge.py:870
+msgid "Add Track..."
+msgstr "新增音軌..."
+
+#: mp3Quality.py:219
+msgid "Add files"
+msgstr "新增檔案"
+
+#: mp3Quality.py:298
+msgid "Add files first"
+msgstr "請先新增檔案"
+
+#: mp3Quality.py:210
+msgid "Add files..."
+msgstr "新增檔案..."
+
+#: mp3Quality.py:226
+msgid "Add folder"
+msgstr "新增資料夾"
+
+#: mp3Quality.py:211
+msgid "Add folder..."
+msgstr "新增資料夾..."
+
+#: merge.py:927
+msgid "Add tracks"
+msgstr "新增音軌"
+
+#: merge.py:956
+msgid "Added {count} tracks from {folder}"
+msgstr "已從 {folder} 新增 {count} 個音軌"
+
+#: merge.py:936
+msgid "Added {} tracks"
+msgstr "已新增 {} 個音軌"
+
+#: merge.py:438
+msgid "Additional fade-in duration for the beginning of each track (except the first track)"
+msgstr "每個音軌開頭的額外漸入持續時間（第一個音軌除外）"
+
+#: mp3_mixdown.py:101
+msgid "Adds punchy low-end weight and bright, clear highs."
+msgstr "增加強勁的低音分量和明亮清晰的高音。"
+
+#: mp3_mixdown.py:742
+msgid "Adjust Tempo"
+msgstr "調整速度"
+
+#: mp3_mixdown.py:786
+msgid "Advanced Parametric Equalizer (3-Band)"
+msgstr "進階參數等化器（三頻段）"
+
+#: mp3_mixdown.py:860
+#: mp3_mixdown.py:879
+msgid "Advanced Time-Based Panning"
+msgstr "進階時間基礎平移"
+
+#: mp3Gain.py:225
+msgid "Album Analysis"
+msgstr "專輯分析"
+
+#: mp3Gain.py:591
+msgid "Album analysis complete for {count} folder(s)"
+msgstr "已完成 {count} 個資料夾的專輯分析"
+
+#: splitAlbumByTracks.py:999
+msgid "Album split into {count} tracks, saved in the folder {folder}"
+msgstr "專輯已分割為 {count} 個音軌，並儲存於資料夾 {folder}"
+
+#: mp3_mixdown.py:184
+msgid "Algebraic"
+msgstr "代數"
+
+#: mp3_mixdown.py:1275
+msgid "All effects were reset to their defaults"
+msgstr "所有效果皆已重設為預設值"
+
+#: resizeImage.py:782
+msgid "All images processed!"
+msgstr "所有影像處理完成！"
+
+#: audioExtract.py:202
+msgid "All tracks"
+msgstr "所有音軌"
+
+#: merge.py:956
+msgid "All tracks of that folder were already in the list"
+msgstr "該資料夾中的所有音軌已在清單中"
+
+#: mp3_mixdown.py:775
+#: mp3_mixdown.py:829
+msgid "Amount (%):"
+msgstr "金額 (%)："
+
+#: mp3_mixdown.py:792
+#: mp3_mixdown.py:795
+msgid "Amount (1-10):"
+msgstr "金額 (1-10)："
+
+#: convertVideo.py:522
+msgid "An unfinished conversion of {name} was found ({percent}% done). Do you want to continue it?"
+msgstr "發現 {name} 的未完成轉換（已完成 {percent}%）。是否要繼續？"
+
+#: splitTrackBySilent.py:235
+msgid "Analy&ze again"
+msgstr "重新分析(&Z)"
+
+#: mp3Gain.py:223
+msgid "Analysis"
+msgstr "分析"
+
+#: mp3Gain.py:361
+msgid "Analysis cleared"
+msgstr "已清除分析"
+
+#: splitAlbumByTracks.py:692
+msgid "Analysis failed"
+msgstr "分析失敗"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing the file for silence at the start and end"
+msgstr "正在分析檔案開頭與結尾的靜音"
+
+#: splitAlbumByTracks.py:565
+msgid "Analyzing the file for silent gaps"
+msgstr "正在分析檔案中的靜音間隔"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing {} files for silence at the start and end"
+msgstr "正在分析 {} 個檔案的開頭與結尾靜音"
+
+#: splitTrackBySilent.py:380
+msgid "Analyzing {} of {}: {}"
+msgstr "正在分析第 {} 個，共計 {} 個：{}"
+
+#: splitAlbumByTracks.py:564
+#: splitTrackBySilent.py:371
+msgid "Analyzing..."
+msgstr "正在分析..."
+
+#: mp3Gain.py:557
+msgid "Analyzing: {}"
+msgstr "正在分析：{}"
+
+#: record.py:559
+msgid "Appl&y"
+msgstr "套用(&Y)"
+
+#: mp3_mixdown.py:1308
+msgid "Applies a genre-tuned EQ curve for the selected music style."
+msgstr "針對所選音樂風格套用經過等化器 (EQ) 曲線調校的曲風。"
+
+#: mp3Gain.py:243
+#: mp3_mixdown.py:627
+msgid "Apply"
+msgstr "套用"
+
+#: mp3Gain.py:240
+msgid "Apply Album Gain"
+msgstr "套用專輯增益"
+
+#: mp3_mixdown.py:899
+msgid "Apply Compressor"
+msgstr "套用壓縮器"
+
+#: mp3_mixdown.py:920
+msgid "Apply Limiter"
+msgstr "套用限制器"
+
+#: mp3Gain.py:239
+msgid "Apply Track Gain"
+msgstr "套用音軌增益"
+
+#: mp3_mixdown.py:183
+msgid "Arctangent (smooth)"
+msgstr "反正切（平滑）"
+
+#: mp3_mixdown.py:902
+msgid "Attack (ms):"
+msgstr "攻擊時間 (毫秒):"
+
+#: record.py:517
+msgid "Au&tomatic microphone level (for quiet microphones)"
+msgstr "自動麥克風音量 (&t) (適用於小音量麥克風)"
+
+#: Trim.py:314
+msgid "Audio"
+msgstr "音訊"
+
+#: record.py:495
+msgid "Audio &Processing:"
+msgstr "音訊處理 (&P):"
+
+#: audioExtract.py:141
+msgid "Audio &track:"
+msgstr "音訊軌道 (&t):"
+
+#: record.py:542
+msgid "Audio Backend Status: "
+msgstr "音訊後端狀態:"
+
+#: Trim.py:430
+msgid "Audio Channels:"
+msgstr "音訊聲道:"
+
+#: Trim.py:440
+#: convertVideo.py:237
+msgid "Audio Codec:"
+msgstr "音訊轉碼器:"
+
+#: mp3_mixdown.py:936
+msgid "Audio Enhancer (crisper sound)"
+msgstr "音訊增強器 (聲音更清晰)"
+
+#: mp3_mixdown.py:937
+msgid "Audio Enhancer Intensity"
+msgstr "音訊增強強度"
+
+#: mp3_mixdown.py:531
+msgid "Audio Files"
+msgstr "音訊檔案"
+
+#: Trim.py:345
+msgid "Audio Format"
+msgstr "音訊格式"
+
+#: Trim.py:353
+msgid "Audio Quality"
+msgstr "音訊品質"
+
+#: merge.py:455
+msgid "Audio Quality:"
+msgstr "音訊品質:"
+
+#: Trim.py:416
+#: convertVideo.py:220
+msgid "Audio Settings"
+msgstr "音訊設定"
+
+#: splitAudio.py:327
+msgid "Audio file split into {} tracks"
+msgstr "音訊檔案已分割為 {} 個軌道"
+
+#: merge.py:925
+msgid "Audio files"
+msgstr "音訊檔案"
+
+#: mp3Gain.py:276
+msgid "Audio files (*.mp3;*.wav)|*.mp3;*.wav"
+msgstr "音訊檔案 (*.mp3;*.wav)|*.mp3;*.wav"
+
+#: libInstaller.py:288
+#: libInstaller.py:292
+msgid "Audio libraries could not be downloaded"
+msgstr "無法下載音訊函式庫"
+
+#: libInstaller.py:297
+msgid "Audio libraries ready"
+msgstr "音訊函式庫已準備就緒"
+
+#: convertMP3toMP4.py:136
+msgid "Auto crop images to 16:9 aspect ratio"
+msgstr "自動將圖片裁切為 16:9 長寬比"
+
+#: mp3_mixdown.py:837
+msgid "Auto-Pan Loop (Circular, Dance Style)"
+msgstr "自動平移循環 (環形，舞曲風格)"
+
+#: mp3_mixdown.py:839
+msgid "Auto-Pan Loop Direction"
+msgstr "自動平移循環方向"
+
+#: mp3_mixdown.py:838
+msgid "Auto-Pan Loop Speed"
+msgstr "自動平移循環速度"
+
+#: mp3_mixdown.py:208
+msgid "Auto-Pan Loop and Advanced Time-Based Panning are both on; their movements will fight each other."
+msgstr "自動平移循環與進階計時平移同時開啟，兩者的動作將會衝突。"
+
+#: record.py:436
+msgid "Automatic (Default)"
+msgstr "自動 (預設)"
+
+#: record.py:544
+msgid "Available"
+msgstr "可用"
+
+#: mp3Quality.py:100
+#: mp3Quality.py:124
+msgid "Average"
+msgstr "平均"
+
+#: convertMP3toMP4.py:124
+msgid "Background Color:"
+msgstr "背景顏色："
+
+#: mp3_mixdown.py:100
+msgid "Bass & Treble Boost"
+msgstr "低音與高音增強"
+
+#: mp3_mixdown.py:932
+msgid "Bass Boost (strong sub-bass)"
+msgstr "低音增強 (強效重低音)"
+
+#: mp3_mixdown.py:933
+msgid "Bass Boost Amount"
+msgstr "低音增強量"
+
+#: mp3_mixdown.py:934
+msgid "Bass Boost Cutoff"
+msgstr "低音增強截止頻率"
+
+#: mp3_mixdown.py:46
+msgid "Bass Boosted Warmth"
+msgstr "低音增強溫暖感"
+
+#: mp3_mixdown.py:783
+msgid "Bass Gain"
+msgstr "低音增益"
+
+#: mp3_mixdown.py:783
+msgid "Bass Gain (dB):"
+msgstr "低音增益 (dB)："
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Best (No loss)"
+msgstr "最佳 (無損)"
+
+#: mp3_mixdown.py:190
+msgid "Binaural"
+msgstr "雙耳音效"
+
+#: mp3_mixdown.py:809
+msgid "Binaural Audio (3D Headphone Simulation)"
+msgstr "雙耳音效 (3D 耳機模擬)"
+
+#: mp3_mixdown.py:810
+msgid "Binaural Width Intensity"
+msgstr "雙耳音效寬度強度"
+
+#: mp3_mixdown.py:912
+msgid "Bit Depth (bits):"
+msgstr "位元深度 (位元)："
+
+#: mp3Quality.py:98
+msgid "Bitrate"
+msgstr "位元率"
+
+#: convertMP3toMP4.py:127
+msgid "Black"
+msgstr "黑色"
+
+#: convertMP3toMP4.py:127
+msgid "Blue"
+msgstr "藍色"
+
+#: mp3_mixdown.py:933
+msgid "Boost (1-12):"
+msgstr "增益 (1-12)："
+
+#: mp3_mixdown.py:173
+msgid "Both"
+msgstr "兩者"
+
+#: resizeImage.py:220
+msgid "Bottom (pixels):"
+msgstr "下方 (像素)："
+
+#: mp3_mixdown.py:82
+msgid "Broadcast Standard (EBU R128)"
+msgstr "廣播標準 (EBU R128)"
+
+#: mp3Gain.py:180
+#: mp3_mixdown.py:534
+msgid "Browse Files..."
+msgstr "瀏覽檔案..."
+
+#: mp3Gain.py:183
+#: mp3_mixdown.py:537
+msgid "Browse Folder..."
+msgstr "瀏覽資料夾..."
+
+#: mp3Quality.py:86
+#: resizeImage.py:167
+msgid "Browse..."
+msgstr "瀏覽..."
+
+#: splitAlbumByTracks.py:706
+msgid "CUE sheets (*.cue)|*.cue"
+msgstr "CUE 導言檔 (*.cue)|*.cue"
+
+#: convertAudio.py:292
+#: convertAudio.py:328
+#: merge.py:504
+#: resizeImage.py:466
+#: resizeImage.py:499
+msgid "Calculating..."
+msgstr "計算中..."
+
+#: Trim.py:496
+#: audioExtract.py:155
+#: conversionProgress.py:77
+#: convertAudio.py:268
+#: convertMP3toMP4.py:154
+#: convertVideo.py:266
+#: merge.py:476
+#: mp3Quality.py:146
+#: resizeImage.py:304
+#: splitAudio.py:99
+msgid "Cancel"
+msgstr "取消"
+
+#: convertVideo.py:428
+msgid "Cannot read the video size of {}"
+msgstr "無法讀取 {} 的影片尺寸"
+
+#: mp3_mixdown.py:179
+msgid "Cathedral"
+msgstr "大教堂"
+
+#: mp3_mixdown.py:999
+msgid "Center"
+msgstr "置中"
+
+#: mp3Quality.py:106
+msgid "Change channel mode"
+msgstr "變更聲道模式"
+
+#: mp3Quality.py:113
+msgid "Change sample frequency"
+msgstr "變更取樣頻率"
+
+#: mp3_mixdown.py:806
+msgid "Channel Tools (mono, stereo, swap sides)"
+msgstr "聲道工具 (單聲道、立體聲、左右聲道對調)"
+
+#: mp3Quality.py:108
+msgid "Channel mode:"
+msgstr "聲道模式："
+
+#: convertVideo.py:230
+msgid "Channels:"
+msgstr "聲道數："
+
+#: mp3Gain.py:230
+msgid "Check"
+msgstr "檢查"
+
+#: record.py:454
+msgid "Check a specific microphone if it is not your system's default recording device, for example when the microphone is on a separate sound card. Check more than one to record from several microphones at the same time; they are mixed together into a single microphone track."
+msgstr "如果特定的麥克風不是系統的預設錄音裝置 (例如麥克風位於獨立音效卡上)，請勾選它。勾選多個麥克風可同時從多個麥克風錄音；它們將會混音成單一麥克風音軌。"
+
+#: splitAlbumByTracks.py:645
+msgid "Checking fade outs..."
+msgstr "正在檢查淡出..."
+
+#: profiles.py:75
+msgid "Choose another name"
+msgstr "選擇其他名稱"
+
+#: resizeImage.py:514
+msgid "Choose output folder"
+msgstr "選擇輸出資料夾"
+
+#: record.py:463
+msgid "Choose which output device's audio to record, for example when speech and music play through different speakers than the system default."
+msgstr "選擇要錄製哪個輸出裝置的語音，例如當語音和音樂透過與系統預設不同的喇叭播放時。"
+
+#: mp3_mixdown.py:812
+msgid "Chorus"
+msgstr "合唱"
+
+#: mp3_mixdown.py:813
+msgid "Chorus Delay"
+msgstr "合唱延遲"
+
+#: mp3_mixdown.py:813
+msgid "Chorus Delay (ms):"
+msgstr "合唱延遲 (毫秒)："
+
+#: mp3_mixdown.py:58
+msgid "Cinematic Binaural Space"
+msgstr "電影雙耳空間"
+
+#: mp3_mixdown.py:150
+msgid "Classical"
+msgstr "古典"
+
+#: mp3_mixdown.py:41
+msgid "Clean audio export with no added filters."
+msgstr "純淨音訊匯出，不加任何濾波器。"
+
+#: mp3Gain.py:226
+msgid "Clear Analysis"
+msgstr "清除分析"
+
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold"
+msgstr "點擊偵測閾值"
+
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold (higher finds fewer clicks):"
+msgstr "點擊偵測閾值 (越高偵測到的點擊越少)："
+
+#: mp3_mixdown.py:723
+msgid "Click and Crackle Remover"
+msgstr "點擊與雜音消除器"
+
+#: mp3_mixdown.py:173
+msgid "Clicks and crackle"
+msgstr "點擊與雜音"
+
+#: mp3_mixdown.py:173
+msgid "Clipping (distorted peaks)"
+msgstr "削峰 (失真的峰值)"
+
+#: mp3Gain.py:254
+#: mp3_mixdown.py:634
+#: splitAlbumByTracks.py:468
+#: splitTrackBySilent.py:274
+msgid "Close"
+msgstr "關閉"
+
+#: record.py:490
+msgid "Communications"
+msgstr "通訊"
+
+#: record.py:499
+msgid "Communications requests Windows voice-processing features such as noise suppression, echo cancellation, and automatic gain control when supported by the operating system and audio driver."
+msgstr "當作業系統和音訊驅動程式支援時，通訊會要求 Windows 語音處理功能，例如雜訊抑制、回音消除和自動增益控制。"
+
+#: resizeImage.py:755
+msgid "Completed"
+msgstr "已完成"
+
+#: mp3_mixdown.py:902
+msgid "Compressor Attack"
+msgstr "壓縮器起音時間"
+
+#: mp3_mixdown.py:905
+msgid "Compressor Knee"
+msgstr "壓縮器轉折點"
+
+#: mp3_mixdown.py:904
+msgid "Compressor Makeup Gain"
+msgstr "壓縮器補償增益"
+
+#: mp3_mixdown.py:901
+msgid "Compressor Ratio"
+msgstr "壓縮器壓縮比"
+
+#: mp3_mixdown.py:903
+msgid "Compressor Release"
+msgstr "壓縮器釋放時間"
+
+#: mp3_mixdown.py:900
+msgid "Compressor Threshold"
+msgstr "壓縮器閾值"
+
+#: mp3_mixdown.py:900
+msgid "Compressor Threshold (dB):"
+msgstr "壓縮器閾值 (dB)："
+
+#: mp3Quality.py:100
+msgid "Constant"
+msgstr "常數"
+
+#: mp3_mixdown.py:1382
+msgid "Continue anyway?"
+msgstr "是否仍要繼續？"
+
+#: convertVideo.py:525
+msgid "Continue conversion"
+msgstr "繼續轉換"
+
+#: convertAudio.py:194
+#: convertVideo.py:193
+msgid "Conversion Settings"
+msgstr "轉換設定"
+
+#: conversionProgress.py:270
+msgid "Conversion canceled"
+msgstr "已取消轉換"
+
+#: convertMP3toMP4.py:373
+msgid "Conversion complete!"
+msgstr "轉換完成！"
+
+#: convertMP3toMP4.py:375
+msgid "Conversion complete: {}"
+msgstr "轉換完成：{}"
+
+#: convertMP3toMP4.py:380
+msgid "Conversion failed."
+msgstr "轉換失敗。"
+
+#: convertMP3toMP4.py:382
+msgid "Conversion failed: {}"
+msgstr "轉換失敗：{}"
+
+#: addonCore.py:467
+msgid "Conversion progress"
+msgstr "轉換進度"
+
+#: conversionProgress.py:268
+msgid "Conversion stopped. The finished parts were kept. Convert this file again to continue."
+msgstr "轉換已停止。已保留完成的部分。請再次轉換此檔案以繼續。"
+
+#: convertAudio.py:264
+#: convertMP3toMP4.py:150
+#: convertMP3toMP4.py:367
+#: convertVideo.py:263
+#: mp3Quality.py:143
+msgid "Convert"
+msgstr "轉換"
+
+#: addonCore.py:252
+#: addonCore.py:431
+#: convertAudio.py:127
+msgid "Convert Audio"
+msgstr "轉換音訊"
+
+#: convertAudio.py:138
+msgid "Convert Audio: {} files"
+msgstr "轉換音訊：{} 個檔案"
+
+#: addonCore.py:255
+#: addonCore.py:501
+#: convertMP3toMP4.py:59
+msgid "Convert MP3 to MP4"
+msgstr "將 MP3 轉換為 MP4"
+
+#: convertMP3toMP4.py:73
+msgid "Convert MP3 to MP4: {}"
+msgstr "將 MP3 轉換為 MP4：{}"
+
+#: addonCore.py:253
+#: addonCore.py:443
+#: convertVideo.py:105
+msgid "Convert Video"
+msgstr "轉換影片"
+
+#: convertVideo.py:118
+msgid "Convert Video: {} files"
+msgstr "轉換影片：{} 個檔案"
+
+#: convertVideo.py:254
+msgid "Convert in 5-minute parts so a long conversion can be continued later"
+msgstr "分割為 5 分鐘片段以方便稍後繼續長時間的轉換"
+
+#: conversionProgress.py:41
+msgid "Converting"
+msgstr "正在轉換"
+
+#: convertMP3toMP4.py:362
+msgid "Converting: {}%"
+msgstr "轉換中：{}%"
+
+#: merge.py:447
+msgid "Copy without re-encoding (faster)"
+msgstr "不重新編碼直接複製（較快）"
+
+#: splitAlbumByTracks.py:694
+msgid "Could not analyze the file: {}"
+msgstr "無法分析檔案：{}"
+
+#: mp3Gain.py:431
+#: mp3Gain.py:444
+msgid "Could not analyze {}"
+msgstr "無法分析 {}"
+
+#: mp3Gain.py:470
+msgid "Could not create the destination folder for {}"
+msgstr "無法為 {} 建立目的資料夾"
+
+#: update.py:255
+msgid "Could not download the update. Opening the releases page."
+msgstr "無法下載更新。正在開啟版本頁面。"
+
+#: Trim.py:881
+msgid "Could not play preview: {}"
+msgstr "無法播放預覽：{}"
+
+#: mp3Gain.py:600
+#: mp3_mixdown.py:506
+msgid "Could not process any of the selected files"
+msgstr "無法處理任何選取的檔案"
+
+#: image.py:201
+msgid "Could not read image dimensions"
+msgstr "無法讀取圖片尺寸"
+
+#: audioExtract.py:194
+msgid "Could not read this file"
+msgstr "無法讀取此檔案"
+
+#: video.py:109
+msgid "Could not read video dimensions"
+msgstr "無法讀取影片尺寸"
+
+#: mp3Gain.py:505
+msgid "Created {name} at {target:.1f} dB"
+msgstr "已建立 {name}，音量為 {target:.1f} dB"
+
+#: mp3_mixdown.py:1646
+msgid "Created {}"
+msgstr "已建立 {}"
+
+#: mp3_mixdown.py:593
+#: mp3_mixdown.py:927
+msgid "Creative"
+msgstr "創意"
+
+#: resizeImage.py:204
+msgid "Crop Image"
+msgstr "裁切圖片"
+
+#: merge.py:426
+msgid "Cross-fade Duration (seconds):"
+msgstr "淡入淡出持續時間（秒）："
+
+#: merge.py:418
+msgid "Cross-fade Settings"
+msgstr "淡入淡出設定"
+
+#: merge.py:734
+msgid "Cross-fade requires re-encoding mode"
+msgstr "交叉淡入淡出需要重新編碼模式"
+
+#: mp3_mixdown.py:183
+msgid "Cubic"
+msgstr "三次方"
+
+#: convertAudio.py:186
+#: convertVideo.py:180
+msgid "Current File"
+msgstr "目前檔案"
+
+#: resizeImage.py:282
+msgid "Current file:"
+msgstr "目前檔案："
+
+#: mp3_mixdown.py:908
+msgid "Curve:"
+msgstr "曲線："
+
+#: profiles.py:49
+#: profiles.py:74
+msgid "Custom"
+msgstr "自訂"
+
+#: mp3_mixdown.py:555
+msgid "Custom (use effect settings below)"
+msgstr "自訂（使用下方的效果設定）"
+
+#: mp3_mixdown.py:1280
+msgid "Custom effect settings were reset"
+msgstr "自訂效果設定已重設"
+
+#: mp3_mixdown.py:721
+msgid "Cut Everything Below (Hz):"
+msgstr "濾除以下所有頻率（Hz）："
+
+#: mp3_mixdown.py:934
+msgid "Cutoff (Hz):"
+msgstr "截止頻率（Hz）："
+
+#: mp3_mixdown.py:89
+msgid "Cuts rumble below 80 Hz, lifts vocal presence around 2-4 kHz, gates out background noise between words, and applies a dynamic limiter for clear, consistent speech."
+msgstr "過濾 80 Hz 以下的低頻雜音、提升 2-4 kHz 附近的語音清晰度、消除字與字之間的背景噪音，並套用動態限制器以提供清晰一致的語音。"
+
+#: convertMP3toMP4.py:128
+msgid "Cyan"
+msgstr "青色"
+
+#: mp3_mixdown.py:123
+msgid "Dance / EDM"
+msgstr "舞曲 / 電音"
+
+#: mp3_mixdown.py:727
+msgid "De-esser (Soften Harsh S Sounds)"
+msgstr "去齒音器（柔化刺耳的 S 音）"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency"
+msgstr "去齒音器頻率"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency (0 low to 100 high):"
+msgstr "去齒音器頻率（0 為低，100 為高）："
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity"
+msgstr "去齒音器強度"
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity (%):"
+msgstr "去齒音器強度（%）："
+
+#: record.py:489
+msgid "Default"
+msgstr "預設"
+
+#: mp3_mixdown.py:821
+msgid "Delay (ms):"
+msgstr "延遲（毫秒）："
+
+#: mp3_mixdown.py:822
+msgid "Delayed Side:"
+msgstr "延遲側："
+
+#: mp3_mixdown.py:455
+msgid "Delete"
+msgstr "刪除"
+
+#: mp3_mixdown.py:1265
+msgid "Delete My Preset"
+msgstr "刪除我的預設集"
+
+#: mp3_mixdown.py:1227
+msgid "Delete Preset"
+msgstr "刪除預設集"
+
+#: mp3_mixdown.py:1229
+msgid "Delete Preset (none saved)"
+msgstr "刪除預設集 (無儲存項目)"
+
+#: resizeImage.py:147
+#: resizeImage.py:332
+msgid "Delete Selected Files"
+msgstr "刪除所選檔案"
+
+#: merge.py:869
+msgid "Delete Track"
+msgstr "刪除音軌"
+
+#: profiles.py:32
+msgid "Delete profile"
+msgstr "刪除設定檔"
+
+#: mp3_mixdown.py:1265
+msgid "Delete the preset {}?"
+msgstr "確定要刪除預設集 {} 嗎？"
+
+#: mp3_mixdown.py:818
+msgid "Depth (%):"
+msgstr "深度 (%):"
+
+#: mp3Gain.py:212
+msgid "Destination Folder"
+msgstr "目標資料夾"
+
+#: splitAlbumByTracks.py:406
+#: splitTrackBySilent.py:212
+msgid "Detection"
+msgstr "偵測"
+
+#: resizeImage.py:273
+msgid "Dimensions"
+msgstr "尺寸"
+
+#: mp3_mixdown.py:755
+msgid "Direction"
+msgstr "方向"
+
+#: mp3_mixdown.py:752
+msgid "Direction:"
+msgstr "方向:"
+
+#: mp3Gain.py:598
+#: mp3Gain.py:602
+#: mp3_mixdown.py:503
+msgid "Done"
+msgstr "完成"
+
+#: conversionSummary.py:18
+msgid "Done: {name}, saved as {output}"
+msgstr "完成: {name}，已儲存為 {output}"
+
+#: libInstaller.py:282
+msgid "Downloading audio libraries"
+msgstr "正在下載音訊程式庫"
+
+#: update.py:244
+msgid "Downloading {name} {version}"
+msgstr "正在下載 {name} {version}"
+
+#: mp3_mixdown.py:64
+msgid "Dreamy Chorus & Wide"
+msgstr "夢幻合唱與寬廣"
+
+#: mp3_mixdown.py:909
+msgid "Drive (dB):"
+msgstr "驅動 (dB):"
+
+#: mp3_mixdown.py:77
+msgid "Dull, muffled ambience as if heard through a wall or in a tiled room."
+msgstr "悶沉、低沉的氛圍，聽起來像隔著牆壁或在磁磚房間裡。"
+
+#: merge.py:429
+msgid "Duration in seconds for cross-fading between tracks. Recommended value is 5 seconds."
+msgstr "音軌之間交互淡入淡出的持續時間（秒）。建議值為 5 秒。"
+
+#: convertVideo.py:183
+msgid "Duration: ..."
+msgstr "時長：..."
+
+#: convertMP3toMP4.py:92
+#: splitAlbumByTracks.py:402
+#: splitAudio.py:69
+msgid "Duration: Calculating..."
+msgstr "時長：正在計算..."
+
+#: splitAudio.py:145
+msgid "Duration: unknown"
+msgstr "時長：未知"
+
+#: convertMP3toMP4.py:169
+#: convertVideo.py:305
+#: splitAlbumByTracks.py:576
+#: splitAudio.py:147
+msgid "Duration: {}"
+msgstr "時長：{}"
+
+#: mp3_mixdown.py:891
+msgid "Dynamic Normalizer (even out loud and quiet parts)"
+msgstr "動態正常化器（平衡大聲與安靜的部分）"
+
+#: mp3_mixdown.py:892
+msgid "Dynamic Normalizer Frame Length"
+msgstr "動態正常化器影格長度"
+
+#: mp3_mixdown.py:893
+msgid "Dynamic Normalizer Maximum Gain"
+msgstr "動態正常化器最大增益"
+
+#: mp3_mixdown.py:592
+msgid "Dynamics"
+msgstr "動態"
+
+#: mp3_mixdown.py:883
+msgid "Dynamics && Limiter"
+msgstr "動態 && 限制器"
+
+#: splitAlbumByTracks.py:413
+msgid "E&xpected number of tracks (0 = not known, used in automatic mode):"
+msgstr "預期音軌數（0 = 未知，用於自動模式）："
+
+#: mp3_mixdown.py:825
+msgid "Echo Delay"
+msgstr "迴音延遲"
+
+#: mp3_mixdown.py:825
+msgid "Echo Delay (ms):"
+msgstr "迴音延遲（毫秒）："
+
+#: mp3_mixdown.py:586
+msgid "Effect settings"
+msgstr "效果設定"
+
+#: mp3_mixdown.py:584
+msgid "Effect settings (use Ctrl+Tab to change tab):"
+msgstr "效果設定（使用 Ctrl+Tab 切換分頁）："
+
+#: mp3_mixdown.py:1295
+msgid "Effect summary"
+msgstr "效果摘要"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix"
+msgstr "效果混合"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix (% of Chorus, Modulation, Haas, Reverb, Room, Muffled, Frequency Shift):"
+msgstr "效果混合（合唱、調變、海斯、殘響、空間、低沉、頻率位移的百分比）："
+
+#: mp3_mixdown.py:216
+msgid "Effects Mix is 0 percent, so Chorus, Modulation, Haas, Reverb and Room effects will not be heard."
+msgstr "效果混合為 0%，因此將聽不到合唱、調變、海斯、殘響和空間效果。"
+
+#: mp3_mixdown.py:1383
+msgid "Effects that conflict"
+msgstr "衝突的效果"
+
+#: mp3_mixdown.py:782
+msgid "Enable Bass / Treble Equalization"
+msgstr "啟用低音 / 高音等化器"
+
+#: merge.py:419
+msgid "Enable Cross-fade between tracks"
+msgstr "啟用曲目間淡入淡出"
+
+#: Trim.py:365
+msgid "Enable Fade In/Out"
+msgstr "啟用淡入/淡出"
+
+#: merge.py:445
+msgid "Encoding Method"
+msgstr "編碼方式"
+
+#: mp3_mixdown.py:992
+#: mp3_mixdown.py:1064
+msgid "End Second:"
+msgstr "結束秒數："
+
+#: Trim.py:376
+msgid "End Time (100% volume):"
+msgstr "結束時間 (100% 音量)："
+
+#: Trim.py:194
+msgid "End Time (cut off this much from the end of each file):"
+msgstr "結束時間 (從每個檔案結尾裁切此長度)："
+
+#: Trim.py:194
+#: Trim.py:323
+#: Trim.py:391
+msgid "End Time:"
+msgstr "結束時間："
+
+#: Trim.py:730
+msgid "End time cannot be greater than file duration"
+msgstr "結束時間不能大於檔案長度"
+
+#: mp3_mixdown.py:47
+msgid "Enhanced low frequencies with controlled peaks."
+msgstr "增強低頻並控制峰值。"
+
+#: mp3_mixdown.py:780
+msgid "Equalization"
+msgstr "等化"
+
+#: mp3_mixdown.py:590
+msgid "Equalizer"
+msgstr "等化器"
+
+#: mp3_mixdown.py:555
+msgid "Equalizer (choose a music style)"
+msgstr "等化器 (選擇音樂風格)"
+
+#: Trim.py:660
+#: resizeImage.py:93
+#: splitAudio.py:179
+msgid "Error"
+msgstr "錯誤"
+
+#: mp3_mixdown.py:184
+msgid "Error function"
+msgstr "錯誤函數"
+
+#: video.py:115
+msgid "Error getting video information"
+msgstr "取得視訊資訊時發生錯誤"
+
+#: mp3_mixdown.py:888
+msgid "Expander / Compand (Night Mode)"
+msgstr "擴展器 / 壓縮器 (夜間模式)"
+
+#: mp3_mixdown.py:183
+msgid "Exponential"
+msgstr "指數"
+
+#: addonCore.py:254
+#: addonCore.py:452
+#: audioExtract.py:123
+msgid "Extract Audio"
+msgstr "擷取音訊"
+
+#: audioExtract.py:258
+msgid "Extracting"
+msgstr "正在擷取"
+
+#: convertAudio.py:74
+msgid "FLAC Compression:"
+msgstr "FLAC 壓縮："
+
+#: merge.py:384
+msgid "Fade &in (seconds):"
+msgstr "淡入(&I) (秒)："
+
+#: Trim.py:371
+msgid "Fade In"
+msgstr "淡入"
+
+#: Trim.py:386
+msgid "Fade Out"
+msgstr "淡出"
+
+#: Trim.py:361
+msgid "Fade Settings"
+msgstr "淡出設定"
+
+#: merge.py:389
+msgid "Fade o&ut (seconds):"
+msgstr "淡出(&U) (秒):"
+
+#: merge.py:435
+msgid "Fade-in for Next Track (seconds):"
+msgstr "下一首曲目淡入 (秒):"
+
+#: resizeImage.py:762
+msgid "Failed"
+msgstr "失敗"
+
+#: mp3Gain.py:493
+msgid "Failed to apply gain to {name}: {reason}"
+msgstr "無法將增益套用至 {name}: {reason}"
+
+#: mp3Gain.py:483
+#: mp3Gain.py:502
+msgid "Failed to apply gain to {}"
+msgstr "無法將增益套用至 {}"
+
+#: convertMP3toMP4.py:311
+#: merge.py:1078
+msgid "Failed to create file list"
+msgstr "建立檔案清單失敗"
+
+#: addonCore.py:545
+msgid "Failed to get image info: {}"
+msgstr "取得影像資訊失敗: {}"
+
+#: addonCore.py:557
+msgid "Failed to get video info: {}"
+msgstr "取得視訊資訊失敗: {}"
+
+#: addonCore.py:387
+msgid "Failed to open {name} dialog: {error}"
+msgstr "無法開啟 {name} 對話框: {error}"
+
+#: mp3_mixdown.py:1506
+msgid "Failed to process {name}: {reason}"
+msgstr "處理 {name} 失敗: {reason}"
+
+#: mp3_mixdown.py:1496
+#: mp3_mixdown.py:1515
+msgid "Failed to process {}"
+msgstr "處理 {} 失敗"
+
+#: splitAudio.py:310
+msgid "Failed to split audio file"
+msgstr "分割音訊檔案失敗"
+
+#: splitAlbumByTracks.py:990
+msgid "Failed to split the audio file"
+msgstr "分割音訊檔案失敗"
+
+#: splitTrackBySilent.py:790
+msgid "Failed to trim the audio files"
+msgstr "修剪音訊檔案失敗"
+
+#: resizeImage.py:764
+msgid "Failed: {name} ({reason})"
+msgstr "失敗: {name} ({reason})"
+
+#: conversionSummary.py:16
+msgid "Failed: {name}. {reason}"
+msgstr "失敗: {name}。{reason}"
+
+#: mp3_mixdown.py:749
+#: mp3_mixdown.py:767
+msgid "Fast Speed"
+msgstr "快速"
+
+#: mp3_mixdown.py:765
+msgid "Fast Speed (fast-forward)"
+msgstr "快速 (快轉)"
+
+#: mp3_mixdown.py:766
+msgid "Fast Speed ({low}x to {high}x):"
+msgstr "快速播放速度 ({low}x 到 {high}x)："
+
+#: mp3_mixdown.py:753
+msgid "Fast-forward (normal direction)"
+msgstr "快轉（正常方向）"
+
+#: Trim.py:479
+#: convertAudio.py:189
+msgid "File Duration: Calculating..."
+msgstr "檔案長度：計算中..."
+
+#: convertAudio.py:329
+msgid "File Duration: {}"
+msgstr "檔案長度：{}"
+
+#: resizeImage.py:274
+msgid "File Size"
+msgstr "檔案大小"
+
+#: Trim.py:625
+msgid "File duration: {duration}; Trim period: {period} seconds{fade_info}"
+msgstr "檔案長度：{duration}；剪輯區段：{period} 秒{fade_info}"
+
+#: image.py:197
+#: video.py:105
+msgid "File not found"
+msgstr "找不到檔案"
+
+#: merge.py:1033
+msgid "File not found: {}"
+msgstr "找不到檔案：{}"
+
+#: mp3_mixdown.py:455
+#: resizeImage.py:332
+msgid "Files"
+msgstr "檔案"
+
+#: convertAudio.py:180
+#: convertVideo.py:174
+msgid "Files to Convert"
+msgstr "要轉換的檔案"
+
+#: merge.py:349
+#: merge.py:876
+msgid "Files to Merge"
+msgstr "要合併的檔案"
+
+#: Trim.py:298
+msgid "Files to Trim"
+msgstr "要剪輯的檔案"
+
+#: mp3Quality.py:90
+msgid "Files:"
+msgstr "檔案："
+
+#: resizeImage.py:778
+msgid "Finished with errors"
+msgstr "完成，但發生錯誤"
+
+#: mp3_mixdown.py:177
+msgid "Flanger"
+msgstr "弗蘭傑特效"
+
+#: mp3_mixdown.py:815
+msgid "Flanger / Phaser / Tremolo / Vibrato"
+msgstr "弗蘭傑 / 移相 / 顫音 / 震音"
+
+#: mp3_mixdown.py:40
+msgid "Flat / Default"
+msgstr "平坦 / 預設"
+
+#: mp3_mixdown.py:142
+msgid "Folk / Acoustic"
+msgstr "民謠 / 原聲"
+
+#: resizeImage.py:157
+msgid "For single file only"
+msgstr "僅適用於單一檔案"
+
+#: resizeImage.py:258
+msgid "Format:"
+msgstr "格式："
+
+#: mp3_mixdown.py:892
+msgid "Frame Length (ms):"
+msgstr "影格長度 (毫秒)："
+
+#: convertVideo.py:185
+msgid "Frame rate: ..."
+msgstr "影格速率：..."
+
+#: convertVideo.py:311
+msgid "Frame rate: {}"
+msgstr "影格速率：{}"
+
+#: mp3_mixdown.py:940
+msgid "Frequency Shift"
+msgstr "頻率偏移"
+
+#: mp3_mixdown.py:939
+msgid "Frequency Shift (robot voice)"
+msgstr "頻率偏移（機器人聲音）"
+
+#: mp3Quality.py:115
+msgid "Frequency:"
+msgstr "頻率："
+
+#: mp3_mixdown.py:999
+msgid "Full Left"
+msgstr "全左"
+
+#: mp3_mixdown.py:999
+msgid "Full Right"
+msgstr "全右"
+
+#: mp3_mixdown.py:886
+msgid "Gain (dB):"
+msgstr "增益 (dB)："
+
+#: merge.py:358
+msgid "Gap Between Tracks"
+msgstr "音軌間距"
+
+#: mp3_mixdown.py:718
+msgid "Gate Threshold (dB):"
+msgstr "閘門閾值 (dB)："
+
+#: mp3_mixdown.py:1579
+msgid "Generating preview: {}"
+msgstr "正在產生預覽：{}"
+
+#: mp3_mixdown.py:181
+msgid "Gentle (lower very quiet noise)"
+msgstr "柔和（降低極小的雜音）"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Good"
+msgstr "良好"
+
+#: convertMP3toMP4.py:128
+msgid "Gray"
+msgstr "灰色"
+
+#: convertMP3toMP4.py:127
+msgid "Green"
+msgstr "綠色"
+
+#: mp3_mixdown.py:821
+msgid "Haas Delay"
+msgstr "哈斯延遲"
+
+#: mp3_mixdown.py:191
+msgid "Haas Effect"
+msgstr "哈斯效應"
+
+#: mp3_mixdown.py:820
+msgid "Haas Effect (wide stereo without an echo)"
+msgstr "哈斯效應（無回音的寬立體聲）"
+
+#: mp3_mixdown.py:179
+msgid "Hall"
+msgstr "大廳"
+
+#: resizeImage.py:188
+msgid "Height (pixels):"
+msgstr "高度（像素）："
+
+#: mp3_mixdown.py:789
+msgid "High Gain @ 8 kHz (dB):"
+msgstr "8 kHz 高頻增益 (dB)："
+
+#: mp3_mixdown.py:128
+msgid "Hip-Hop"
+msgstr "嘻哈"
+
+#: addonCore.py:238
+msgid "Image Info"
+msgstr "影像資訊"
+
+#: addonCore.py:286
+msgid "Image Info: {info}"
+msgstr "圖片資訊：{info}"
+
+#: convertMP3toMP4.py:172
+msgid "Image files (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
+msgstr "圖片檔案 (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
+
+#: resizeImage.py:784
+msgid "Image processing complete! Check the output information list for results."
+msgstr "圖片處理完成！請檢查輸出資訊清單以查看結果。"
+
+#: resizeImage.py:780
+msgid "Image processing finished, {count} file(s) failed. Check the output information list for results."
+msgstr "圖片處理已完成，有 {count} 個檔案失敗。請檢查輸出資訊清單以查看結果。"
+
+#: mp3_mixdown.py:59
+msgid "Immersive 3D headphone experience with real stereo width and warm reverb."
+msgstr "具有真實立體聲寬度與溫暖殘響的沉浸式 3D 耳機體驗。"
+
+#: splitAlbumByTracks.py:434
+msgid "Import &CUE sheet..."
+msgstr "匯入 CUE 導言檔(&C)..."
+
+#: merge.py:640
+msgid "In {}, the end must come after the start."
+msgstr "在 {} 中，結束時間必須大於開始時間。"
+
+#: resizeImage.py:137
+msgid "Input Files"
+msgstr "輸入檔案"
+
+#: mp3_mixdown.py:937
+msgid "Intensity:"
+msgstr "強度："
+
+#: Trim.py:741
+msgid "Invalid fade-in range"
+msgstr "淡入範圍無效"
+
+#: Trim.py:745
+msgid "Invalid fade-out range"
+msgstr "淡出範圍無效"
+
+#: convertMP3toMP4.py:184
+msgid "Invalid image file: {}"
+msgstr "無效的圖片檔案：{}"
+
+#: convertVideo.py:422
+msgid "Invalid target size"
+msgstr "目標大小無效"
+
+#: splitAudio.py:200
+msgid "Invalid time format for track {:02d}"
+msgstr "音軌 {:02d} 的時間格式無效"
+
+#: Trim.py:711
+#: splitAudio.py:176
+msgid "Invalid time format. Use seconds (e.g., 10), MM:SS (e.g., 1:30), or HH:MM:SS (e.g., 1:30:45)"
+msgstr "無效的時間格式。請使用秒數 (例如 10)、MM:SS (例如 1:30) 或 HH:MM:SS (例如 1:30:45)"
+
+#: Trim.py:749
+msgid "Invalid time values"
+msgstr "時間數值無效"
+
+#: mp3_mixdown.py:135
+msgid "Jazz"
+msgstr "爵士樂"
+
+#: mp3Quality.py:108
+msgid "Joint Stereo"
+msgstr "聯合立體聲"
+
+#: mp3Gain.py:202
+msgid "Keep in Same Folder"
+msgstr "保留在相同的資料夾"
+
+#: mp3Gain.py:208
+msgid "Keep the original &file names (save in a Gain subfolder)"
+msgstr "保留原始檔名(&f) (儲存在 Gain 子資料夾中)"
+
+#: mp3_mixdown.py:746
+msgid "Keep the original pitch (key)"
+msgstr "保持原始音高 (鍵)"
+
+#: mp3_mixdown.py:840
+msgid "Keep the singer's voice in the center (only the music moves)"
+msgstr "將歌手聲音保持在中央 (僅音樂移動)"
+
+#: mp3_mixdown.py:192
+msgid "Keep voice in the center"
+msgstr "保持人聲在中央"
+
+#: mp3_mixdown.py:905
+msgid "Knee Softness (dB, 9 is the default):"
+msgstr "膝部軟化 (dB，預設值為 9)："
+
+#: splitAudio.py:211
+msgid "Last track end time cannot exceed file duration"
+msgstr "最後曲目結束時間不能超過檔案長度"
+
+#: mp3_mixdown.py:178
+msgid "Left"
+msgstr "左"
+
+#: resizeImage.py:227
+msgid "Left (pixels):"
+msgstr "左方 (像素)："
+
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
+msgid "Left to Right"
+msgstr "左到右"
+
+#: splitAlbumByTracks.py:419
+#: splitTrackBySilent.py:223
+msgid "Level of complete silence at the e&nd of a track (dB, lower keeps more of a fade out):"
+msgstr "曲目結尾完全靜音的音量級別 (dB，較低的值保留較多的漸出效果)："
+
+#: mp3_mixdown.py:921
+msgid "Limit (dB):"
+msgstr "限制 (dB)："
+
+#: mp3_mixdown.py:921
+msgid "Limiter Limit"
+msgstr "限制器限制"
+
+#: mp3_mixdown.py:911
+msgid "Lo-fi / Bitcrusher"
+msgstr "低傳真 / 位元降低器"
+
+#: mp3_mixdown.py:912
+msgid "Lo-fi Bit Depth"
+msgstr "低傳真位元深度"
+
+#: mp3_mixdown.py:913
+msgid "Lo-fi Sample Reduction"
+msgstr "低傳真取樣率降低"
+
+#: mp3_mixdown.py:1221
+msgid "Load Preset"
+msgstr "載入預設值"
+
+#: mp3_mixdown.py:1223
+msgid "Load Preset (none saved)"
+msgstr "載入預設值 (未儲存)"
+
+#: merge.py:756
+msgid "Load Project..."
+msgstr "載入專案..."
+
+#: merge.py:816
+msgid "Load merge project"
+msgstr "載入合併專案"
+
+#: mp3_mixdown.py:1239
+msgid "Loaded preset {}"
+msgstr "已載入預設值 {}"
+
+#: resizeImage.py:195
+msgid "Lock Aspect Ratio"
+msgstr "鎖定外觀比例"
+
+#: mp3_mixdown.py:839
+#: mp3_mixdown.py:1068
+msgid "Loop Direction:"
+msgstr "循環方向："
+
+#: convertMP3toMP4.py:115
+msgid "Loop Duration (seconds):"
+msgstr "循環持續時間 (秒)："
+
+#: mp3_mixdown.py:1057
+msgid "Loop Section {}"
+msgstr "循環片段 {}"
+
+#: mp3_mixdown.py:1070
+msgid "Loop Section {} Direction"
+msgstr "循環片段 {} 方向"
+
+#: mp3_mixdown.py:1066
+msgid "Loop Section {} End Second"
+msgstr "循環片段 {} 結束秒數"
+
+#: mp3_mixdown.py:1080
+msgid "Loop Section {} Speed"
+msgstr "循環片段 {} 速度"
+
+#: mp3_mixdown.py:1062
+msgid "Loop Section {} Start Second"
+msgstr "循環片段 {} 開始秒數"
+
+#: mp3_mixdown.py:838
+#: mp3_mixdown.py:1073
+msgid "Loop Speed (Hz):"
+msgstr "循環速度 (Hz)："
+
+#: mp3_mixdown.py:844
+msgid "Loop sections change the speed or turn the loop around for a time range. Outside the sections the loop above is used."
+msgstr "循環片段可用於變更特定時間範圍的速度或反轉播放。在片段範圍外，將使用上方的循環設定。"
+
+#: convertAudio.py:68
+#: convertAudio.py:69
+msgid "Lossless (16-bit PCM)"
+msgstr "無損 (16-bit PCM)"
+
+#: convertAudio.py:113
+#: convertAudio.py:114
+msgid "Lossless (ALAC)"
+msgstr "無損 (ALAC)"
+
+#: mp3_mixdown.py:794
+msgid "Loudness Contour (smile curve for quiet listening)"
+msgstr "等響度輪廓 (適合安靜聆聽的微笑曲線)"
+
+#: mp3_mixdown.py:795
+msgid "Loudness Contour Amount"
+msgstr "等響度輪廓強度"
+
+#: mp3_mixdown.py:915
+msgid "Loudness Normalization (EBU R128)"
+msgstr "響度正規化 (EBU R128)"
+
+#: mp3_mixdown.py:916
+msgid "Loudness Normalization Target"
+msgstr "響度正規化目標"
+
+#: mp3_mixdown.py:917
+msgid "Loudness Normalization True Peak"
+msgstr "響度正規化真實峰值"
+
+#: mp3_mixdown.py:1541
+msgid "Loudness of {name}: before {before}, after {after} LUFS"
+msgstr "{name} 的響度：處理前 {before}，處理後 {after} LUFS"
+
+#: mp3_mixdown.py:787
+msgid "Low Gain @ 100 Hz (dB):"
+msgstr "低頻增益 @ 100 Hz (dB)："
+
+#: record.py:513
+msgid "Lowers steady background noise picked up between spoken words. Only applies when Audio Processing is set to Default."
+msgstr "降低語音間隙中收錄的持續背景噪音。僅在音訊處理設為預設時套用。"
+
+#: convertAudio.py:102
+msgid "M4R Quality:"
+msgstr "M4R 品質："
+
+#: addonCore.py:256
+#: addonCore.py:509
+#: mp3Gain.py:111
+msgid "MP3 Gain"
+msgstr "MP3 增益"
+
+#: mp3Gain.py:605
+msgid "MP3 Gain finished: {ok} done, {failed} failed"
+msgstr "MP3 增益完成：成功 {ok} 個，失敗 {failed} 個"
+
+#: mp3Gain.py:353
+msgid "MP3 Gain is already processing files"
+msgstr "MP3 Gain 正在處理檔案"
+
+#: mp3Gain.py:607
+msgid "MP3 Gain processing complete"
+msgstr "MP3 Gain 處理完成"
+
+#: mp3Gain.py:135
+#: mp3Gain.py:284
+#: mp3Gain.py:299
+msgid "MP3 Gain: {} files"
+msgstr "MP3 Gain：{} 個檔案"
+
+#: record.py:472
+#: record.py:587
+msgid "MP3 Quality (kbps):"
+msgstr "MP3 品質 (kbps)："
+
+#: addonCore.py:257
+#: addonCore.py:516
+#: mp3Quality.py:67
+msgid "MP3 Quality Modifier"
+msgstr "MP3 品質修改器"
+
+#: convertAudio.py:60
+#: convertAudio.py:210
+msgid "MP3 Quality:"
+msgstr "MP3 品質："
+
+#: mp3Gain.py:178
+msgid "MP3/WAV Files"
+msgstr "MP3/WAV 檔案"
+
+#: mp3_mixdown.py:418
+msgid "MP3/WAV files (*.mp3;*.wav)|*.mp3;*.wav"
+msgstr "MP3/WAV 檔案 (*.mp3;*.wav)|*.mp3;*.wav"
+
+#: convertMP3toMP4.py:128
+msgid "Magenta"
+msgstr "洋紅"
+
+#: mp3_mixdown.py:904
+msgid "Makeup Gain (dB):"
+msgstr "補償增益 (dB)："
+
+#: mp3_mixdown.py:897
+msgid "Maximum Expansion (times):"
+msgstr "最大擴展 (倍)："
+
+#: mp3_mixdown.py:893
+msgid "Maximum Gain (times):"
+msgstr "最大增益 (倍)："
+
+#: mp3_mixdown.py:1428
+#: mp3_mixdown.py:1532
+msgid "Measuring loudness: {}"
+msgstr "正在測量響度：{}"
+
+#: mp3_mixdown.py:179
+msgid "Medium Room"
+msgstr "中型房間"
+
+#: addonCore.py:422
+#: merge.py:473
+#: merge.py:1217
+msgid "Merge"
+msgstr "合併"
+
+#: addonCore.py:259
+#: merge.py:280
+msgid "Merge MP3"
+msgstr "合併 MP3"
+
+#: merge.py:1223
+msgid "Merge complete!"
+msgstr "合併完成！"
+
+#: merge.py:1230
+msgid "Merge failed."
+msgstr "合併失敗。"
+
+#: merge.py:1232
+msgid "Merge failed: {}"
+msgstr "合併失敗：{}"
+
+#: merge.py:765
+msgid "Merge projects (*.json)|*.json|Text files (*.txt)|*.txt"
+msgstr "合併專案 (*.json)|*.json|文字檔案 (*.txt)|*.txt"
+
+#: merge.py:817
+msgid "Merge projects (*.json;*.txt)|*.json;*.txt"
+msgstr "合併專案 (*.json;*.txt)|*.json;*.txt"
+
+#: merge.py:327
+msgid "Merge selected sections of tracks"
+msgstr "合併所選的音軌片段"
+
+#: merge.py:590
+msgid "Merge selected sections of tracks. Select a track, then set where its section starts and ends."
+msgstr "合併所選的音軌片段。請選擇音軌，然後設定其片段的起點與終點。"
+
+#: merge.py:1225
+msgid "Merge successful. Saved as: {}"
+msgstr "合併成功。已儲存至：{}"
+
+#: merge.py:327
+#: merge.py:589
+msgid "Merge whole tracks"
+msgstr "合併整條音軌"
+
+#: merge.py:592
+msgid "Merge with a fade at each section. Select a track, then set its section and its fade in and fade out."
+msgstr "每個片段合併時加入淡入淡出。請選擇音軌，然後設定其片段以及淡入與淡出。"
+
+#: merge.py:328
+msgid "Merge with fade at each section"
+msgstr "每個片段合併時加入淡入淡出"
+
+#: merge.py:328
+msgid "Merge with gap or silence between tracks"
+msgstr "音軌之間加入間距或靜音來合併"
+
+#: merge.py:591
+msgid "Merge with silence between tracks. Set how many seconds of silence to leave between the tracks."
+msgstr "音軌之間加入靜音來合併。請設定音軌之間要保留的靜音秒數。"
+
+#: merge.py:1209
+msgid "Merging: {}%"
+msgstr "正在合併：{}%"
+
+#: mp3_mixdown.py:160
+msgid "Metal"
+msgstr "金屬"
+
+#: record.py:417
+msgid "Microphone Only"
+msgstr "僅麥克風"
+
+#: record.py:485
+msgid "Microphone Volume"
+msgstr "麥克風音量"
+
+#: mp3_mixdown.py:788
+msgid "Mid Gain @ 1 kHz (dB):"
+msgstr "1 kHz 中頻增益 (dB)："
+
+#: addonCore.py:258
+#: addonCore.py:524
+#: mp3_mixdown.py:258
+msgid "Mixdown"
+msgstr "混音匯出"
+
+#: mp3_mixdown.py:510
+msgid "Mixdown finished: {ok} done, {failed} failed"
+msgstr "混音匯出完成：成功 {ok} 個，失敗 {failed} 個"
+
+#: mp3_mixdown.py:460
+#: mp3_mixdown.py:1558
+#: mp3_mixdown.py:1611
+msgid "Mixdown is already processing files"
+msgstr "混音匯出目前正在處理檔案"
+
+#: mp3_mixdown.py:512
+msgid "Mixdown processing complete"
+msgstr "混音匯出處理完成"
+
+#: mp3_mixdown.py:287
+#: mp3_mixdown.py:426
+#: mp3_mixdown.py:441
+#: mp3_mixdown.py:472
+msgid "Mixdown: {} files"
+msgstr "混音匯出：{} 個檔案"
+
+#: merge.py:330
+msgid "Mode"
+msgstr "模式"
+
+#: mp3Quality.py:100
+msgid "Mode:"
+msgstr "模式:"
+
+#: mp3Gain.py:238
+msgid "Modify Gain"
+msgstr "修改增益"
+
+#: mp3_mixdown.py:818
+msgid "Modulation Depth"
+msgstr "調變深度"
+
+#: mp3_mixdown.py:817
+msgid "Modulation Rate"
+msgstr "調變速率"
+
+#: mp3Quality.py:105
+msgid "Modus"
+msgstr "模式"
+
+#: mp3Quality.py:108
+#: mp3Quality.py:126
+msgid "Mono"
+msgstr "單聲道"
+
+#: mp3_mixdown.py:176
+msgid "Mono to Stereo (same sound in both ears)"
+msgstr "單聲道轉立體聲（雙耳相同聲音）"
+
+#: mp3_mixdown.py:210
+msgid "More than one speed effect is on; together they change the speed {factor:.2f} times."
+msgstr "有多個速度效果已啟用；它們共同將速度改變了 {factor:.2f} 倍。"
+
+#: merge.py:868
+msgid "Move Down"
+msgstr "下移"
+
+#: merge.py:867
+msgid "Move Up"
+msgstr "上移"
+
+#: merge.py:978
+msgid "Moved down to position {}"
+msgstr "已下移至位置 {}"
+
+#: merge.py:968
+msgid "Moved up to position {}"
+msgstr "已上移至位置 {}"
+
+#: mp3_mixdown.py:832
+msgid "Muffle Cutoff"
+msgstr "悶音截止頻率"
+
+#: mp3_mixdown.py:832
+msgid "Muffle Cutoff (Hz):"
+msgstr "悶音截止頻率 (Hz)："
+
+#: mp3_mixdown.py:76
+#: mp3_mixdown.py:831
+msgid "Muffled Room (Pub / Bathroom)"
+msgstr "悶音空間（酒吧 / 浴室）"
+
+#: mp3_mixdown.py:827
+msgid "Multi-Room Reverb"
+msgstr "多房殘響"
+
+#: convertAudio.py:250
+#: mp3Quality.py:127
+msgid "Music"
+msgstr "音樂"
+
+#: mp3_mixdown.py:94
+msgid "Music Master"
+msgstr "音樂主音量"
+
+#: mp3_mixdown.py:564
+msgid "Music Style"
+msgstr "音樂風格"
+
+#: mp3_mixdown.py:562
+msgid "Music Style:"
+msgstr "音樂風格："
+
+#: mp3_mixdown.py:1242
+msgid "Name for this preset:"
+msgstr "此預設集的名稱："
+
+#: mp3_mixdown.py:181
+msgid "Night Mode (quiet parts up, loud parts down)"
+msgstr "夜間模式（安靜部分調高，吵雜部分調低）"
+
+#: mp3_mixdown.py:175
+msgid "Nightcore (faster and higher)"
+msgstr "夜曲模式（更快更高）"
+
+#: mp3_mixdown.py:773
+msgid "Nightcore / Slowed (pitch follows speed)"
+msgstr "夜核 / 放慢 (音高隨速度改變)"
+
+#: mp3_mixdown.py:775
+msgid "Nightcore Amount"
+msgstr "夜核強度"
+
+#: mp3_mixdown.py:771
+msgid "Nightcore and Slowed"
+msgstr "夜核與放慢"
+
+#: mp3Gain.py:301
+#: mp3_mixdown.py:443
+msgid "No MP3 or WAV files found in the selected folder."
+msgstr "在所選資料夾中找不到 MP3 或 WAV 檔案。"
+
+#: audioExtract.py:196
+msgid "No audio"
+msgstr "無音訊"
+
+#: merge.py:952
+msgid "No audio files were found in that folder."
+msgstr "該資料夾中找不到音訊檔案。"
+
+#: mp3_mixdown.py:1290
+msgid "No effects are switched on."
+msgstr "沒有啟用任何效果。"
+
+#: record.py:366
+msgid "No file saved"
+msgstr "未儲存檔案"
+
+#: image.py:228
+#: video.py:142
+msgid "No files selected"
+msgstr "未選取任何檔案"
+
+#: mp3Quality.py:250
+msgid "No new files found"
+msgstr "找不到新檔案"
+
+#: splitTrackBySilent.py:471
+msgid "No silence to trim was found with these settings."
+msgstr "使用這些設定找不到可修剪的靜音。"
+
+#: splitAlbumByTracks.py:747
+msgid "No silent gaps found"
+msgstr "找不到靜音間隔"
+
+#: splitAlbumByTracks.py:748
+msgid "No silent gaps were found in this file. Try a higher silence level, or set the minimum silence to 0.5."
+msgstr "此檔案中找不到靜音間隔。請嘗試較高的靜音位準，或將最小靜音設為 0.5。"
+
+#: splitTrackBySilent.py:610
+msgid "No track has silence to trim."
+msgstr "沒有音軌有可修剪的靜音。"
+
+#: merge.py:936
+msgid "No track was added"
+msgstr "未新增音軌"
+
+#: splitAlbumByTracks.py:726
+msgid "No usable tracks were found in this CUE sheet for this file."
+msgstr "在此檔案的這個 CUE 標籤中找不到可用的音軌。"
+
+#: mp3_mixdown.py:588
+msgid "Noise"
+msgstr "雜訊"
+
+#: mp3_mixdown.py:715
+msgid "Noise Floor Level"
+msgstr "雜訊底線位準"
+
+#: mp3_mixdown.py:715
+msgid "Noise Floor Level (dB):"
+msgstr "雜訊底線位準 (dB)："
+
+#: mp3_mixdown.py:717
+msgid "Noise Gate (Cut Background Noise Between Words)"
+msgstr "雜訊閘 (消除字與字之間的背景雜訊)"
+
+#: mp3_mixdown.py:718
+msgid "Noise Gate Threshold"
+msgstr "雜訊閘閾值"
+
+#: mp3_mixdown.py:204
+msgid "Noise Gate and Expander both lower quiet sounds, so they may cut them twice."
+msgstr "降噪閘門和擴展器都會降低安靜的聲音，因此可能會被處理兩次。"
+
+#: mp3_mixdown.py:712
+msgid "Noise Reduction"
+msgstr "降噪"
+
+#: mp3_mixdown.py:714
+msgid "Noise Reduction / Suppression (ANR)"
+msgstr "降噪 / 抑制 (ANR)"
+
+#: convertMP3toMP4.py:127
+#: convertMP3toMP4.py:131
+#: convertMP3toMP4.py:292
+msgid "None"
+msgstr "無"
+
+#: Trim.py:1018
+msgid "None of the selected files can be trimmed with these settings."
+msgstr "無法使用這些設定來修剪任何選取的檔案。"
+
+#: merge.py:834
+msgid "None of the tracks of this project could be found."
+msgstr "找不到此專案中的任何音軌。"
+
+#: resizeImage.py:249
+#: resizeImage.py:251
+#: resizeImage.py:540
+#: resizeImage.py:541
+msgid "Normal"
+msgstr "正常"
+
+#: mp3_mixdown.py:83
+msgid "Normalizes loudness to the international streaming/broadcast standard (-16 LUFS, -1.5 dBTP true peak) so exports sound consistent on YouTube and podcast platforms."
+msgstr "將響度正規化至國際串流/廣播標準（-16 LUFS、-1.5 dBTP 真峰值），使匯出的音訊在 YouTube 與 Podcast 平台上聽起來更一致。"
+
+#: record.py:546
+msgid "Not available - check libs/recorder_backend.py"
+msgstr "無法使用 - 請檢查 libs/recorder_backend.py"
+
+#: Trim.py:451
+msgid "Note: Video trimming preserves original quality by default. No re-encoding is performed."
+msgstr "注意：影片剪輯預設會保留原始畫質，不會進行重新編碼。"
+
+#: record.py:583
+msgid "Note: WAV format uses uncompressed audio"
+msgstr "注意：WAV 格式使用未壓縮音訊"
+
+#: convertAudio.py:236
+msgid "Note: You can now convert files to the same format (e.g., MP3 to MP3) to change quality, volume, or sample rate."
+msgstr "注意：您現在可以將檔案轉換為相同的格式（例如 MP3 轉 MP3）以變更品質、音量或取樣率。"
+
+#: Trim.py:725
+msgid "Nothing is left of this file after applying the common start and end time."
+msgstr "套用共同的開始和結束時間後，這個檔案已無剩餘內容。"
+
+#: mp3_mixdown.py:851
+msgid "Number of Loop Sections"
+msgstr "循環區段數"
+
+#: mp3_mixdown.py:848
+msgid "Number of Loop Sections (0 = one steady loop):"
+msgstr "迴圈區段數量 (0 = 單一穩定迴圈):"
+
+#: mp3_mixdown.py:868
+msgid "Number of Sections"
+msgstr "區段數量"
+
+#: mp3_mixdown.py:865
+msgid "Number of Sections:"
+msgstr "區段數量："
+
+#: splitAudio.py:75
+msgid "Number of tracks:"
+msgstr "音軌數："
+
+#: convertAudio.py:88
+msgid "OGG Quality:"
+msgstr "OGG 品質："
+
+#: convertVideo.py:533
+msgid "Only the unfinished conversions will run now. Convert the other files again afterwards."
+msgstr "現在僅執行未完成的轉檔。請稍後再重新轉檔其他檔案。"
+
+#: profiles.py:92
+msgid "Only your own profiles can be deleted"
+msgstr "只能刪除您自己的設定檔"
+
+#: convertAudio.py:95
+msgid "Opus Quality:"
+msgstr "Opus 品質："
+
+#: convertMP3toMP4.py:128
+msgid "Orange"
+msgstr "橘色"
+
+#: convertAudio.py:17
+msgid "Original audio (no re-encoding)"
+msgstr "原始音訊（不重新編碼）"
+
+#: resizeImage.py:154
+msgid "Output Filename Pattern:"
+msgstr "輸出檔名格式："
+
+#: Trim.py:461
+#: merge.py:411
+msgid "Output Filename:"
+msgstr "輸出檔名："
+
+#: convertAudio.py:198
+#: convertVideo.py:196
+msgid "Output Format:"
+msgstr "輸出格式："
+
+#: resizeImage.py:270
+msgid "Output Information"
+msgstr "輸出資訊"
+
+#: resizeImage.py:272
+msgid "Output Name"
+msgstr "輸出名稱"
+
+#: Trim.py:461
+msgid "Output Names (automatic):"
+msgstr "輸出名稱（自動）："
+
+#: Trim.py:313
+msgid "Output Type"
+msgstr "輸出類型"
+
+#: resizeImage.py:163
+msgid "Output folder:"
+msgstr "輸出資料夾："
+
+#: merge.py:420
+msgid "Overlap the end of each track with the beginning of the next: the first track fades out while the next one plays"
+msgstr "覆疊每首曲目的結尾與下一首的開頭：第一首曲目淡出同時播放下一首"
+
+#: mp3_mixdown.py:1010
+msgid "Pan Amount (%):"
+msgstr "聲道平衡量 (%)："
+
+#: mp3_mixdown.py:996
+msgid "Pan Direction:"
+msgstr "聲道平衡方向："
+
+#: mp3_mixdown.py:212
+msgid "Panning sections are counted on the timeline after speed, rewind or silence trimming, not on the original file."
+msgstr "聲道平衡區段是依據時間軸上的速度、倒帶或靜音裁切後計算，而非原始檔案。"
+
+#: mp3_mixdown.py:789
+msgid "Parametric EQ High Gain"
+msgstr "參數式等化器高音增益"
+
+#: mp3_mixdown.py:787
+msgid "Parametric EQ Low Gain"
+msgstr "參數式等化器低音增益"
+
+#: mp3_mixdown.py:788
+msgid "Parametric EQ Mid Gain"
+msgstr "參數式等化器中音增益"
+
+#: conversionProgress.py:74
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:235
+#: convertMP3toMP4.py:317
+#: merge.py:1004
+#: merge.py:1085
+msgid "Pause"
+msgstr "暫停"
+
+#: conversionProgress.py:243
+#: convertMP3toMP4.py:228
+msgid "Pause is not available for this conversion"
+msgstr "此轉換無法暫停"
+
+#: merge.py:997
+msgid "Pause is not available for this merge"
+msgstr "此合併無法暫停"
+
+#: conversionProgress.py:234
+msgid "Pause is not available right now"
+msgstr "目前無法暫停"
+
+#: conversionProgress.py:247
+msgid "Paused"
+msgstr "已暫停"
+
+#: convertMP3toMP4.py:233
+#: merge.py:1002
+msgid "Paused."
+msgstr "已暫停。"
+
+#: mp3_mixdown.py:896
+msgid "Peak Level (%):"
+msgstr "峰值音量 (%)："
+
+#: mp3_mixdown.py:177
+msgid "Phaser"
+msgstr "移相器"
+
+#: convertMP3toMP4.py:97
+msgid "Photo List"
+msgstr "相片清單"
+
+#: Trim.py:883
+msgid "Playing a {} second preview"
+msgstr "正在播放 {} 秒預覽"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the beginning of the track"
+msgstr "正在播放曲目開頭"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the end of the track"
+msgstr "正在播放曲目結尾"
+
+#: merge.py:720
+msgid "Playing the section"
+msgstr "正在播放該片段"
+
+#: splitAlbumByTracks.py:857
+msgid "Playing {seconds} seconds of track {number}"
+msgstr "正在播放曲目 {number} 的 {seconds} 秒"
+
+#: mp3_mixdown.py:1604
+msgid "Playing {}-second preview"
+msgstr "正在播放 {}-秒預覽"
+
+#: mp3_mixdown.py:1602
+msgid "Playing {}-second preview of the original"
+msgstr "正在播放原始音訊的 {}-秒預覽"
+
+#: mp3_mixdown.py:71
+msgid "Plays audio backward at an increased tempo."
+msgstr "以加快的速度反向播放音訊。"
+
+#: mp3Gain.py:372
+msgid "Please choose a destination folder, or turn on Keep in Same Folder."
+msgstr "請選擇目標資料夾，或啟用「保留在相同資料夾」。"
+
+#: merge.py:1019
+msgid "Please enter an output filename."
+msgstr "請輸入輸出檔名。"
+
+#: resizeImage.py:645
+msgid "Please enter an output folder"
+msgstr "請輸入輸出資料夾"
+
+#: record.py:651
+msgid "Please enter the full path of the destination folder."
+msgstr "請輸入目標資料夾的完整路徑。"
+
+#: splitAudio.py:195
+msgid "Please fill in all time entries"
+msgstr "請填寫所有時間項目"
+
+#: mp3Gain.py:356
+msgid "Please select MP3 or WAV files first, using the Browse button."
+msgstr "請先使用「瀏覽」按鈕選擇 MP3 或 WAV 檔案。"
+
+#: addonCore.py:496
+msgid "Please select an MP3 file first."
+msgstr "請先選擇 MP3 檔案。"
+
+#: addonCore.py:528
+msgid "Please select an audio file first"
+msgstr "請先選擇音訊檔案"
+
+#: addonCore.py:408
+msgid "Please select an audio or video file first"
+msgstr "請先選擇音訊或視訊檔案"
+
+#: addonCore.py:417
+msgid "Please select at least 2 MP3 files first."
+msgstr "請先至少選取 2 個 MP3 檔案。"
+
+#: merge.py:1015
+msgid "Please select at least 2 files"
+msgstr "請至少選取 2 個檔案"
+
+#: mp3_mixdown.py:1555
+#: mp3_mixdown.py:1608
+msgid "Please select at least one MP3 or WAV file first."
+msgstr "請先至少選取一個 MP3 或 WAV 檔案。"
+
+#: convertMP3toMP4.py:293
+msgid "Please select at least one photo or choose a background color."
+msgstr "請先至少選取一張相片或選擇背景色彩。"
+
+#: addonCore.py:426
+msgid "Please select audio or video files first."
+msgstr "請先選取音訊或視訊檔案。"
+
+#: addonCore.py:487
+#: addonCore.py:537
+msgid "Please select image files first."
+msgstr "請先選取影像檔案。"
+
+#: addonCore.py:435
+#: addonCore.py:447
+#: addonCore.py:549
+msgid "Please select video files first."
+msgstr "請先選取視訊檔案。"
+
+#: merge.py:653
+msgid "Please wait until the current work is finished."
+msgstr "請等待目前的作業完成。"
+
+#: merge.py:761
+#: merge.py:803
+#: merge.py:813
+msgid "Please wait until the merge is finished."
+msgstr "請等待合併完成。"
+
+#: mp3_mixdown.py:88
+msgid "Podcast Clarity"
+msgstr "Podcast 清晰度"
+
+#: mp3_mixdown.py:113
+msgid "Pop"
+msgstr "流行"
+
+#: Trim.py:849
+#: merge.py:686
+#: splitAlbumByTracks.py:820
+#: splitTrackBySilent.py:561
+msgid "Preparing preview..."
+msgstr "正在準備預覽..."
+
+#: mp3_mixdown.py:553
+#: mp3_mixdown.py:557
+msgid "Preset"
+msgstr "預設集"
+
+#: mp3_mixdown.py:576
+msgid "Preset &Actions"
+msgstr "預設集與動作(&A)"
+
+#: mp3_mixdown.py:1232
+msgid "Preset Actions"
+msgstr "預設集動作"
+
+#: mp3_mixdown.py:1259
+msgid "Preset {} could not be written to disk and is only kept until this window closes"
+msgstr "無法將預設集 {} 寫入磁碟，僅會保留至此視窗關閉為止"
+
+#: mp3_mixdown.py:1271
+msgid "Preset {} deleted"
+msgstr "已刪除預設集 {}"
+
+#: mp3_mixdown.py:1257
+msgid "Preset {} saved"
+msgstr "已儲存預設集 {}"
+
+#: mp3_mixdown.py:621
+msgid "Preview"
+msgstr "預覽"
+
+#: splitTrackBySilent.py:268
+msgid "Preview &ending"
+msgstr "預覽結尾(&E)"
+
+#: Trim.py:484
+msgid "Preview (end {} seconds)"
+msgstr "預覽 (結尾 {} 秒)"
+
+#: Trim.py:481
+msgid "Preview (first {} seconds)"
+msgstr "預覽（前 {} 秒）"
+
+#: mp3_mixdown.py:624
+msgid "Preview Original (A/B)"
+msgstr "預覽原始檔 (A/B)"
+
+#: mp3_mixdown.py:1599
+msgid "Preview created but could not be opened automatically"
+msgstr "已建立預覽，但無法自動開啟"
+
+#: Trim.py:888
+msgid "Preview failed"
+msgstr "預覽失敗"
+
+#: Trim.py:890
+#: merge.py:712
+#: splitAlbumByTracks.py:842
+#: splitTrackBySilent.py:583
+msgid "Preview failed: {}"
+msgstr "預覽失敗：{}"
+
+#: mp3_mixdown.py:616
+msgid "Preview length"
+msgstr "預覽長度"
+
+#: mp3_mixdown.py:613
+msgid "Preview length (seconds):"
+msgstr "預覽長度（秒）："
+
+#: mp3_mixdown.py:611
+msgid "Preview start"
+msgstr "預覽開始"
+
+#: mp3_mixdown.py:608
+msgid "Preview start (seconds):"
+msgstr "預覽開始（秒）："
+
+#: resizeImage.py:757
+msgid "Processed: {} - New size: {}, Dimensions: {} x {}"
+msgstr "已處理：{} - 新大小：{}，尺寸：{} x {}"
+
+#: splitAlbumByTracks.py:936
+#: splitAudio.py:244
+msgid "Processing track {} of {}"
+msgstr "正在處理第 {} 個音軌，共 {} 個"
+
+#: splitTrackBySilent.py:694
+msgid "Processing {} of {}: {}"
+msgstr "正在處理第 {} 個，共 {} 個：{}"
+
+#: resizeImage.py:749
+msgid "Processing..."
+msgstr "處理中..."
+
+#: mp3Gain.py:413
+#: mp3_mixdown.py:1486
+#: mp3_mixdown.py:1636
+#: resizeImage.py:748
+msgid "Processing: {}"
+msgstr "處理中：{}"
+
+#: profiles.py:97
+msgid "Profile deleted"
+msgstr "設定檔已刪除"
+
+#: profiles.py:70
+msgid "Profile name:"
+msgstr "設定檔名稱："
+
+#: profiles.py:84
+msgid "Profile saved"
+msgstr "設定檔已儲存"
+
+#: profiles.py:25
+msgid "Profile:"
+msgstr "設定檔："
+
+#: conversionProgress.py:205
+msgid "Progress: {}%"
+msgstr "進度：{}%"
+
+#: merge.py:335
+msgid "Project &Actions"
+msgstr "專案動作(&A)"
+
+#: merge.py:754
+msgid "Project Actions"
+msgstr "專案動作"
+
+#: merge.py:772
+msgid "Project saved as {}"
+msgstr "專案已儲存為 {}"
+
+#: merge.py:1013
+msgid "Project updated"
+msgstr "專案已更新"
+
+#: merge.py:856
+msgid "Project {name} loaded: {count} tracks"
+msgstr "已載入專案 {name}：{count} 個音軌"
+
+#: merge.py:809
+msgid "Project {} updated"
+msgstr "專案 {} 已更新"
+
+#: convertMP3toMP4.py:128
+msgid "Purple"
+msgstr "紫色"
+
+#: convertAudio.py:67
+#: convertAudio.py:112
+#: resizeImage.py:247
+msgid "Quality:"
+msgstr "品質："
+
+#: mp3_mixdown.py:184
+msgid "Quintic"
+msgstr "五次迴轉"
+
+#: mp3_mixdown.py:155
+msgid "R&B / Soul"
+msgstr "節奏藍調／靈魂樂"
+
+#: mp3_mixdown.py:186
+msgid "Radio"
+msgstr "電台"
+
+#: record.py:519
+msgid "Raises the volume of a quiet or inexpensive microphone while you speak, so the recording is clear and loud enough. A microphone that is already loud is left unchanged. Only applies when Audio Processing is set to Default."
+msgstr "在您說話時提高安靜或平價麥克風的音量，使錄音清晰且夠大聲。原本就很響亮的麥克風則保持不變。僅在「音訊處理」設為「預設」時生效。"
+
+#: mp3_mixdown.py:817
+msgid "Rate (Hz):"
+msgstr "頻率 (Hz)："
+
+#: mp3Quality.py:103
+msgid "Rate (kbps):"
+msgstr "位元率 (kbps)："
+
+#: mp3_mixdown.py:901
+msgid "Ratio (to 1):"
+msgstr "壓縮比 (比 1)："
+
+#: merge.py:446
+msgid "Re-encode with quality (slower)"
+msgstr "以高品質重新編碼（較慢）"
+
+#: mp3_mixdown.py:1231
+msgid "Read Effect Summary"
+msgstr "讀取效果摘要"
+
+#: convertVideo.py:122
+msgid "Reading file information..."
+msgstr "正在讀取檔案資訊..."
+
+#: audioExtract.py:192
+msgid "Reading tracks"
+msgstr "正在讀取音軌"
+
+#: mp3_mixdown.py:1592
+#: resizeImage.py:295
+#: resizeImage.py:467
+#: resizeImage.py:676
+msgid "Ready"
+msgstr "就緒"
+
+#: addonCore.py:267
+#: addonCore.py:572
+#: record.py:398
+msgid "Record Settings"
+msgstr "錄音設定"
+
+#: addonCore.py:606
+msgid "Record Settings..."
+msgstr "錄音設定..."
+
+#: record.py:641
+msgid "Record settings applied"
+msgstr "錄音設定已套用"
+
+#: addonCore.py:570
+#: record.py:643
+msgid "Record settings could not be saved"
+msgstr "無法儲存錄音設定"
+
+#: addonCore.py:568
+msgid "Record settings saved"
+msgstr "錄音設定已儲存"
+
+#: record.py:422
+msgid "Recording &Mode:"
+msgstr "錄音模式(&M)："
+
+#: record.py:200
+msgid "Recording could not continue after the pause. What was recorded so far is being saved."
+msgstr "暫停後無法繼續錄音。目前已錄製的內容正在儲存。"
+
+#: record.py:175
+msgid "Recording could not start: {}"
+msgstr "無法開始錄音：{}"
+
+#: record.py:215
+msgid "Recording error: {}"
+msgstr "錄音錯誤：{}"
+
+#: convertMP3toMP4.py:127
+msgid "Red"
+msgstr "紅色"
+
+#: record.py:511
+msgid "Reduce background &noise (Noise gate)"
+msgstr "減少背景雜音（噪音閘）(&N)"
+
+#: record.py:505
+msgid "Reduce low-frequency noise (&High-pass filter)"
+msgstr "減少低頻噪音（高通濾波器）(&H)"
+
+#: mp3_mixdown.py:903
+msgid "Release (ms):"
+msgstr "釋放時間 (毫秒)(&R)："
+
+#: convertMP3toMP4.py:106
+msgid "Remove Photo"
+msgstr "移除相片"
+
+#: splitTrackBySilent.py:619
+msgid "Remove original track"
+msgstr "移除原始音軌"
+
+#: mp3_mixdown.py:724
+msgid "Remove:"
+msgstr "移除："
+
+#: merge.py:918
+msgid "Removed {name}. {count} tracks left."
+msgstr "已移除 {name}。剩餘 {count} 個音軌。"
+
+#: mp3_mixdown.py:474
+msgid "Removed {} file(s) from the list"
+msgstr "已從清單中移除 {} 個檔案"
+
+#: merge.py:920
+msgid "Removed {}. The list is empty."
+msgstr "已移除 {}。清單目前為空。"
+
+#: mp3_mixdown.py:53
+msgid "Removes background hiss and boosts vocal presence."
+msgstr "消除背景嘶嘶聲並增強人聲。"
+
+#: record.py:507
+msgid "Removes low-frequency rumble, such as fan or handling noise, from the microphone. Only applies when Audio Processing is set to Default."
+msgstr "從麥克風移除低頻低鳴聲，例如風扇聲或手持雜音。僅在音訊處理設為預設時套用。"
+
+#: mp3_mixdown.py:923
+msgid "Report loudness before and after (LUFS) when applying"
+msgstr "套用時回報前後的響度 (LUFS)"
+
+#: mp3_mixdown.py:1230
+msgid "Reset All Effects"
+msgstr "重設所有效果"
+
+#: mp3_mixdown.py:630
+msgid "Reset Custom Effect"
+msgstr "重設自訂效果"
+
+#: addonCore.py:264
+#: addonCore.py:492
+#: resizeImage.py:51
+msgid "Resize Image"
+msgstr "調整圖片大小"
+
+#: resizeImage.py:344
+msgid "Resize Image is already processing files"
+msgstr "調整圖片大小正在處理檔案"
+
+#: resizeImage.py:67
+#: resizeImage.py:360
+msgid "Resize Image: {} files"
+msgstr "調整圖片大小：{} 個檔案"
+
+#: resizeImage.py:175
+msgid "Resize Settings"
+msgstr "調整設定"
+
+#: convertVideo.py:184
+msgid "Resolution: ..."
+msgstr "解析度：..."
+
+#: convertVideo.py:310
+msgid "Resolution: unknown"
+msgstr "解析度：未知"
+
+#: convertVideo.py:310
+msgid "Resolution: {}x{}"
+msgstr "解析度：{}x{}"
+
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:232
+#: merge.py:1001
+msgid "Resume"
+msgstr "繼續"
+
+#: conversionProgress.py:247
+msgid "Resumed"
+msgstr "已繼續"
+
+#: convertMP3toMP4.py:236
+#: merge.py:1005
+msgid "Resuming..."
+msgstr "恢復中..."
+
+#: mp3_mixdown.py:824
+msgid "Reverb / Echo"
+msgstr "殘響 / 迴音"
+
+#: mp3_mixdown.py:206
+msgid "Reverb / Echo and Multi-Room Reverb are both on and will pile up."
+msgstr "殘響 / 迴音與多房殘響兩者皆已開啟，會造成疊加。"
+
+#: mp3_mixdown.py:70
+msgid "Reversed & Accelerated"
+msgstr "反轉且加速"
+
+#: mp3_mixdown.py:753
+#: mp3_mixdown.py:763
+msgid "Rewind (backwards)"
+msgstr "倒轉（向後）"
+
+#: mp3_mixdown.py:1470
+msgid "Rewind is limited to files up to {minutes} minutes: {name}"
+msgstr "倒轉僅限於長度在 {minutes} 分鐘以內的檔案：{name}"
+
+#: mp3_mixdown.py:178
+msgid "Right"
+msgstr "右"
+
+#: resizeImage.py:234
+msgid "Right (pixels):"
+msgstr "右側（像素）："
+
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
+msgid "Right to Left"
+msgstr "右到左"
+
+#: mp3_mixdown.py:118
+msgid "Rock"
+msgstr "搖滾"
+
+#: mp3_mixdown.py:829
+msgid "Room Reverb Amount"
+msgstr "房間殘響量"
+
+#: mp3_mixdown.py:828
+msgid "Room:"
+msgstr "房間："
+
+#: mp3_mixdown.py:721
+msgid "Rumble Cutoff"
+msgstr "低頻低鳴切除"
+
+#: mp3_mixdown.py:720
+msgid "Rumble Filter (Cut Low Rumble)"
+msgstr "低頻低鳴濾波器（切除低沉低鳴）"
+
+#: mp3_mixdown.py:913
+msgid "Sample Rate Reduction (times):"
+msgstr "取樣率降低倍數："
+
+#: Trim.py:420
+#: convertAudio.py:218
+#: convertVideo.py:223
+msgid "Sample Rate:"
+msgstr "取樣率："
+
+#: mp3Quality.py:112
+msgid "Sample frequency"
+msgstr "取樣頻率"
+
+#: mp3_mixdown.py:1224
+msgid "Save Current Settings..."
+msgstr "儲存目前設定..."
+
+#: mp3_mixdown.py:1242
+#: mp3_mixdown.py:1251
+msgid "Save My Preset"
+msgstr "儲存我的預設值"
+
+#: merge.py:755
+msgid "Save Project..."
+msgstr "儲存專案..."
+
+#: convertAudio.py:257
+#: convertVideo.py:248
+#: mp3Quality.py:139
+msgid "Save converted files in a separate subfolder"
+msgstr "將轉換後的檔案儲存在獨立的子資料夾中"
+
+#: merge.py:764
+msgid "Save merge project"
+msgstr "儲存合併專案"
+
+#: profiles.py:70
+msgid "Save profile"
+msgstr "儲存設定檔"
+
+#: profiles.py:29
+msgid "Save profile..."
+msgstr "儲存設定檔..."
+
+#: merge.py:806
+msgid "Save the project first, or load one."
+msgstr "請先儲存專案或載入專案。"
+
+#: Trim.py:470
+msgid "Save trimmed files in a separate subfolder"
+msgstr "將裁剪後的檔案儲存在獨立的子資料夾中"
+
+#: splitTrackBySilent.py:806
+msgid "Saved in the folder {} next to the originals"
+msgstr "已儲存至原始檔案旁的 {} 資料夾"
+
+#: record.py:364
+msgid "Saved to: {}"
+msgstr "已儲存至：{}"
+
+#: merge.py:378
+msgid "Section end, minutes seconds hundredths"
+msgstr "區段結束，分 秒 百分之一秒"
+
+#: merge.py:387
+msgid "Section fade in"
+msgstr "區段淡入"
+
+#: merge.py:392
+msgid "Section fade out"
+msgstr "區段淡出"
+
+#: merge.py:369
+msgid "Section of the Selected Track"
+msgstr "所選音軌的區段"
+
+#: merge.py:374
+msgid "Section start, minutes seconds hundredths"
+msgstr "區段開始，分 秒 百分之一秒"
+
+#: mp3_mixdown.py:985
+msgid "Section {}"
+msgstr "第 {} 區段"
+
+#: mp3_mixdown.py:994
+msgid "Section {} End Second"
+msgstr "第 {} 節結束秒數"
+
+#: mp3_mixdown.py:1013
+msgid "Section {} Pan Amount"
+msgstr "第 {} 節平移量"
+
+#: mp3_mixdown.py:1002
+msgid "Section {} Pan Direction"
+msgstr "第 {} 節平移方向"
+
+#: mp3_mixdown.py:990
+msgid "Section {} Start Second"
+msgstr "第 {} 節開始秒數"
+
+#: record.py:627
+msgid "Select Destination Folder"
+msgstr "選擇目的資料夾"
+
+#: mp3_mixdown.py:419
+msgid "Select MP3 or WAV files"
+msgstr "選擇 MP3 或 WAV 檔案"
+
+#: mp3Gain.py:277
+msgid "Select MP3/WAV files"
+msgstr "選擇 MP3/WAV 檔案"
+
+#: splitAlbumByTracks.py:704
+msgid "Select a CUE sheet"
+msgstr "選擇 CUE 導言檔"
+
+#: mp3Gain.py:215
+msgid "Select a directory"
+msgstr "選擇目錄"
+
+#: mp3_mixdown.py:430
+msgid "Select a folder containing MP3 or WAV files"
+msgstr "選擇包含 MP3 或 WAV 檔案的資料夾"
+
+#: mp3Gain.py:288
+msgid "Select a folder containing MP3/WAV files"
+msgstr "選擇包含 MP3/WAV 檔案的資料夾"
+
+#: merge.py:945
+msgid "Select a folder with audio files"
+msgstr "選擇含有音訊檔案的資料夾"
+
+#: merge.py:650
+#: splitAlbumByTracks.py:802
+#: splitTrackBySilent.py:534
+msgid "Select a track in the list first."
+msgstr "請先在列表中選擇一個曲目。"
+
+#: convertMP3toMP4.py:173
+msgid "Select photos"
+msgstr "選擇相片"
+
+#: Trim.py:298
+#: splitAlbumByTracks.py:399
+#: splitAudio.py:66
+msgid "Selected File"
+msgstr "已選擇的檔案"
+
+#: convertMP3toMP4.py:89
+msgid "Selected MP3 File"
+msgstr "已選擇的 MP3 檔案"
+
+#: resizeImage.py:139
+msgid "Selected files:"
+msgstr "已選擇的檔案："
+
+#: audioExtract.py:230
+msgid "Set for {count} of {total} files"
+msgstr "設定 {count} / {total} 個檔案"
+
+#: mp3_mixdown.py:200
+msgid "Several loudness normalizers are on together ({names}); they work against each other."
+msgstr "有多個響度正常化工具同時啟用（{names}）；它們會互相衝突。"
+
+#: splitTrackBySilent.py:217
+msgid "Sh&ortest silence to trim (seconds):"
+msgstr "要修剪的最短靜音（秒）："
+
+#: mp3_mixdown.py:940
+msgid "Shift (Hz):"
+msgstr "頻移 (Hz)："
+
+#: splitAlbumByTracks.py:428
+msgid "Shortest &track (seconds):"
+msgstr "最短音軌 (&T) (秒):"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove"
+msgstr "要移除的最短間隙"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove (seconds):"
+msgstr "要移除的最短間隙 (秒):"
+
+#: splitAlbumByTracks.py:425
+#: splitTrackBySilent.py:230
+msgid "Silence &after each track (seconds, 0 = none):"
+msgstr "每個音軌&後方靜音 (秒，0 = 無):"
+
+#: splitAlbumByTracks.py:422
+#: splitTrackBySilent.py:226
+msgid "Silence &before each track (seconds, 0 = none):"
+msgstr "每個音軌&前方靜音 (秒，0 = 無):"
+
+#: splitAlbumByTracks.py:416
+#: splitTrackBySilent.py:220
+msgid "Silence &level (dB, higher finds quieter gaps less):"
+msgstr "靜音&級別 (dB，數值越高越難偵測安靜間隙):"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level"
+msgstr "靜音級別"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level (dB):"
+msgstr "靜音級別 (dB):"
+
+#: mp3_mixdown.py:731
+msgid "Silence Trimmer"
+msgstr "靜音修剪器"
+
+#: splitAlbumByTracks.py:925
+msgid "Silence around tracks is not supported for {} files; the tracks are cut without it."
+msgstr "{} 檔案不支援音軌周圍的靜音；剪輯時將不包含此設定。"
+
+#: merge.py:363
+msgid "Silence between tracks"
+msgstr "音軌之間的靜音"
+
+#: merge.py:360
+msgid "Silence between tracks (seconds):"
+msgstr "音軌之間的靜音 (秒):"
+
+#: mp3_mixdown.py:184
+msgid "Sine"
+msgstr "正弦"
+
+#: convertVideo.py:186
+msgid "Size: ..."
+msgstr "大小: ..."
+
+#: convertVideo.py:312
+msgid "Size: {}"
+msgstr "大小: {}"
+
+#: resizeImage.py:665
+msgid "Skipped"
+msgstr "已略過"
+
+#: resizeImage.py:668
+msgid "Skipped {count} file(s): unsupported or unreadable image format"
+msgstr "已略過 {count} 個檔案：不支援或無法讀取的圖片格式"
+
+#: mp3_mixdown.py:175
+msgid "Slowed (slower and lower)"
+msgstr "放慢 (速度更慢且音調更低)"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Small"
+msgstr "小型"
+
+#: mp3_mixdown.py:179
+msgid "Small Room"
+msgstr "小房間"
+
+#: convertAudio.py:251
+#: mp3Quality.py:128
+msgid "Small for mobile"
+msgstr "行動裝置用小型"
+
+#: mp3_mixdown.py:907
+msgid "Soft Clipper / Saturation (warmth)"
+msgstr "軟截幅 / 飽和度 (溫暖感)"
+
+#: mp3_mixdown.py:909
+msgid "Soft Clipper Drive"
+msgstr "軟截幅驅動"
+
+#: mp3_mixdown.py:591
+msgid "Spatial and Panning"
+msgstr "空間與平移"
+
+#: mp3_mixdown.py:803
+msgid "Spatial, Modulation && Panning"
+msgstr "空間、調變與平移"
+
+#: convertAudio.py:249
+#: mp3Quality.py:126
+msgid "Speech"
+msgstr "語音"
+
+#: mp3_mixdown.py:895
+msgid "Speech Normalizer (even out speech)"
+msgstr "語音正規化 (平衡語音音量)"
+
+#: mp3_mixdown.py:897
+msgid "Speech Normalizer Expansion"
+msgstr "語音正規化擴展"
+
+#: mp3_mixdown.py:896
+msgid "Speech Normalizer Peak"
+msgstr "語音正規化峰值"
+
+#: splitAudio.py:96
+msgid "Split"
+msgstr "分割"
+
+#: addonCore.py:262
+#: addonCore.py:398
+#: splitAlbumByTracks.py:358
+msgid "Split Album By Tracks"
+msgstr "依曲目分割專輯"
+
+#: splitAlbumByTracks.py:381
+msgid "Split Album By Tracks: {}"
+msgstr "依曲目分割專輯：{}"
+
+#: addonCore.py:261
+#: addonCore.py:533
+msgid "Split Audio"
+msgstr "分割音訊"
+
+#: splitAudio.py:35
+msgid "Split Audio File"
+msgstr "分割音訊檔案"
+
+#: splitAudio.py:51
+msgid "Split Audio: {}"
+msgstr "分割音訊：{}"
+
+#: splitAudio.py:73
+msgid "Split Settings"
+msgstr "分割設定"
+
+#: addonCore.py:263
+#: addonCore.py:404
+#: splitTrackBySilent.py:166
+msgid "Split Track by Silent"
+msgstr "依靜音分割曲目"
+
+#: splitTrackBySilent.py:192
+msgid "Split Track by Silent: {}"
+msgstr "依靜音分割曲目：{}"
+
+#: splitTrackBySilent.py:194
+msgid "Split Track by Silent: {} files"
+msgstr "依靜音分割曲目：{} 個檔案"
+
+#: splitAlbumByTracks.py:998
+#: splitAudio.py:326
+msgid "Split complete! {} tracks created"
+msgstr "分割完成！已建立 {} 個曲目"
+
+#: splitAlbumByTracks.py:988
+#: splitAudio.py:308
+#: splitTrackBySilent.py:788
+msgid "Split failed!"
+msgstr "分割失敗！"
+
+#: splitAlbumByTracks.py:994
+#: splitAudio.py:321
+msgid "Split finished with errors"
+msgstr "分割完成但發生錯誤"
+
+#: resizeImage.py:300
+msgid "Start"
+msgstr "開始"
+
+#: mp3_mixdown.py:988
+#: mp3_mixdown.py:1060
+msgid "Start Second:"
+msgstr "第二個開始："
+
+#: Trim.py:388
+msgid "Start Time (100% volume):"
+msgstr "開始時間（100% 音量）："
+
+#: Trim.py:192
+msgid "Start Time (cut off this much from the beginning of each file):"
+msgstr "開始時間（從每個檔案的開頭裁切掉此長度）："
+
+#: Trim.py:192
+#: Trim.py:322
+#: Trim.py:373
+msgid "Start Time:"
+msgstr "開始時間："
+
+#: mp3_mixdown.py:174
+msgid "Start and silent gaps"
+msgstr "開始與靜音間隙"
+
+#: mp3_mixdown.py:174
+msgid "Start of the file only"
+msgstr "僅檔案開頭"
+
+#: addonCore.py:575
+msgid "Start recording; press again to pause; press again to continue"
+msgstr "開始錄音；再按一次以暫停；再按一次以繼續"
+
+#: Trim.py:727
+msgid "Start time must be less than end time"
+msgstr "開始時間必須早於結束時間"
+
+#: convertMP3toMP4.py:319
+msgid "Starting conversion..."
+msgstr "正在開始轉換..."
+
+#: merge.py:1087
+msgid "Starting merge..."
+msgstr "正在開始合併..."
+
+#: splitAlbumByTracks.py:915
+#: splitAudio.py:223
+#: splitTrackBySilent.py:626
+msgid "Starting split operation..."
+msgstr "正在開始分割作業..."
+
+#: resizeImage.py:275
+msgid "Status"
+msgstr "狀態"
+
+#: mp3Quality.py:108
+msgid "Stereo"
+msgstr "立體聲"
+
+#: mp3_mixdown.py:176
+msgid "Stereo to Mono"
+msgstr "立體聲轉單聲道"
+
+#: mp3_mixdown.py:214
+msgid "Stereo to Mono is on together with stereo-only effects ({names}), which will then have little or no effect."
+msgstr "立體聲轉單聲道目前與僅限立體聲的效果（{names}）同時啟用，這將導致這些效果的作用微乎其微或完全無效。"
+
+#: convertVideo.py:483
+msgid "Still reading file information, please try again in a moment."
+msgstr "仍在讀取檔案資訊，請稍後再試。"
+
+#: convertMP3toMP4.py:296
+msgid "Still reading the audio length, please try again in a moment."
+msgstr "仍在讀取音訊長度，請稍後再試。"
+
+#: splitAudio.py:185
+msgid "Still reading the file duration, please try again in a moment."
+msgstr "仍在讀取檔案持續時間，請稍後再試。"
+
+#: Trim.py:234
+#: Trim.py:682
+msgid "Still reading the file information, please try again in a moment."
+msgstr "仍在讀取檔案資訊，請稍後再試。"
+
+#: audioExtract.py:217
+msgid "Still reading the files, try again"
+msgstr "仍在讀取檔案，請再試一次"
+
+#: record.py:287
+msgid "Still saving the previous recording"
+msgstr "仍在儲存前一個錄音"
+
+#: addonCore.py:588
+msgid "Stop recording"
+msgstr "停止錄製"
+
+#: mp3_mixdown.py:181
+msgid "Strong (close to a gate)"
+msgstr "強烈（接近閘道）"
+
+#: mp3_mixdown.py:774
+#: mp3_mixdown.py:889
+#: mp3_mixdown.py:930
+msgid "Style:"
+msgstr "風格："
+
+#: addonCore.py:483
+#: conversionSummary.py:30
+msgid "Summary"
+msgstr "摘要"
+
+#: mp3_mixdown.py:176
+msgid "Swap Left and Right"
+msgstr "對調左聲道與右聲道"
+
+#: record.py:460
+msgid "System Audio De&vice:"
+msgstr "系統音訊裝置(&V)："
+
+#: record.py:416
+msgid "System Only"
+msgstr "僅限系統"
+
+#: record.py:486
+msgid "System Volume"
+msgstr "系統音量"
+
+#: record.py:414
+msgid "System and Microphone (Merged)"
+msgstr "系統與麥克風（合併）"
+
+#: record.py:415
+msgid "System and Microphone (Separate Files)"
+msgstr "系統與麥克風（獨立檔案）"
+
+#: mp3_mixdown.py:183
+msgid "Tanh (smooth)"
+msgstr "雙曲正切（平滑）"
+
+#: mp3_mixdown.py:916
+msgid "Target Loudness (LUFS):"
+msgstr "目標響度 (LUFS)："
+
+#: convertVideo.py:203
+msgid "Target Size:"
+msgstr "目標大小："
+
+#: mp3_mixdown.py:186
+msgid "Telephone"
+msgstr "電話"
+
+#: mp3_mixdown.py:929
+msgid "Telephone / Radio Voice"
+msgstr "電話 / 無線電語音"
+
+#: mp3_mixdown.py:740
+msgid "Tempo"
+msgstr "速度"
+
+#: mp3_mixdown.py:743
+msgid "Tempo Factor"
+msgstr "速度因數"
+
+#: mp3_mixdown.py:743
+msgid "Tempo Factor (0.5-2.0):"
+msgstr "速度因數 (0.5-2.0)："
+
+#: mp3_mixdown.py:589
+msgid "Tempo and Speed"
+msgstr "速度與速率"
+
+#: merge.py:633
+msgid "That is not a time. Use minutes, seconds and hundredths, for example 01:30:00."
+msgstr "這不是有效的时间格式。請使用分、秒和百分之一秒，例如 01:30:00。"
+
+#: splitAlbumByTracks.py:715
+msgid "The CUE sheet could not be read."
+msgstr "無法讀取 CUE 導引檔。"
+
+#: record.py:658
+msgid "The destination folder could not be created."
+msgstr "無法建立目的資料夾。"
+
+#: splitTrackBySilent.py:604
+msgid "The detection settings changed. Press Analyze again first."
+msgstr "偵測設定已變更。請先再次執行分析。"
+
+#: Trim.py:284
+#: Trim.py:687
+#: splitAudio.py:188
+msgid "The duration of this file could not be read."
+msgstr "無法讀取此檔案的長度。"
+
+#: merge.py:674
+msgid "The fade in and fade out are longer than the section."
+msgstr "淡入與淡出時間大於此區段的長度。"
+
+#: merge.py:1177
+msgid "The fade in and fade out of {} are longer than its section."
+msgstr "{} 的淡入與淡出時間大於其區段的長度。"
+
+#: splitAudio.py:208
+msgid "The first track must end after 0:00"
+msgstr "第一個音軌的結束時間必須大於 0:00"
+
+#: conversionSummary.py:62
+msgid "The folder could not be opened"
+msgstr "無法開啟資料夾"
+
+#: merge.py:381
+msgid "The last part is hundredths of a second: 01:30:50 is one minute and 30.5 seconds."
+msgstr "最後一部分為百分之一秒：01:30:50 代表一分 30.5 秒。"
+
+#: splitAlbumByTracks.py:700
+msgid "The length of this file is not known yet, so a CUE sheet cannot be checked against it."
+msgstr "此檔案的長度尚未知，因此無法與 CUE 導引檔進行比對。"
+
+#: merge.py:1169
+msgid "The length of {} is not known yet. Please wait a moment."
+msgstr "{} 的長度尚未知。請稍候。"
+
+#: splitTrackBySilent.py:618
+msgid "The original track will be sent to the Recycle Bin after it has been trimmed. Continue?"
+msgstr "原始音軌在剪裁後將被移至資源回收筒。是否繼續？"
+
+#: Trim.py:981
+#: merge.py:1022
+#: resizeImage.py:650
+msgid "The output filename contains characters that are not allowed."
+msgstr "輸出檔名包含不允許的字元。"
+
+#: resizeImage.py:656
+msgid "The output folder could not be created"
+msgstr "無法建立輸出資料夾"
+
+#: splitAlbumByTracks.py:899
+msgid "The output folder could not be created."
+msgstr "無法建立輸出資料夾。"
+
+#: mp3_mixdown.py:1459
+msgid "The preview start is past the end of {name}, which is {length} long"
+msgstr "預覽開始時間超過了 {name} 的結尾，其長度為 {length}"
+
+#: merge.py:718
+#: splitAlbumByTracks.py:852
+#: splitTrackBySilent.py:589
+msgid "The preview was created but could not be played."
+msgstr "預覽檔已建立但無法播放。"
+
+#: profiles.py:86
+msgid "The profile could not be saved"
+msgstr "無法儲存設定檔"
+
+#: merge.py:775
+msgid "The project could not be saved."
+msgstr "無法儲存專案。"
+
+#: merge.py:798
+msgid "The project could not be updated."
+msgstr "無法更新專案。"
+
+#: record.py:337
+msgid "The recordings could not be merged. The separate recordings were kept."
+msgstr "無法合併錄音。已保留個別錄音。"
+
+#: merge.py:644
+msgid "The section of {} goes past the end of the track."
+msgstr "{} 的片段超越了音軌的結尾。"
+
+#: merge.py:642
+msgid "The section of {} is too short."
+msgstr "{} 的區段太短。"
+
+#: Trim.py:695
+msgid "The selected file has no video stream and cannot be previewed as video."
+msgstr "所選取的檔案沒有視訊串流，因此無法作為視訊預覽。"
+
+#: Trim.py:697
+msgid "The selected file has no video stream and cannot be trimmed as video. Choose Audio output instead."
+msgstr "所選檔案沒有視訊串流，無法作為視訊進行裁剪。請改選「音訊輸出」。"
+
+#: splitTrackBySilent.py:793
+msgid "The track was trimmed"
+msgstr "已裁剪音軌"
+
+#: resizeImage.py:637
+msgid "There are no files to resize"
+msgstr "沒有可調整大小的檔案"
+
+#: mp3_mixdown.py:1229
+#: mp3_mixdown.py:1263
+msgid "There is no saved preset to delete."
+msgstr "沒有可刪除的已儲存預設值。"
+
+#: mp3_mixdown.py:1223
+#: mp3_mixdown.py:1236
+msgid "There is no saved preset to load."
+msgstr "沒有可載入的已儲存預設值。"
+
+#: mp3_mixdown.py:1372
+msgid "These effects are not available in this ffmpeg: {}"
+msgstr "此 FFmpeg 版本不支援這些效果：{}"
+
+#: mp3_mixdown.py:65
+msgid "Thickens sound with chorus, modulation, and extra stereo width."
+msgstr "透過合唱、調變與額外立體聲寬度來加厚聲音。"
+
+#: splitAlbumByTracks.py:722
+msgid "This CUE sheet refers to several audio files. Only sheets for one album file are supported."
+msgstr "此 CUE 索引檔參照多個音訊檔案。僅支援單一專輯檔案的索引檔。"
+
+#: convertVideo.py:494
+msgid "This conversion cannot be continued later, because the frame rate of the video is not constant."
+msgstr "無法稍後繼續此轉檔，因為影片的影格率不是固定的。"
+
+#: audioExtract.py:221
+msgid "This file has no track to use"
+msgstr "此檔案沒有可使用的音軌"
+
+#: merge.py:825
+msgid "This file is not a merge project."
+msgstr "此檔案不是合併專案。"
+
+#: splitAlbumByTracks.py:718
+msgid "This file is too large to be a CUE sheet."
+msgstr "此檔案過大，無法作為 CUE 導出檔。"
+
+#: merge.py:734
+msgid "This mode requires re-encoding"
+msgstr "此模式需要重新編碼"
+
+#: splitTrackBySilent.py:537
+msgid "This track has no silence to trim, so there is nothing to preview."
+msgstr "此音軌沒有可修剪的靜音部分，因此無法預覽。"
+
+#: mp3_mixdown.py:798
+msgid "Tilt"
+msgstr "傾斜"
+
+#: mp3_mixdown.py:798
+msgid "Tilt (dB, positive is brighter):"
+msgstr "傾斜 (dB，正值表示較亮)："
+
+#: mp3_mixdown.py:797
+msgid "Tilt EQ (warmer or brighter in one control)"
+msgstr "傾斜式等化器 (一個控制項調整溫暖或明亮感)"
+
+#: mp3_mixdown.py:807
+msgid "Tool:"
+msgstr "工具："
+
+#: resizeImage.py:213
+msgid "Top (pixels):"
+msgstr "頂部 (像素)："
+
+#: resizeImage.py:288
+msgid "Total progress:"
+msgstr "總進度："
+
+#: splitAlbumByTracks.py:449
+#: splitTrackBySilent.py:247
+msgid "Track &title:"
+msgstr "音軌 (&t)："
+
+#: mp3Gain.py:224
+msgid "Track Analysis"
+msgstr "音軌分析"
+
+#: splitAudio.py:205
+msgid "Track end times must be in increasing order"
+msgstr "音軌結束時間必須按遞增順序排列"
+
+#: splitAlbumByTracks.py:737
+#: splitAlbumByTracks.py:930
+msgid "Track {:02d}"
+msgstr "音軌 {:02d}"
+
+#: splitAlbumByTracks.py:445
+#: splitAudio.py:86
+#: splitTrackBySilent.py:240
+#: splitTrackBySilent.py:243
+msgid "Tracks"
+msgstr "音軌"
+
+#: splitAlbumByTracks.py:442
+msgid "Tracks found"
+msgstr "已找到音軌"
+
+#: mp3_mixdown.py:784
+msgid "Treble Gain"
+msgstr "高音增益"
+
+#: mp3_mixdown.py:784
+msgid "Treble Gain (dB):"
+msgstr "高音增益 (dB)："
+
+#: mp3_mixdown.py:177
+msgid "Tremolo"
+msgstr "顫音"
+
+#: Trim.py:493
+#: addonCore.py:413
+msgid "Trim"
+msgstr "剪裁"
+
+#: Trim.py:77
+#: addonCore.py:260
+msgid "Trim Audio/Video File"
+msgstr "剪裁音訊/視訊檔案"
+
+#: Trim.py:138
+msgid "Trim Audio/Video: {}"
+msgstr "剪裁音訊/視訊：{}"
+
+#: Trim.py:136
+msgid "Trim Audio/Video: {} files"
+msgstr "剪裁音訊/視訊：{} 個檔案"
+
+#: mp3_mixdown.py:732
+msgid "Trim:"
+msgstr "剪裁："
+
+#: splitTrackBySilent.py:627
+msgid "Trimmed"
+msgstr "已剪裁"
+
+#: Trim.py:1032
+msgid "Trimming"
+msgstr "剪裁中"
+
+#: mp3_mixdown.py:917
+msgid "True Peak Limit (dBTP):"
+msgstr "真峰值限制 (dBTP)："
+
+#: mp3_mixdown.py:918
+msgid "Two-pass (measure the file first, lands closer to the target)"
+msgstr "兩道次（先分析檔案，更接近目標值）"
+
+#: mp3_mixdown.py:1442
+msgid "Two-pass loudness could not measure {}, so one pass is used"
+msgstr "兩道次響度無法測量 {}，因此改用一道次"
+
+#: mp3_mixdown.py:816
+msgid "Type:"
+msgstr "類型："
+
+#: convertVideo.py:256
+msgid "Unchecked: each video is converted in a single run. Checked: videos of 10 minutes or longer that are re-encoded are converted in 5-minute parts; if you stop, converting the same file again offers to continue. Shorter videos are always converted in a single run."
+msgstr "未勾選：每個影片在單次執行中轉換。已勾選：重新編碼且長度達 10 分鐘以上的影片會分割為 5 分鐘片段轉換；若您中斷，再次轉換相同檔案時將可選擇繼續。較短的影片一律在單次執行中完成轉換。"
+
+#: convertAudio.py:259
+#: convertVideo.py:250
+msgid "Unchecked: the converted files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "未勾選：轉換後的檔案與原始檔案儲存在一起。已勾選：儲存在名為 {} 的子資料夾中。"
+
+#: Trim.py:473
+msgid "Unchecked: the trimmed files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "未勾選：剪裁後的檔案與原始檔案儲存在一起。已勾選：儲存在名為 {} 的子資料夾中。"
+
+#: Trim.py:325
+msgid "Use the same start and end time for all files"
+msgstr "所有檔案使用相同的開始與結束時間"
+
+#: mp3Quality.py:100
+msgid "Variable"
+msgstr "可變"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Very Good"
+msgstr "很好"
+
+#: mp3_mixdown.py:177
+msgid "Vibrato"
+msgstr "震音"
+
+#: Trim.py:315
+msgid "Video"
+msgstr "影片"
+
+#: Trim.py:408
+msgid "Video Format"
+msgstr "影片格式"
+
+#: addonCore.py:239
+msgid "Video Info"
+msgstr "影片資訊"
+
+#: addonCore.py:288
+msgid "Video Info: {info}"
+msgstr "影片資訊：{info}"
+
+#: mp3_mixdown.py:52
+msgid "Vocal Clarity & Denoise (ANR)"
+msgstr "人聲清晰度與降噪 (ANR)"
+
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge"
+msgstr "語音頻帶高邊界"
+
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge (Hz):"
+msgstr "語音頻帶高邊界 (Hz)："
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge"
+msgstr "語音頻帶低邊界"
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge (Hz):"
+msgstr "語音頻帶低邊界 (Hz)："
+
+#: mp3_mixdown.py:791
+msgid "Voice Clarity (lift speech presence)"
+msgstr "語音清晰度（提升語音臨場感）"
+
+#: mp3_mixdown.py:792
+msgid "Voice Clarity Amount"
+msgstr "語音清晰度強度"
+
+#: mp3_mixdown.py:885
+#: mp3_mixdown.py:886
+msgid "Volume Gain"
+msgstr "音量增益"
+
+#: mp3_mixdown.py:202
+msgid "Volume Gain is on together with Loudness Normalization, which will undo the gain."
+msgstr "音量增益與響度正規化同時啟用，這會抵銷增益效果。"
+
+#: convertAudio.py:227
+msgid "Volume:"
+msgstr "音量："
+
+#: mp3_mixdown.py:186
+msgid "Walkie-talkie"
+msgstr "對講機"
+
+#: mp3_mixdown.py:1294
+msgid "Warning: "
+msgstr "警告："
+
+#: resizeImage.py:592
+msgid "Warning: Invalid crop dimensions for {}. Crop disabled for this image."
+msgstr "警告：{} 的裁切尺寸無效。此圖片已停用裁切。"
+
+#: Trim.py:999
+msgid "WebM cannot hold this video without re-encoding. Choose MP4 or MKV instead."
+msgstr "WebM 無法在不重新編碼的情況下容納此視訊。請改選 MP4 或 MKV。"
+
+#: Trim.py:328
+msgid "When checked, Start Time is cut off the beginning and End Time is cut off the end of every file, whatever its length. 0 leaves that side untouched."
+msgstr "勾選此項後，無論檔案長度為何，每個檔案的開頭都會裁掉「開始時間」，結尾都會裁掉「該結束時間」。設為 0 則該側保持不變。"
+
+#: convertMP3toMP4.py:127
+msgid "White"
+msgstr "白色"
+
+#: mp3_mixdown.py:95
+msgid "Widens the stereo image, applies gentle multi-stage compression, and adds a touch of reverb for a fuller, more polished vocal and music mix."
+msgstr "拓寬立體聲音場，套用溫和的多段壓縮，並加入微量殘響，使人聲與音樂混合更加飽滿、精緻。"
+
+#: resizeImage.py:181
+msgid "Width (pixels):"
+msgstr "寬度（像素）："
+
+#: mp3_mixdown.py:810
+msgid "Width Intensity:"
+msgstr "寬度強度："
+
+#: convertMP3toMP4.py:128
+msgid "Yellow"
+msgstr "黃色"
+
+#: mp3_mixdown.py:1209
+msgid "Your last settings could not be saved."
+msgstr "無法儲存您上次的設定。"
+
+#: splitAlbumByTracks.py:608
+msgid "automatic gap {} seconds"
+msgstr "自動間隔 {} 秒"
+
+#: conversionProgress.py:135
+msgid "check this file: its length is {actual} seconds, expected {expected}"
+msgstr "檢查此檔案：其長度為 {actual} 秒，預期為 {expected} 秒"
+
+#: record.py:330
+msgid "continue"
+msgstr "繼續"
+
+#: audioExtract.py:73
+msgid "default"
+msgstr "預設"
+
+#: splitAlbumByTracks.py:683
+msgid "expected {}"
+msgstr "預期 {}"
+
+#: Trim.py:860
+#: conversionProgress.py:172
+#: convertMP3toMP4.py:336
+#: merge.py:697
+#: merge.py:1106
+#: resizeImage.py:706
+#: splitAlbumByTracks.py:591
+#: splitAlbumByTracks.py:828
+#: splitTrackBySilent.py:399
+#: splitTrackBySilent.py:569
+#: videoResume.py:245
+#: videoResume.py:297
+#: videoResume.py:336
+msgid "ffmpeg could not be started"
+msgstr "無法啟動 ffmpeg"
+
+#: Trim.py:754
+#: audioExtract.py:235
+#: convertAudio.py:356
+#: convertMP3toMP4.py:301
+#: convertVideo.py:384
+#: merge.py:664
+#: merge.py:1029
+#: mp3Gain.py:364
+#: mp3Quality.py:302
+#: mp3_mixdown.py:1561
+#: mp3_mixdown.py:1614
+#: resizeImage.py:640
+#: splitAlbumByTracks.py:553
+#: splitAlbumByTracks.py:886
+#: splitAudio.py:216
+#: splitTrackBySilent.py:359
+#: splitTrackBySilent.py:614
+msgid "ffmpeg.exe not found"
+msgstr "找不到 ffmpeg.exe"
+
+#: addonCore.py:77
+msgid "ffmpeg.exe or ffprobe.exe not found"
+msgstr "找不到 ffmpeg.exe 或 ffprobe.exe"
+
+#: Trim.py:622
+msgid "invalid"
+msgstr "無效"
+
+#: Trim.py:601
+msgid "invalid (negative)"
+msgstr "無效（負數）"
+
+#: Trim.py:693
+msgid "it has no video stream"
+msgstr "它沒有視訊串流"
+
+#: ffmpegSupport.py:57
+msgid "nothing could be read from this file"
+msgstr "無法從此檔案讀取任何內容"
+
+#: Trim.py:723
+msgid "nothing is left after applying the common start and end"
+msgstr "套用常用開頭與結尾後沒有剩餘內容"
+
+#: Trim.py:258
+msgid "original name"
+msgstr "原始名稱"
+
+#: Trim.py:258
+#: Trim.py:467
+msgid "original name + _trimmed"
+msgstr "原始名稱 + _trimmed"
+
+#: record.py:320
+msgid "paused"
+msgstr "已暫停"
+
+#: addonCore.py:580
+msgid "start"
+msgstr "開始"
+
+#: addonCore.py:601
+msgid "stopped No file saved"
+msgstr "已停止，未儲存檔案"
+
+#: addonCore.py:599
+msgid "stopped Saved to: {}"
+msgstr "已停止，已儲存至：{}"
+
+#: addonCore.py:597
+msgid "stopped, saving the file"
+msgstr "已停止，正在儲存檔案"
+
+#: record.py:97
+msgid "the audio backend is not available"
+msgstr "音訊後端無法使用"
+
+#: audioExtract.py:91
+msgid "the audio in this file could not be read"
+msgstr "無法讀取此檔案中的音訊"
+
+#: audioExtract.py:96
+msgid "the chosen audio track was not found"
+msgstr "找不到所選的音訊音軌"
+
+#: Trim.py:686
+msgid "the duration could not be read"
+msgstr "無法讀取持續時間"
+
+#: splitAlbumByTracks.py:573
+#: splitTrackBySilent.py:385
+msgid "the duration of this file could not be read"
+msgstr "無法讀取此檔案的持續時間"
+
+#: ffmpegSupport.py:55
+msgid "the file looks damaged, incomplete, or is not a real media file"
+msgstr "檔案看起來已損毀、不完整，或不是真正的多媒體檔案"
+
+#: ffmpegSupport.py:61
+msgid "the file was not found"
+msgstr "找不到檔案"
+
+#: conversionProgress.py:144
+#: videoResume.py:217
+#: videoResume.py:223
+msgid "the folder for the converted files could not be created"
+msgstr "無法建立已轉換檔案的資料夾"
+
+#: conversionProgress.py:130
+msgid "the length of the new file could not be checked"
+msgstr "無法檢查新檔案的長度"
+
+#: conversionProgress.py:184
+#: convertMP3toMP4.py:356
+#: ffmpegSupport.py:59
+#: merge.py:1126
+#: resizeImage.py:725
+#: videoResume.py:310
+#: videoResume.py:320
+#: videoResume.py:349
+msgid "the output file could not be written"
+msgstr "無法寫入輸出檔案"
+
+#: Trim.py:869
+msgid "the preview file was not created or is too small"
+msgstr "預覽檔案未建立或過小"
+
+#: ffmpegSupport.py:63
+msgid "this ffmpeg build cannot encode the chosen format"
+msgstr "此 FFmpeg 版本無法編碼所選的格式"
+
+#: audioExtract.py:93
+msgid "this file has no audio"
+msgstr "此檔案沒有音訊"
+
+#: Trim.py:592
+#: convertVideo.py:309
+#: mp3_mixdown.py:1540
+msgid "unknown"
+msgstr "未知"
+
+#: Trim.py:881
+#: ffmpegSupport.py:68
+#: record.py:175
+msgid "unknown error"
+msgstr "未知錯誤"
+
+#: audioExtract.py:70
+msgid "{count} channels"
+msgstr "{count} 個聲道"
+
+#: mp3_mixdown.py:350
+msgid "{count} effects are not available in this ffmpeg and were turned off: {names}"
+msgstr "此 FFmpeg 不支援 {count} 個效果並已關閉：{names}"
+
+#: mp3_mixdown.py:1292
+msgid "{count} effects are switched on:"
+msgstr "已啟用 {count} 個效果："
+
+#: mp3Quality.py:257
+msgid "{count} files in the list"
+msgstr "清單中有 {count} 個檔案"
+
+#: splitTrackBySilent.py:468
+msgid "{count} of {total} files have silence to trim. Review them in the list, then press Split."
+msgstr "有 {count} / {total} 個檔案包含要裁切的靜音。請在清單中檢查，然後按下「分割」。"
+
+#: splitAlbumByTracks.py:995
+#: splitAudio.py:323
+msgid "{count} tracks created. Track {failed} could not be created."
+msgstr "已建立 {count} 個音軌。無法建立音軌 {failed}。"
+
+#: merge.py:858
+msgid "{count} tracks were not found and were left out: {names}"
+msgstr "找不到 {count} 個音軌並已略過：{names}"
+
+#: conversionSummary.py:15
+msgid "{done} succeeded, {failed} failed"
+msgstr "成功 {done} 個，失敗 {failed} 個"
+
+#: image.py:218
+#: video.py:133
+msgid "{filename}: {result}"
+msgstr "{filename}：{result}"
+
+#: floatingMenu.py:99
+#: floatingMenu.py:133
+msgid "{index} of {total}"
+msgstr "{index} / {total}"
+
+#: mp3Gain.py:269
+msgid "{name} ({db:.1f} dB)"
+msgstr "{name} ({db:.1f} dB)"
+
+#: update.py:159
+msgid "{name} update"
+msgstr "{name} 更新"
+
+#: update.py:164
+msgid ""
+"{name} {new} is available (installed: {old}).\n"
+"Update now?"
+msgstr ""
+"{name} {new} 可用 (已安裝: {old})。\n"
+"是否立即更新？"
+
+#: merge.py:527
+msgid "{number}. {name}: from {start} to {end}, length {length}"
+msgstr "{number}. {name}：從 {start} 到 {end}，長度 {length}"
+
+#: merge.py:525
+msgid "{number}. {name}: from {start}, to the end of the track"
+msgstr "{number}. {name}：從 {start} 到音軌結尾"
+
+#: splitTrackBySilent.py:494
+msgid "{number}. {title}: could not be analyzed ({reason})"
+msgstr "{number}. {title}：無法分析 ({reason})"
+
+#: splitTrackBySilent.py:480
+msgid "{number}. {title}: cut {head} seconds at the start and {tail} seconds at the end, new length {length}"
+msgstr "{number}. {title}：開頭剪掉 {head} 秒，結尾剪掉 {tail} 秒，新長度為 {length}"
+
+#: splitTrackBySilent.py:490
+msgid "{number}. {title}: no change needed, it is copied as it is"
+msgstr "{number}. {title}：無需變更，已直接複製"
+
+#: splitTrackBySilent.py:492
+msgid "{number}. {title}: only silence was found, so it is left alone"
+msgstr "{number}. {title}：只找到靜音，故保持不變"
+
+#: splitTrackBySilent.py:495
+msgid "{number}. {title}: waiting for analysis"
+msgstr "{number}. {title}：正在等待分析"
+
+#: splitAlbumByTracks.py:770
+msgid "{number}. {title}: {start} to {end}, length {length}"
+msgstr "{number}. {title}：從 {start} 到 {end}，長度為 {length}"
+
+#: audioExtract.py:71
+# keep-identical
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: mp3Quality.py:256
+msgid "{title}: {count} files"
+msgstr "{title}：{count} 個檔案"
+
+#: image.py:205
+msgid "{width} by {height} pixels, DPI not stored in file"
+msgstr "{width} 乘以 {height} 像素，檔案中未儲存 DPI"
+
+#: video.py:118
+msgid "{width} by {height} pixels, size {size}"
+msgstr "{width} 乘以 {height} 像素，大小為 {size}"
+
+#: image.py:206
+msgid "{width} by {height} pixels, {dpi} DPI"
+msgstr "{width} 乘以 {height} 像素，{dpi} DPI"
+
+#: video.py:119
+msgid "{width} by {height} pixels, {fps} fps, size {size}"
+msgstr "{width} 乘以 {height} 像素，{fps} fps，大小為 {size}"
+
+#: splitTrackBySilent.py:800
+msgid "{} could not be trimmed: {}"
+msgstr "無法裁切 {}：{}"
+
+#: splitAlbumByTracks.py:758
+msgid "{} entries did not fit this file and were skipped."
+msgstr "有 {} 個項目不適用於此檔案已被略過。"
+
+#: splitTrackBySilent.py:798
+msgid "{} files needed no change and were copied as they are"
+msgstr "有 {} 個檔案無需變更並已直接複製"
+
+#: splitTrackBySilent.py:796
+msgid "{} files needed no change and were left where they are"
+msgstr "有 {} 個檔案無需變更並保留在原地"
+
+#: resizeImage.py:363
+msgid "{} files removed"
+msgstr "已移除 {} 個檔案"
+
+#: merge.py:1051
+msgid "{} is shorter than the cross-fade duration"
+msgstr "{} 短於交叉淡入淡出持續時間"
+
+#: mp3_mixdown.py:1379
+msgid "{} more warnings."
+msgstr "還有 {} 個警告。"
+
+#: splitTrackBySilent.py:465
+msgid "{} of {} files have silence to trim"
+msgstr "有 {0} 個檔案（共 {1} 個）含有可裁切的靜音"
+
+#: splitTrackBySilent.py:618
+msgid "{} original tracks will be sent to the Recycle Bin after they have been trimmed. Continue?"
+msgstr "已修剪的 {} 個原始音軌將被移至資源回收筒。是否繼續？"
+
+#: splitTrackBySilent.py:802
+msgid "{} originals could not be sent to the Recycle Bin and were kept"
+msgstr "無法將 {} 個原始檔案移至資源回收筒，已予以保留"
+
+#: merge.py:1212
+msgid "{} percent"
+msgstr "{} 百分比"
+
+#: splitAlbumByTracks.py:750
+msgid "{} tracks found"
+msgstr "找到 {} 個音軌"
+
+#: splitAlbumByTracks.py:763
+msgid "{} tracks found, {}. Review them in the list, then press Split."
+msgstr "找到 {} 個音軌，{}。請在清單中檢查，然後按一下「分割」。"
+
+#: splitAlbumByTracks.py:761
+msgid "{} tracks found. Review them in the list, then press Split."
+msgstr "找到 {} 個音軌。請在清單中檢查，然後按一下「分割」。"
+
+#: splitAlbumByTracks.py:756
+msgid "{} tracks loaded from the CUE sheet. Review them in the list, then press Split."
+msgstr "從 CUE 導覽檔載入了 {} 個音軌。請在清單中檢查，然後按一下「分割」。"
+
+#: splitTrackBySilent.py:793
+msgid "{} tracks trimmed"
+msgstr "已裁切 {} 個音軌"
+
+#: splitTrackBySilent.py:804
+msgid "{} trimmed copies could not take the name of the original and were saved as: {}"
+msgstr "{} 個裁切副本無法使用原檔名，已另存為：{}"
+
+#: merge.py:938
+msgid "{} were already in the list"
+msgstr "{} 已經在清單中"

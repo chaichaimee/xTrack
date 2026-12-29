@@ -26,9 +26,11 @@ import config
 from .xTrackCore import (
 	get_user_config_root, get_legacy_config_roots, get_vendor_dir, migrate_user_data,
 	resolve_shared_bin_dir, load_config as _load_config_file, save_config as _save_config_file,
+	migrate_ini_record_settings,
 	get_config_path, SHARED_TOOL_NAMES, normalize_record_settings, remove_obsolete_settings,
 )
 from .ffmpegSupport import limitSpokenText
+from . import hubTools
 from .floatingMenu import showFloatingMenu, closeFloatingMenu, updateMenuLabel
 
 CONFIG_ROOT = get_user_config_root()
@@ -60,45 +62,15 @@ BundledFfmpegEXE = os.path.join(libs_dir, "ffmpeg.exe")
 BundledFfprobeEXE = os.path.join(libs_dir, "ffprobe.exe")
 
 
-def _migrate_bundled_ffmpeg_tools_to_shared_bin():
-	# Runs once, synchronously, at module import -- this only moves or
-	# deletes files already sitting on local disk and never touches the
-	# network, so there is no watchdog/blocking concern (Section 5.1) that
-	# would require deferring it to a background thread.
-	#
-	# Two cases per binary:
-	# 1. First run / first update after this migration existed: bin\ has
-	#    no copy yet, but libs\ (this add-on's own bundled copy) does --
-	#    move it into the shared hub so every "ChaiChaimee"-namespaced
-	#    add-on that also needs ffmpeg/ffprobe can point at the same
-	#    shared copy instead of bundling its own.
-	# 2. A later add-on update re-bundles the binary into libs\ again (as
-	#    part of the installed package) while bin\ already has one from a
-	#    previous run -- delete the freshly-reinstalled libs\ copy so it
-	#    doesn't end up existing in both places at once, with bin\
-	#    remaining the single source of truth either way.
-	try:
-		if not os.path.exists(SharedBinDir):
-			os.makedirs(SharedBinDir, exist_ok=True)
-		for bundledEXE, sharedEXE, exeName in (
-			(BundledFfmpegEXE, SharedFfmpegEXE, "ffmpeg.exe"),
-			(BundledFfprobeEXE, SharedFfprobeEXE, "ffprobe.exe"),
-		):
-			if not os.path.exists(sharedEXE) and os.path.exists(bundledEXE):
-				shutil.move(bundledEXE, sharedEXE)
-				log.info(f"xTrack: Migrated bundled {exeName} to shared bin: {sharedEXE}")
-			elif os.path.exists(sharedEXE) and os.path.exists(bundledEXE):
-				os.remove(bundledEXE)
-				log.info(f"xTrack: Removed duplicate bundled {exeName} from {bundledEXE} (already present in shared bin)")
-	except OSError as e:
-		log.error(f"xTrack: Error migrating ffmpeg/ffprobe to shared bin: {e}")
-
-
-_migrate_bundled_ffmpeg_tools_to_shared_bin()
-# bin\ is the path used from here on regardless of which branch above ran
-# (or whether neither did, e.g. on a system where nothing was ever bundled
-# and nothing has been placed in the shared hub either -- the existence
-# check below still catches that case).
+# Moves a bundled copy into the hub when the hub has none; when both exist the
+# newer one stays (hash and version checks run on a background thread). See
+# hubTools.py.
+hubTools.syncBundledTools(SharedBinDir, (
+	(BundledFfmpegEXE, SharedFfmpegEXE),
+	(BundledFfprobeEXE, SharedFfprobeEXE),
+))
+# bin\ is the path used from here on, whether or not anything was bundled
+# (the existence check below catches a hub that has neither tool).
 ffmpeg_path = SharedFfmpegEXE
 ffprobe_path = SharedFfprobeEXE
 if not os.path.exists(ffmpeg_path) or not os.path.exists(ffprobe_path):
@@ -118,6 +90,13 @@ if not os.path.exists(ffmpeg_path) or not os.path.exists(ffprobe_path):
 # (most likely due to a circular import)" -- moving this block earlier is
 # the actual fix; the failure was purely ordering, not a bad value.
 from . import overlay_loader
+from . import libInstaller
+
+# numpy and pyaudiowpatch live in the shared hub, not in this add-on. Present
+# ones are put on sys.path now; missing ones are downloaded on a background
+# thread and put on sys.path again when the download finishes.
+overlay_loader.overlayBinaries(SharedBinDir)
+libInstaller.startMissingLibrariesCheck(SharedBinDir, overlay_loader.overlayBinaries)
 
 FINAL_CONFIG_DIR = os.path.dirname(get_config_path())
 CONFIG_DIR = FINAL_CONFIG_DIR
@@ -130,6 +109,12 @@ def save_config(data, config_path=CONFIG_FILE):
 	if _save_config_file(config_path, data):
 		log.info(f"Config saved to: {config_path}")
 
+# Earlier releases mirrored the record settings into nvda.ini. They now live
+# only in the add-on's own settings file, so anything still in nvda.ini is
+# moved over before the file is read.
+for _iniNote in migrate_ini_record_settings(CONFIG_FILE, config.conf.profiles):
+	log.info(f"xTrack: {_iniNote}")
+
 config_data = load_config()
 
 # Missing record settings are filled from the shared defaults (see
@@ -140,13 +125,6 @@ _recordSettings, _unused = normalize_record_settings(config_data.get("record"))
 if _recordSettings != config_data.get("record"):
 	config_data["record"] = _recordSettings
 	save_config(config_data)
-
-if "xTrack" not in config.conf:
-	config.conf["xTrack"] = {}
-if "record" not in config.conf["xTrack"]:
-	config.conf["xTrack"]["record"] = {}
-for key, value in config_data["record"].items():
-	config.conf["xTrack"]["record"][key] = value
 
 
 def apply_record_settings(settings):
@@ -160,11 +138,7 @@ def apply_record_settings(settings):
 	removed = remove_obsolete_settings(config_data)
 	if removed:
 		log.info(f"xTrack: removed settings of retired features: {', '.join(removed)}")
-	if not _save_config_file(CONFIG_FILE, config_data):
-		return False
-	# Replace the whole section (not key by key) so nothing stale stays in nvda.ini.
-	config.conf["xTrack"]["record"] = dict(config_data["record"])
-	return True
+	return bool(_save_config_file(CONFIG_FILE, config_data))
 
 from . import record
 from . import update
@@ -277,8 +251,10 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		menu_items_config = [
 			(_("Convert Audio"), self.openConvertAudioDialog, in_explorer and bool(media_files), media_files),
 			(_("Convert Video"), self.openConvertVideoDialog, in_explorer and bool(video_files), video_files),
+			(_("Extract Audio"), self.openExtractAudioDialog, in_explorer and bool(video_files), video_files),
 			(_("Convert MP3 to MP4"), self.openConvertMP3toMP4Dialog, in_explorer and bool(mp3_files), mp3_files[:1] and mp3_files[0]),
 			(_("MP3 Gain"), self.openMP3GainDialog, True, selected_files),
+			(_("MP3 Quality Modifier"), self.openMp3QualityDialog, True, selected_files),
 			(_("Mixdown"), self.openMP3WavMixdownDialog, True, selected_files),
 			(_("Merge MP3"), self.openMergeDialog, in_explorer and len(mp3_files) > 1, audio_files),
 			(_("Trim Audio/Video File"), self.openTrimDialog, in_explorer and bool(media_files), media_files),
@@ -434,7 +410,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		def createDialog():
 			from .Trim import TrimAudioVideoDialog
 			return TrimAudioVideoDialog(gui.mainFrame, list(selected_files), self.libs_path)
-		self.showModalDialog(_("Trim"), createDialog)
+		self.showModalDialog(_("Trim"), createDialog, onFinished=self.showConversionProgress)
 
 	def openMergeDialog(self, selected_files):
 		if not selected_files or len(selected_files) < 2:
@@ -452,16 +428,59 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		def createDialog():
 			from .convertAudio import ConvertAudioDialog
 			return ConvertAudioDialog(gui.mainFrame, selected_files, self.libs_path)
-		self.showModalDialog(_("Convert Audio"), createDialog)
+		self.showModalDialog(_("Convert Audio"), createDialog, onFinished=self.showConversionProgress)
 
 	def openConvertVideoDialog(self, selected_files):
 		if not selected_files:
 			ui.message(_("Please select video files first."))
 			return
 		def createDialog():
-			from .convertVideo import ConvertVideoDialog
+			from .convertVideo import ConvertVideoDialog, pick_resumable_run
+			resumedRun = pick_resumable_run(gui.mainFrame, selected_files, self.libs_path)
+			if resumedRun:
+				return resumedRun
 			return ConvertVideoDialog(gui.mainFrame, selected_files, self.libs_path)
-		self.showModalDialog(_("Convert Video"), createDialog)
+		self.showModalDialog(_("Convert Video"), createDialog, onFinished=self.showConversionProgress)
+
+	def openExtractAudioDialog(self, selected_files):
+		if not selected_files:
+			ui.message(_("Please select video files first."))
+			return
+		def createDialog():
+			from .audioExtract import ExtractAudioDialog
+			return ExtractAudioDialog(gui.mainFrame, selected_files, self.libs_path)
+		self.showModalDialog(_("Extract Audio"), createDialog, onFinished=self.showConversionProgress)
+
+	def showConversionProgress(self, settingsDialog, result):
+		# Runs while the settings dialog is still alive; only the plain factory is kept,
+		# because the dialog is destroyed before the progress dialog opens.
+		progressFactory = getattr(settingsDialog, "progress_factory", None)
+		# A resumed video run is itself a progress dialog, so its summary follows directly.
+		if getattr(settingsDialog, "results", None):
+			self.showSummary(settingsDialog, result)
+			return
+		if result != wx.ID_OK or not progressFactory:
+			return
+		self.showProgress(progressFactory)
+
+	def showProgress(self, progressFactory):
+		self.showModalDialog(_("Conversion progress"), lambda: progressFactory(gui.mainFrame), onFinished=self.showSummary)
+
+	def showSummary(self, progressDialog, result):
+		results = getattr(progressDialog, "results", None)
+		if result != wx.ID_OK or not results:
+			return
+		retryFactory = progressDialog.retry_factory()
+
+		def createDialog():
+			from .conversionSummary import ConversionSummaryDialog
+			return ConversionSummaryDialog(gui.mainFrame, results, retryFactory)
+
+		def afterSummary(dialog, choice):
+			if choice == wx.ID_RETRY and retryFactory:
+				self.showProgress(retryFactory)
+
+		self.showModalDialog(_("Summary"), createDialog, onFinished=afterSummary)
 
 	def openResizeImageDialog(self, selected_files):
 		if not selected_files:
@@ -488,6 +507,13 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			from .mp3Gain import MP3GainDialog
 			return MP3GainDialog(gui.mainFrame, selected_files, self.libs_path)
 		self.showModalDialog(_("MP3 Gain"), createDialog)
+
+	def openMp3QualityDialog(self, selected_files):
+		# Opens with an empty selection too: the dialog can browse for files or a folder.
+		def createDialog():
+			from .mp3Quality import Mp3QualityDialog
+			return Mp3QualityDialog(gui.mainFrame, selected_files, self.libs_path)
+		self.showModalDialog(_("MP3 Quality Modifier"), createDialog, onFinished=self.showConversionProgress)
 
 	def openMP3WavMixdownDialog(self, selected_files):
 		# No early-exit guard here either: the dialog's own Browse buttons

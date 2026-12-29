@@ -1,2133 +1,4197 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xTrack 2026.9.0\n"
+"Project-Id-Version: xTrack 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-08-28 11:38+0700\n"
+"POT-Creation-Date: 2026-12-26 14:20+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
-"Language-Team: English\n"
+"Language-Team: Korean\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: DevOn Addon\n"
+"X-Generator: ChaiBot Addon\n"
 
-#: splitAudio.py:151
+#: mp3_mixdown.py:344
+msgid " (not available in this ffmpeg)"
+msgstr "(이 ffmpeg에서는 사용할 수 없음)"
+
+#: splitAudio.py:124
 msgid " {:02d} End Time:"
 msgstr "{:02d} 종료 시간:"
 
-#: Trim.py:386
+#: Trim.py:613
 msgid " | Fade In: {} to {}"
 msgstr "| 페이드 인: {} - {}"
 
-#: Trim.py:390
+#: Trim.py:617
 msgid " | Fade Out: {} to {}"
 msgstr "| 페이드 아웃: {} - {}"
 
-#: mp3Gain.py:178
+#: mp3Gain.py:193
 msgid "\"Normal\" Volume (dB):"
 msgstr "\"일반\" 볼륨 (dB):"
 
-#: mp3Gain.py:195
-#: record.py:470
+#: splitAlbumByTracks.py:432
+msgid "&Analyze again"
+msgstr "다시 분석(&A)"
+
+#: mp3Gain.py:215
+#: record.py:537
 msgid "&Browse..."
 msgstr "찾아보기(&B)..."
 
-#: record.py:459
+#: conversionSummary.py:48
+msgid "&Close"
+msgstr "닫기(&C)"
+
+#: record.py:526
 msgid "&Count-in before recording"
 msgstr "녹음 전 카운트인(&C)"
 
-#: record.py:465
+#: record.py:532
 msgid "&Destination Folder:"
 msgstr "대상 폴더(&D):"
 
-#: record.py:408
+#: merge.py:376
+msgid "&End (mm:ss:ff):"
+msgstr "끝(&E, mm:ss:ff):"
+
+#: audioExtract.py:151
+msgid "&Extract"
+msgstr "추출(&E)"
+
+#: audioExtract.py:136
+msgid "&Files:"
+msgstr "파일(&F):"
+
+#: record.py:467
 msgid "&Format:"
 msgstr "형식(&F):"
 
-#: record.py:424
+#: update.py:173
+msgid "&Later"
+msgstr "나중에(&L)"
+
+#: record.py:444
+msgid "&Microphone Device(s) (check none for Automatic; check more than one to record from multiple microphones at once):"
+msgstr "마이크 장치(&M) (자동이려면 모두 해제, 여러 마이크에서 동시에 녹음하려면 여러 개 선택):"
+
+#: record.py:485
 msgid "&Microphone Volume (%):"
 msgstr "마이크 볼륨 (%)(&M):"
 
-#: record.py:462
+#: splitAlbumByTracks.py:409
+msgid "&Minimum silence between tracks (seconds, 0 = automatic):"
+msgstr "트랙 간 최소 무음 시간(초, 0 = 자동)(&M):"
+
+#: merge.py:325
+msgid "&Mode:"
+msgstr "모드(&M):"
+
+#: record.py:529
 msgid "&Open folder after recording"
 msgstr "녹음 후 폴더 열기(&O)"
 
-#: record.py:425
+#: conversionSummary.py:45
+msgid "&Open output folder"
+msgstr "출력 폴더 열기"
+
+#: splitAlbumByTracks.py:462
+msgid "&Preview 15 seconds"
+msgstr "15초 미리 듣기(&P)"
+
+#: merge.py:398
+msgid "&Preview Section"
+msgstr "선택 구간 미리 듣기(&P)"
+
+#: splitTrackBySilent.py:265
+msgid "&Preview beginning"
+msgstr "처음부터 미리 듣기(&P)"
+
+#: splitTrackBySilent.py:255
+msgid "&Remove original track (sent to the Recycle Bin)"
+msgstr "원본 트랙 삭제(휴지통으로 이동)(&R)"
+
+#: conversionSummary.py:41
+msgid "&Retry failed files"
+msgstr "실패한 파일 다시 시도(&R)"
+
+#: splitAlbumByTracks.py:465
+#: splitTrackBySilent.py:271
+msgid "&Split"
+msgstr "분할(&S)"
+
+#: merge.py:372
+msgid "&Start (mm:ss:ff):"
+msgstr "시작(&S, mm:ss:ff):"
+
+#: record.py:486
 msgid "&System Volume (%):"
 msgstr "시스템 볼륨(&S) (%):"
 
-#: convertVideo.py:251
-#: convertVideo.py:256
+#: merge.py:338
+msgid "&Update Project"
+msgstr "프로젝트 업데이트(&U)"
+
+#: update.py:171
+msgid "&Update now"
+msgstr "지금 업데이트(&U)"
+
+#: audioExtract.py:148
+msgid "&Use for all files"
+msgstr "모든 파일에 사용(&U)"
+
+#: ffmpegSupport.py:49
+msgid "(truncated)"
+msgstr "(잘림)"
+
+#: splitTrackBySilent.py:485
+msgid ", added {head} seconds of silence at the start and {tail} seconds at the end"
+msgstr ", 시작 부분에 {head}초, 끝 부분에 {tail}초의 무음 추가됨"
+
+#: merge.py:531
+msgid ", fade in {fadeIn} seconds, fade out {fadeOut} seconds"
+msgstr ", {fadeIn}초 동안 페이드 인, {fadeOut}초 동안 페이드 아웃"
+
+#: convertVideo.py:284
+#: convertVideo.py:289
 msgid "..."
 msgstr "..."
 
-#: convertVideo.py:272
-#: convertVideo.py:279
+#: convertVideo.py:305
+#: convertVideo.py:312
 msgid "?"
 msgstr "?"
 
-#: record.py:501
+#: mp3_mixdown.py:1250
+msgid "A preset named {} already exists. Replace it?"
+msgstr "{} 이름의 사전 설정이 이미 존재합니다. 바꿉니까?"
+
+#: mp3_mixdown.py:1247
+msgid "A preset needs a name."
+msgstr "사전 설정에는 이름이 필요합니다."
+
+#: record.py:589
 msgid "AAC Bitrate (kbps):"
 msgstr "AAC 비트레이트(kbps):"
 
-#: convertAudio.py:76
+#: convertAudio.py:81
 msgid "AAC Quality:"
 msgstr "AAC 품질:"
 
-#: convertAudio.py:579
+#: merge.py:871
+msgid "Add Folder..."
+msgstr "폴더 추가..."
+
+#: convertMP3toMP4.py:102
 msgid "Add Photo..."
 msgstr "사진 추가..."
 
-#: merge.py:103
+#: merge.py:870
+msgid "Add Track..."
+msgstr "트랙 추가..."
+
+#: mp3Quality.py:219
+msgid "Add files"
+msgstr "파일 추가"
+
+#: mp3Quality.py:298
+msgid "Add files first"
+msgstr "먼저 파일을 추가하세요"
+
+#: mp3Quality.py:210
+msgid "Add files..."
+msgstr "파일 추가..."
+
+#: mp3Quality.py:226
+msgid "Add folder"
+msgstr "폴더 추가"
+
+#: mp3Quality.py:211
+msgid "Add folder..."
+msgstr "폴더 추가..."
+
+#: merge.py:927
+msgid "Add tracks"
+msgstr "트랙 추가"
+
+#: merge.py:956
+msgid "Added {count} tracks from {folder}"
+msgstr "{folder}에서 {count}개의 트랙을 추가했습니다."
+
+#: merge.py:936
+msgid "Added {} tracks"
+msgstr "{}개의 트랙을 추가했습니다."
+
+#: merge.py:438
 msgid "Additional fade-in duration for the beginning of each track (except the first track)"
 msgstr "각 트랙 시작 부분의 추가 페이드인 시간(첫 번째 트랙 제외)"
 
-#: mp3_mixdown.py:87
+#: mp3_mixdown.py:101
 msgid "Adds punchy low-end weight and bright, clear highs."
 msgstr "단단한 저음과 선명하고 밝은 고음을 추가합니다."
 
-#: mp3_mixdown.py:595
+#: mp3_mixdown.py:742
 msgid "Adjust Tempo"
 msgstr "템포 조절"
 
-#: mp3_mixdown.py:633
+#: mp3_mixdown.py:786
 msgid "Advanced Parametric Equalizer (3-Band)"
 msgstr "고급 파라메트릭 이퀄라이저(3밴드)"
 
-#: mp3_mixdown.py:738
+#: mp3_mixdown.py:860
+#: mp3_mixdown.py:879
 msgid "Advanced Time-Based Panning"
 msgstr "고급 시간 기반 패닝"
 
-#: mp3Gain.py:205
+#: mp3Gain.py:225
 msgid "Album Analysis"
 msgstr "앨범 분석"
 
-#: mp3Gain.py:522
+#: mp3Gain.py:591
 msgid "Album analysis complete for {count} folder(s)"
 msgstr "{count}개 폴더의 앨범 분석 완료"
 
-#: convertAudio.py:486
-#: convertAudio.py:487
-msgid "All conversions complete!"
-msgstr "모든 변환이 완료되었습니다!"
+#: splitAlbumByTracks.py:999
+msgid "Album split into {count} tracks, saved in the folder {folder}"
+msgstr "앨범이 {count}개의 트랙으로 분할되어 {folder} 폴더에 저장되었습니다."
 
-#: convertVideo.py:542
-#: convertVideo.py:543
-msgid "All conversions finished"
-msgstr "모든 변환 완료됨"
+#: mp3_mixdown.py:184
+msgid "Algebraic"
+msgstr "대수"
 
-#: resizeImage.py:822
+#: mp3_mixdown.py:1275
+msgid "All effects were reset to their defaults"
+msgstr "모든 효과가 기본값으로 초기화되었습니다."
+
+#: resizeImage.py:782
 msgid "All images processed!"
 msgstr "모든 이미지 처리 완료!"
 
-#: merge.py:339
-msgid "An error occurred during merge: {}"
-msgstr "병합 중 오류 발생: {}"
+#: audioExtract.py:202
+msgid "All tracks"
+msgstr "모든 트랙"
 
-#: mp3Gain.py:203
+#: merge.py:956
+msgid "All tracks of that folder were already in the list"
+msgstr "해당 폴더의 모든 트랙이 이미 목록에 있습니다."
+
+#: mp3_mixdown.py:775
+#: mp3_mixdown.py:829
+msgid "Amount (%):"
+msgstr "양 (%):"
+
+#: mp3_mixdown.py:792
+#: mp3_mixdown.py:795
+msgid "Amount (1-10):"
+msgstr "양 (1-10):"
+
+#: convertVideo.py:522
+msgid "An unfinished conversion of {name} was found ({percent}% done). Do you want to continue it?"
+msgstr "{name}의 완료되지 않은 변환이 발견되었습니다({percent}% 완료됨). 계속하시겠습니까?"
+
+#: splitTrackBySilent.py:235
+msgid "Analy&ze again"
+msgstr "다시 분석(&Z)"
+
+#: mp3Gain.py:223
 msgid "Analysis"
 msgstr "분석"
 
-#: mp3Gain.py:339
+#: mp3Gain.py:361
 msgid "Analysis cleared"
 msgstr "분석 지워짐"
 
-#: mp3Gain.py:491
+#: splitAlbumByTracks.py:692
+msgid "Analysis failed"
+msgstr "분석 실패"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing the file for silence at the start and end"
+msgstr "파일의 시작과 끝의 무음 분석 중"
+
+#: splitAlbumByTracks.py:565
+msgid "Analyzing the file for silent gaps"
+msgstr "무음 구간 분석 중"
+
+#: splitTrackBySilent.py:372
+msgid "Analyzing {} files for silence at the start and end"
+msgstr "파일 {}개의 시작과 끝의 무음 분석 중"
+
+#: splitTrackBySilent.py:380
+msgid "Analyzing {} of {}: {}"
+msgstr "분석 중 {} / {}: {}"
+
+#: splitAlbumByTracks.py:564
+#: splitTrackBySilent.py:371
+msgid "Analyzing..."
+msgstr "분석 중..."
+
+#: mp3Gain.py:557
 msgid "Analyzing: {}"
 msgstr "분석 중: {}"
 
-#: mp3_mixdown.py:913
+#: record.py:559
+msgid "Appl&y"
+msgstr "적용(&Y)"
+
+#: mp3_mixdown.py:1308
 msgid "Applies a genre-tuned EQ curve for the selected music style."
 msgstr "선택한 음악 스타일에 맞는 장르별 EQ 커브를 적용합니다."
 
-#: mp3Gain.py:223
-#: mp3_mixdown.py:819
+#: mp3Gain.py:243
+#: mp3_mixdown.py:627
 msgid "Apply"
 msgstr "적용"
 
-#: mp3Gain.py:220
+#: mp3Gain.py:240
 msgid "Apply Album Gain"
 msgstr "앨범 게인 적용"
 
-#: mp3_mixdown.py:763
+#: mp3_mixdown.py:899
 msgid "Apply Compressor"
 msgstr "컴프레서 적용"
 
-#: mp3_mixdown.py:796
+#: mp3_mixdown.py:920
 msgid "Apply Limiter"
 msgstr "리미터 적용"
 
-#: mp3Gain.py:219
+#: mp3Gain.py:239
 msgid "Apply Track Gain"
 msgstr "트랙 게인 적용"
 
-#: Trim.py:73
+#: mp3_mixdown.py:183
+msgid "Arctangent (smooth)"
+msgstr "아크탄젠트 (부드럽게)"
+
+#: mp3_mixdown.py:902
+msgid "Attack (ms):"
+msgstr "어택(ms):"
+
+#: record.py:517
+msgid "Au&tomatic microphone level (for quiet microphones)"
+msgstr "자동 마이크 볼륨(조용한 마이크용)(&T)"
+
+#: Trim.py:314
 msgid "Audio"
 msgstr "오디오"
 
-#: record.py:434
+#: record.py:495
 msgid "Audio &Processing:"
 msgstr "오디오 및 처리(&P):"
 
-#: record.py:475
+#: audioExtract.py:141
+msgid "Audio &track:"
+msgstr "오디오 트랙(&T):"
+
+#: record.py:542
 msgid "Audio Backend Status: "
 msgstr "오디오 백엔드 상태:"
 
-#: Trim.py:175
+#: Trim.py:430
 msgid "Audio Channels:"
 msgstr "오디오 채널:"
 
-#: Trim.py:185
-#: convertVideo.py:214
+#: Trim.py:440
+#: convertVideo.py:237
 msgid "Audio Codec:"
 msgstr "오디오 코덱:"
 
-#: mp3_mixdown.py:520
+#: mp3_mixdown.py:936
+msgid "Audio Enhancer (crisper sound)"
+msgstr "오디오 향상기(더 선명한 소리)"
+
+#: mp3_mixdown.py:937
+msgid "Audio Enhancer Intensity"
+msgstr "오디오 향상기 강도"
+
+#: mp3_mixdown.py:531
 msgid "Audio Files"
 msgstr "오디오 파일"
 
-#: Trim.py:90
+#: Trim.py:345
 msgid "Audio Format"
 msgstr "오디오 형식"
 
-#: Trim.py:98
+#: Trim.py:353
 msgid "Audio Quality"
 msgstr "오디오 품질"
 
-#: merge.py:120
+#: merge.py:455
 msgid "Audio Quality:"
 msgstr "오디오 품질:"
 
-#: Trim.py:161
-#: convertVideo.py:197
+#: Trim.py:416
+#: convertVideo.py:220
 msgid "Audio Settings"
 msgstr "오디오 설정"
 
-#: splitAudio.py:436
+#: splitAudio.py:327
 msgid "Audio file split into {} tracks"
 msgstr "오디오 파일이 {}개의 트랙으로 분할되었습니다"
 
-#: convertAudio.py:613
+#: merge.py:925
+msgid "Audio files"
+msgstr "오디오 파일"
+
+#: mp3Gain.py:276
+msgid "Audio files (*.mp3;*.wav)|*.mp3;*.wav"
+msgstr "오디오 파일 (*.mp3;*.wav)|*.mp3;*.wav"
+
+#: libInstaller.py:288
+#: libInstaller.py:292
+msgid "Audio libraries could not be downloaded"
+msgstr "오디오 라이브러리를 다운로드할 수 없습니다"
+
+#: libInstaller.py:297
+msgid "Audio libraries ready"
+msgstr "오디오 라이브러리 준비됨"
+
+#: convertMP3toMP4.py:136
 msgid "Auto crop images to 16:9 aspect ratio"
 msgstr "이미지를 16:9 비율로 자동 자르기"
 
-#: mp3_mixdown.py:712
+#: mp3_mixdown.py:837
 msgid "Auto-Pan Loop (Circular, Dance Style)"
 msgstr "자동 패닝 루프(원형, 댄스 스타일)"
 
-#: mp3_mixdown.py:730
+#: mp3_mixdown.py:839
 msgid "Auto-Pan Loop Direction"
 msgstr "자동 패닝 루프 방향"
 
-#: mp3_mixdown.py:720
+#: mp3_mixdown.py:838
 msgid "Auto-Pan Loop Speed"
 msgstr "자동 패닝 루프 속도"
 
-#: record.py:391
+#: mp3_mixdown.py:208
+msgid "Auto-Pan Loop and Advanced Time-Based Panning are both on; their movements will fight each other."
+msgstr "자동 패닝 루프와 고급 시간 기반 패닝이 모두 켜져 있어 움직임이 서로 충돌합니다."
+
+#: record.py:436
 msgid "Automatic (Default)"
 msgstr "자동 (기본값)"
 
-#: record.py:367
-msgid "Automatically lowers the system audio whenever the microphone picks up speech, then raises it back once you stop talking. Only applies when Recording Mode is System and Microphone (Merged)."
-msgstr "마이크가 음성을 감지하면 시스템 오디오를 자동으로 낮추고, 말을 멈추면 다시 높입니다. 녹음 모드가 시스템 및 마이크(병합)일 때만 적용됩니다."
-
-#: record.py:477
+#: record.py:544
 msgid "Available"
 msgstr "사용 가능"
 
-#: convertAudio.py:601
+#: mp3Quality.py:100
+#: mp3Quality.py:124
+msgid "Average"
+msgstr "평균"
+
+#: convertMP3toMP4.py:124
 msgid "Background Color:"
 msgstr "배경색:"
 
-#: mp3_mixdown.py:86
+#: mp3_mixdown.py:100
 msgid "Bass & Treble Boost"
 msgstr "저음 및 고음 강조"
 
-#: mp3_mixdown.py:32
+#: mp3_mixdown.py:932
+msgid "Bass Boost (strong sub-bass)"
+msgstr "저음 강화 (강력한 서브베이스)"
+
+#: mp3_mixdown.py:933
+msgid "Bass Boost Amount"
+msgstr "저음 강화 강도"
+
+#: mp3_mixdown.py:934
+msgid "Bass Boost Cutoff"
+msgstr "저음 강화 차단 주파수"
+
+#: mp3_mixdown.py:46
 msgid "Bass Boosted Warmth"
 msgstr "저음이 강조된 따뜻한 음색"
 
-#: mp3_mixdown.py:619
+#: mp3_mixdown.py:783
 msgid "Bass Gain"
 msgstr "저음 게인"
 
-#: mp3_mixdown.py:617
+#: mp3_mixdown.py:783
 msgid "Bass Gain (dB):"
 msgstr "저음 게인(dB):"
 
-#: resizeImage.py:210
-#: resizeImage.py:528
-#: resizeImage.py:691
+#: resizeImage.py:249
+#: resizeImage.py:541
 msgid "Best (No loss)"
 msgstr "최상 (손실 없음)"
 
-#: mp3_mixdown.py:662
+#: mp3_mixdown.py:190
+msgid "Binaural"
+msgstr "바이노럴"
+
+#: mp3_mixdown.py:809
 msgid "Binaural Audio (3D Headphone Simulation)"
 msgstr "바이노럴 오디오 (3D 헤드폰 시뮬레이션)"
 
-#: mp3_mixdown.py:669
+#: mp3_mixdown.py:810
 msgid "Binaural Width Intensity"
 msgstr "바이노럴 폭 강도"
 
-#: convertAudio.py:604
-#: convertAudio.py:787
+#: mp3_mixdown.py:912
+msgid "Bit Depth (bits):"
+msgstr "비트 심도(비트):"
+
+#: mp3Quality.py:98
+msgid "Bitrate"
+msgstr "비트레이트"
+
+#: convertMP3toMP4.py:127
 msgid "Black"
 msgstr "검은색"
 
-#: convertAudio.py:604
-#: convertAudio.py:791
+#: convertMP3toMP4.py:127
 msgid "Blue"
 msgstr "파란색"
 
-#: resizeImage.py:181
+#: mp3_mixdown.py:933
+msgid "Boost (1-12):"
+msgstr "부스트(1-12):"
+
+#: mp3_mixdown.py:173
+msgid "Both"
+msgstr "둘 다"
+
+#: resizeImage.py:220
 msgid "Bottom (pixels):"
 msgstr "하단 (픽셀):"
 
-#: mp3_mixdown.py:68
+#: mp3_mixdown.py:82
 msgid "Broadcast Standard (EBU R128)"
 msgstr "방송 표준 (EBU R128)"
 
-#: mp3Gain.py:165
-#: mp3_mixdown.py:523
+#: mp3Gain.py:180
+#: mp3_mixdown.py:534
 msgid "Browse Files..."
 msgstr "파일 찾아보기..."
 
-#: mp3Gain.py:168
-#: mp3_mixdown.py:526
+#: mp3Gain.py:183
+#: mp3_mixdown.py:537
 msgid "Browse Folder..."
 msgstr "폴더 찾아보기..."
 
-#: resizeImage.py:128
+#: mp3Quality.py:86
+#: resizeImage.py:167
 msgid "Browse..."
 msgstr "찾아보기..."
 
-#: convertAudio.py:262
-#: convertAudio.py:288
-#: merge.py:170
-#: resizeImage.py:460
-#: resizeImage.py:490
+#: splitAlbumByTracks.py:706
+msgid "CUE sheets (*.cue)|*.cue"
+msgstr "CUE 시트 (*.cue)|*.cue"
+
+#: convertAudio.py:292
+#: convertAudio.py:328
+#: merge.py:504
+#: resizeImage.py:466
+#: resizeImage.py:499
 msgid "Calculating..."
 msgstr "계산 중..."
 
-#: Trim.py:231
-#: convertAudio.py:242
-#: convertAudio.py:631
-#: convertVideo.py:233
-#: merge.py:141
-#: resizeImage.py:265
-#: splitAudio.py:112
+#: Trim.py:496
+#: audioExtract.py:155
+#: conversionProgress.py:77
+#: convertAudio.py:268
+#: convertMP3toMP4.py:154
+#: convertVideo.py:266
+#: merge.py:476
+#: mp3Quality.py:146
+#: resizeImage.py:304
+#: splitAudio.py:99
 msgid "Cancel"
 msgstr "취소"
 
-#: convertVideo.py:348
-msgid "Cannot read video resolution"
-msgstr "비디오 해상도를 읽을 수 없습니다"
+#: convertVideo.py:428
+msgid "Cannot read the video size of {}"
+msgstr "{}의 동영상 크기를 읽을 수 없습니다"
 
-#: mp3_mixdown.py:451
+#: mp3_mixdown.py:179
+msgid "Cathedral"
+msgstr "대성당"
+
+#: mp3_mixdown.py:999
 msgid "Center"
-msgstr "가운데"
+msgstr "중앙"
 
-#: convertVideo.py:207
+#: mp3Quality.py:106
+msgid "Change channel mode"
+msgstr "채널 모드 변경"
+
+#: mp3Quality.py:113
+msgid "Change sample frequency"
+msgstr "샘플 주파수 변경"
+
+#: mp3_mixdown.py:806
+msgid "Channel Tools (mono, stereo, swap sides)"
+msgstr "채널 도구(모노, 스테레오, 좌우 반전)"
+
+#: mp3Quality.py:108
+msgid "Channel mode:"
+msgstr "채널 모드:"
+
+#: convertVideo.py:230
 msgid "Channels:"
 msgstr "채널:"
 
-#: mp3Gain.py:210
+#: mp3Gain.py:230
 msgid "Check"
 msgstr "확인"
 
-#: record.py:396
-msgid "Choose a specific microphone if it is not on your system's default recording device, for example when the microphone is on a separate sound card."
-msgstr "시스템의 기본 녹음 장치에 마이크가 없는 경우 (예: 마이크가 별도의 사운드 카드에 연결된 경우) 사용할 특정 마이크를 선택하십시오."
+#: record.py:454
+msgid "Check a specific microphone if it is not your system's default recording device, for example when the microphone is on a separate sound card. Check more than one to record from several microphones at the same time; they are mixed together into a single microphone track."
+msgstr "시스템의 기본 녹음 장치가 아닌 특정 마이크(예: 별도의 사운드 카드에 있는 마이크)를 사용하려면 선택하세요. 여러 개를 선택하면 여러 마이크에서 동시에 녹음되며, 하나의 마이크 트랙으로 믹싱됩니다."
 
-#: resizeImage.py:501
+#: splitAlbumByTracks.py:645
+msgid "Checking fade outs..."
+msgstr "페이드 아웃 확인 중..."
+
+#: profiles.py:75
+msgid "Choose another name"
+msgstr "다른 이름 선택"
+
+#: resizeImage.py:514
 msgid "Choose output folder"
 msgstr "출력 폴더 선택"
 
-#: record.py:404
+#: record.py:463
 msgid "Choose which output device's audio to record, for example when speech and music play through different speakers than the system default."
 msgstr "(예: 음성과 음악이 시스템 기본값과 다른 스피커로 재생되는 경우 등) 녹음할 출력 장치의 오디오를 선택하십시오."
 
-#: mp3_mixdown.py:675
+#: mp3_mixdown.py:812
 msgid "Chorus"
 msgstr "코러스"
 
-#: mp3_mixdown.py:681
+#: mp3_mixdown.py:813
 msgid "Chorus Delay"
 msgstr "코러스 지연"
 
-#: mp3_mixdown.py:679
+#: mp3_mixdown.py:813
 msgid "Chorus Delay (ms):"
 msgstr "코러스 지연 시간(ms):"
 
-#: mp3_mixdown.py:44
+#: mp3_mixdown.py:58
 msgid "Cinematic Binaural Space"
 msgstr "시네마틱 바이노럴 공간"
 
-#: mp3_mixdown.py:136
+#: mp3_mixdown.py:150
 msgid "Classical"
 msgstr "클래식"
 
-#: mp3_mixdown.py:27
+#: mp3_mixdown.py:41
 msgid "Clean audio export with no added filters."
 msgstr "추가 필터 없이 오디오를 깨끗하게 내보냅니다."
 
-#: mp3Gain.py:206
+#: mp3Gain.py:226
 msgid "Clear Analysis"
 msgstr "분석 지우기"
 
-#: mp3Gain.py:234
-#: mp3_mixdown.py:822
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold"
+msgstr "클릭 감지 임계값"
+
+#: mp3_mixdown.py:725
+msgid "Click Detection Threshold (higher finds fewer clicks):"
+msgstr "클릭 감지 임계값(높을수록 클릭 감지 빈도가 줄어듦):"
+
+#: mp3_mixdown.py:723
+msgid "Click and Crackle Remover"
+msgstr "클릭 및 잡음 제거기"
+
+#: mp3_mixdown.py:173
+msgid "Clicks and crackle"
+msgstr "클릭 및 잡음"
+
+#: mp3_mixdown.py:173
+msgid "Clipping (distorted peaks)"
+msgstr "클리핑(왜곡된 피크)"
+
+#: mp3Gain.py:254
+#: mp3_mixdown.py:634
+#: splitAlbumByTracks.py:468
+#: splitTrackBySilent.py:274
 msgid "Close"
 msgstr "닫기"
 
-#: record.py:429
+#: record.py:490
 msgid "Communications"
 msgstr "통신"
 
-#: record.py:438
+#: record.py:499
 msgid "Communications requests Windows voice-processing features such as noise suppression, echo cancellation, and automatic gain control when supported by the operating system and audio driver."
 msgstr "통신은 운영 체제 및 오디오 드라이버에서 지원하는 경우 소음 억제, 에코 제거, 자동 이득 제어와 같은 Windows 음성 처리 기능을 요청합니다."
 
-#: resizeImage.py:816
-msgid "Complete!"
-msgstr "완료!"
-
-#: resizeImage.py:786
+#: resizeImage.py:755
 msgid "Completed"
 msgstr "완료됨"
 
-#: mp3_mixdown.py:769
+#: mp3_mixdown.py:902
+msgid "Compressor Attack"
+msgstr "컴프레서 어택"
+
+#: mp3_mixdown.py:905
+msgid "Compressor Knee"
+msgstr "컴프레서 무릎(니)"
+
+#: mp3_mixdown.py:904
+msgid "Compressor Makeup Gain"
+msgstr "컴프레서 메이크업 게인"
+
+#: mp3_mixdown.py:901
+msgid "Compressor Ratio"
+msgstr "컴프레서 비율(레이시오)"
+
+#: mp3_mixdown.py:903
+msgid "Compressor Release"
+msgstr "컴프레서 릴리즈"
+
+#: mp3_mixdown.py:900
 msgid "Compressor Threshold"
 msgstr "압축기 임계값"
 
-#: mp3_mixdown.py:767
+#: mp3_mixdown.py:900
 msgid "Compressor Threshold (dB):"
 msgstr "압축기 임계값 (dB):"
 
-#: convertAudio.py:179
-#: convertVideo.py:170
+#: mp3Quality.py:100
+msgid "Constant"
+msgstr "상수"
+
+#: mp3_mixdown.py:1382
+msgid "Continue anyway?"
+msgstr "그래도 계속하시겠습니까?"
+
+#: convertVideo.py:525
+msgid "Continue conversion"
+msgstr "변환 계속"
+
+#: convertAudio.py:194
+#: convertVideo.py:193
 msgid "Conversion Settings"
 msgstr "변환 설정"
 
-#: convertAudio.py:481
-msgid "Conversion complete for {}"
-msgstr "{} 변환 완료"
+#: conversionProgress.py:270
+msgid "Conversion canceled"
+msgstr "변환이 취소되었습니다."
 
-#: convertAudio.py:476
-#: convertAudio.py:902
-#: convertAudio.py:907
+#: convertMP3toMP4.py:373
 msgid "Conversion complete!"
 msgstr "변환이 완료되었습니다!"
 
-#: convertVideo.py:523
+#: convertMP3toMP4.py:375
 msgid "Conversion complete: {}"
 msgstr "변환 완료: {}"
 
-#: convertVideo.py:536
-msgid "Conversion failed"
-msgstr "변환 실패"
-
-#: convertVideo.py:526
-msgid "Conversion failed for {}: {}"
-msgstr "{} 변환 실패: {}"
-
-#: convertAudio.py:491
-#: convertAudio.py:913
+#: convertMP3toMP4.py:380
 msgid "Conversion failed."
 msgstr "변환에 실패했습니다."
 
-#: convertAudio.py:492
-#: convertAudio.py:914
+#: convertMP3toMP4.py:382
 msgid "Conversion failed: {}"
 msgstr "변환 실패: {}"
 
-#: convertAudio.py:238
-#: convertAudio.py:484
-#: convertAudio.py:493
-#: convertAudio.py:627
-#: convertAudio.py:908
-#: convertAudio.py:915
-#: convertVideo.py:230
+#: addonCore.py:467
+msgid "Conversion progress"
+msgstr "변환 진행 상태"
+
+#: conversionProgress.py:268
+msgid "Conversion stopped. The finished parts were kept. Convert this file again to continue."
+msgstr "변환이 중지되었습니다. 완료된 부분은 유지되었습니다. 이 파일을 다시 변환하여 계속하세요."
+
+#: convertAudio.py:264
+#: convertMP3toMP4.py:150
+#: convertMP3toMP4.py:367
+#: convertVideo.py:263
+#: mp3Quality.py:143
 msgid "Convert"
 msgstr "변환"
 
-#: __init__.py:268
-#: convertAudio.py:121
+#: addonCore.py:252
+#: addonCore.py:431
+#: convertAudio.py:127
 msgid "Convert Audio"
 msgstr "오디오 변환"
 
-#: convertAudio.py:134
+#: convertAudio.py:138
 msgid "Convert Audio: {} files"
 msgstr "오디오 변환: {}개 파일"
 
-#: __init__.py:270
-#: convertAudio.py:547
+#: addonCore.py:255
+#: addonCore.py:501
+#: convertMP3toMP4.py:59
 msgid "Convert MP3 to MP4"
 msgstr "MP3을 MP4로 변환"
 
-#: convertAudio.py:558
+#: convertMP3toMP4.py:73
 msgid "Convert MP3 to MP4: {}"
 msgstr "MP3을 MP4로 변환: {}"
 
-#: __init__.py:269
-#: convertVideo.py:98
+#: addonCore.py:253
+#: addonCore.py:443
+#: convertVideo.py:105
 msgid "Convert Video"
 msgstr "비디오 변환"
 
-#: convertVideo.py:111
+#: convertVideo.py:118
 msgid "Convert Video: {} files"
 msgstr "비디오 변환: {}개 파일"
 
-#: convertVideo.py:428
-msgid "Converting..."
-msgstr "변환 중..."
+#: convertVideo.py:254
+msgid "Convert in 5-minute parts so a long conversion can be continued later"
+msgstr "긴 변환을 나중에 이어서 할 수 있도록 5분 단위로 분할하여 변환"
 
-#: convertAudio.py:472
-#: convertAudio.py:898
+#: conversionProgress.py:41
+msgid "Converting"
+msgstr "변환 중"
+
+#: convertMP3toMP4.py:362
 msgid "Converting: {}%"
 msgstr "변환 중: {}%"
 
-#: merge.py:112
+#: merge.py:447
 msgid "Copy without re-encoding (faster)"
 msgstr "재인코딩 없이 복사 (더 빠름)"
 
-#: mp3Gain.py:517
-msgid "Could not analyze any of the selected files"
-msgstr "선택한 파일을 분석할 수 없습니다."
+#: splitAlbumByTracks.py:694
+msgid "Could not analyze the file: {}"
+msgstr "파일을 분석할 수 없습니다: {}"
 
-#: mp3Gain.py:402
-#: mp3Gain.py:413
+#: mp3Gain.py:431
+#: mp3Gain.py:444
 msgid "Could not analyze {}"
 msgstr "{}을(를) 분석할 수 없습니다."
 
-#: Trim.py:527
+#: mp3Gain.py:470
+msgid "Could not create the destination folder for {}"
+msgstr "{}의 대상 폴더를 만들 수 없습니다."
+
+#: update.py:255
+msgid "Could not download the update. Opening the releases page."
+msgstr "업데이트를 다운로드할 수 없습니다. 릴리스 페이지를 엽니다."
+
+#: Trim.py:881
 msgid "Could not play preview: {}"
 msgstr "미리 보기를 재생할 수 없습니다: {}"
 
-#: image.py:185
-#: video.py:153
-msgid "Could not read"
-msgstr "읽을 수 없습니다."
+#: mp3Gain.py:600
+#: mp3_mixdown.py:506
+msgid "Could not process any of the selected files"
+msgstr "선택한 파일을 처리할 수 없습니다."
 
-#: image.py:142
+#: image.py:201
 msgid "Could not read image dimensions"
 msgstr "이미지 크기를 읽을 수 없습니다."
 
-#: video.py:116
+#: audioExtract.py:194
+msgid "Could not read this file"
+msgstr "이 파일을 읽을 수 없습니다."
+
+#: video.py:109
 msgid "Could not read video dimensions"
 msgstr "동영상 크기를 읽을 수 없습니다."
 
-#: mp3Gain.py:452
+#: mp3Gain.py:505
 msgid "Created {name} at {target:.1f} dB"
 msgstr "{target:.1f} dB로 {name}을(를) 생성했습니다."
 
-#: mp3_mixdown.py:1168
+#: mp3_mixdown.py:1646
 msgid "Created {}"
 msgstr "{}을(를) 생성했습니다."
 
-#: resizeImage.py:165
+#: mp3_mixdown.py:593
+#: mp3_mixdown.py:927
+msgid "Creative"
+msgstr "크리에이티브"
+
+#: resizeImage.py:204
 msgid "Crop Image"
 msgstr "이미지 자르기"
 
-#: merge.py:91
+#: merge.py:426
 msgid "Cross-fade Duration (seconds):"
 msgstr "교차 페이드 지속 시간(초):"
 
-#: merge.py:83
+#: merge.py:418
 msgid "Cross-fade Settings"
-msgstr "Cross-fade Settings"
+msgstr "크로스페이드 설정"
 
-#: merge.py:184
+#: merge.py:734
 msgid "Cross-fade requires re-encoding mode"
-msgstr "Cross-fade requires re-encoding mode"
+msgstr "크로스페이드는 재인코딩 모드가 필요합니다"
 
-#: convertAudio.py:171
-#: convertVideo.py:157
+#: mp3_mixdown.py:183
+msgid "Cubic"
+msgstr "3차 곡선"
+
+#: convertAudio.py:186
+#: convertVideo.py:180
 msgid "Current File"
-msgstr "Current File"
+msgstr "현재 파일"
 
-#: resizeImage.py:243
+#: resizeImage.py:282
 msgid "Current file:"
-msgstr "Current file:"
+msgstr "현재 파일:"
 
-#: mp3_mixdown.py:543
+#: mp3_mixdown.py:908
+msgid "Curve:"
+msgstr "곡선:"
+
+#: profiles.py:49
+#: profiles.py:74
+msgid "Custom"
+msgstr "사용자 정의"
+
+#: mp3_mixdown.py:555
 msgid "Custom (use effect settings below)"
-msgstr "Custom (use effect settings below)"
+msgstr "사용자 지정 (아래 효과 설정 사용)"
 
-#: mp3_mixdown.py:75
+#: mp3_mixdown.py:1280
+msgid "Custom effect settings were reset"
+msgstr "사용자 지정 효과 설정이 초기화되었습니다"
+
+#: mp3_mixdown.py:721
+msgid "Cut Everything Below (Hz):"
+msgstr "아래 영역 자르기 (Hz):"
+
+#: mp3_mixdown.py:934
+msgid "Cutoff (Hz):"
+msgstr "차단 주파수 (Hz):"
+
+#: mp3_mixdown.py:89
 msgid "Cuts rumble below 80 Hz, lifts vocal presence around 2-4 kHz, gates out background noise between words, and applies a dynamic limiter for clear, consistent speech."
-msgstr "Cuts rumble below 80 Hz, lifts vocal presence around 2-4 kHz, gates out background noise between words, and applies a dynamic limiter for clear, consistent speech."
+msgstr "80Hz 이하의 저음 노이즈를 제거하고, 2~4kHz 대역의 음성 명료도를 높이며, 단어 사이의 배경 소음을 차단하고, 선명하고 일정한 음성을 위해 다이내믹 리미터를 적용합니다."
 
-#: convertAudio.py:605
-#: convertAudio.py:794
+#: convertMP3toMP4.py:128
 msgid "Cyan"
-msgstr "Cyan"
+msgstr "시안색"
 
-#: mp3_mixdown.py:109
+#: mp3_mixdown.py:123
 msgid "Dance / EDM"
-msgstr "Dance / EDM"
+msgstr "댄스 / EDM"
 
-#: record.py:428
+#: mp3_mixdown.py:727
+msgid "De-esser (Soften Harsh S Sounds)"
+msgstr "디에서 (거친 'ㅅ' 발음 부드럽게)"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency"
+msgstr "디에서 주파수"
+
+#: mp3_mixdown.py:729
+msgid "De-esser Frequency (0 low to 100 high):"
+msgstr "디에서 주파수 (낮음 0에서 높음 100):"
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity"
+msgstr "디에서 강도"
+
+#: mp3_mixdown.py:728
+msgid "De-esser Intensity (%):"
+msgstr "디에서 강도 (%):"
+
+#: record.py:489
 msgid "Default"
-msgstr "Default"
+msgstr "기본값"
 
-#: mp3_mixdown.py:876
+#: mp3_mixdown.py:821
+msgid "Delay (ms):"
+msgstr "지연 시간 (ms):"
+
+#: mp3_mixdown.py:822
+msgid "Delayed Side:"
+msgstr "지연된 측:"
+
+#: mp3_mixdown.py:455
 msgid "Delete"
-msgstr "Delete"
+msgstr "삭제"
 
-#: resizeImage.py:108
-#: resizeImage.py:294
+#: mp3_mixdown.py:1265
+msgid "Delete My Preset"
+msgstr "내 사전 설정 삭제"
+
+#: mp3_mixdown.py:1227
+msgid "Delete Preset"
+msgstr "사전 설정 삭제"
+
+#: mp3_mixdown.py:1229
+msgid "Delete Preset (none saved)"
+msgstr "사전 설정 삭제 (저장된 항목 없음)"
+
+#: resizeImage.py:147
+#: resizeImage.py:332
 msgid "Delete Selected Files"
 msgstr "선택한 파일 삭제"
 
-#: mp3Gain.py:192
+#: merge.py:869
+msgid "Delete Track"
+msgstr "트랙 삭제"
+
+#: profiles.py:32
+msgid "Delete profile"
+msgstr "프로필 삭제"
+
+#: mp3_mixdown.py:1265
+msgid "Delete the preset {}?"
+msgstr "{} 사전 설정을 삭제하시겠습니까?"
+
+#: mp3_mixdown.py:818
+msgid "Depth (%):"
+msgstr "깊이 (%):"
+
+#: mp3Gain.py:212
 msgid "Destination Folder"
 msgstr "대상 폴더"
 
-#: resizeImage.py:234
+#: splitAlbumByTracks.py:406
+#: splitTrackBySilent.py:212
+msgid "Detection"
+msgstr "감지"
+
+#: resizeImage.py:273
 msgid "Dimensions"
 msgstr "크기"
 
-#: mp3Gain.py:527
-#: mp3_mixdown.py:1184
+#: mp3_mixdown.py:755
+msgid "Direction"
+msgstr "방향"
+
+#: mp3_mixdown.py:752
+msgid "Direction:"
+msgstr "방향:"
+
+#: mp3Gain.py:598
+#: mp3Gain.py:602
+#: mp3_mixdown.py:503
 msgid "Done"
 msgstr "완료"
 
-#: mp3_mixdown.py:50
+#: conversionSummary.py:18
+msgid "Done: {name}, saved as {output}"
+msgstr "완료: {name}, {output}(으)로 저장됨"
+
+#: libInstaller.py:282
+msgid "Downloading audio libraries"
+msgstr "오디오 라이브러리 다운로드 중"
+
+#: update.py:244
+msgid "Downloading {name} {version}"
+msgstr "{name} {version} 다운로드 중"
+
+#: mp3_mixdown.py:64
 msgid "Dreamy Chorus & Wide"
 msgstr "몽환적 코러스 및 와이드"
 
-#: record.py:376
-msgid "Ducking &Attack Time (ms):"
-msgstr "더킹 및 어택 타임(ms):"
+#: mp3_mixdown.py:909
+msgid "Drive (dB):"
+msgstr "드라이브 (dB):"
 
-#: record.py:372
-msgid "Ducking &Level (dB):"
-msgstr "더킹 및 레벨(dB):"
-
-#: record.py:378
-msgid "Ducking &Release Time (ms):"
-msgstr "더킹 및 릴리즈 타임(ms):"
-
-#: record.py:374
-msgid "Ducking &Sensitivity Threshold (dB):"
-msgstr "더킹 및 감도 임계값(dB):"
-
-#: mp3_mixdown.py:63
+#: mp3_mixdown.py:77
 msgid "Dull, muffled ambience as if heard through a wall or in a tiled room."
 msgstr "벽 너머나 타일 방에서 들리는 것처럼 둔하고 먹먹한 분위기."
 
-#: merge.py:94
+#: merge.py:429
 msgid "Duration in seconds for cross-fading between tracks. Recommended value is 5 seconds."
 msgstr "트랙 간 교차 페이드 지속 시간(초)입니다. 권장 값은 5초입니다."
 
-#: convertVideo.py:160
+#: convertVideo.py:183
 msgid "Duration: ..."
 msgstr "지속 시간: ..."
 
-#: convertAudio.py:569
-#: splitAudio.py:66
+#: convertMP3toMP4.py:92
+#: splitAlbumByTracks.py:402
+#: splitAudio.py:69
 msgid "Duration: Calculating..."
 msgstr "지속 시간: 계산 중..."
 
-#: convertAudio.py:645
-#: convertVideo.py:272
-#: splitAudio.py:220
+#: splitAudio.py:145
+msgid "Duration: unknown"
+msgstr "지속 시간: 알 수 없음"
+
+#: convertMP3toMP4.py:169
+#: convertVideo.py:305
+#: splitAlbumByTracks.py:576
+#: splitAudio.py:147
 msgid "Duration: {}"
 msgstr "지속 시간: {}"
 
-#: mp3_mixdown.py:761
+#: mp3_mixdown.py:891
+msgid "Dynamic Normalizer (even out loud and quiet parts)"
+msgstr "동적 정규화 (큰 소리와 작은 소리 균일화)"
+
+#: mp3_mixdown.py:892
+msgid "Dynamic Normalizer Frame Length"
+msgstr "동적 정규화 프레임 길이"
+
+#: mp3_mixdown.py:893
+msgid "Dynamic Normalizer Maximum Gain"
+msgstr "동적 정규화 최대 게인"
+
+#: mp3_mixdown.py:592
+msgid "Dynamics"
+msgstr "다이내믹스"
+
+#: mp3_mixdown.py:883
 msgid "Dynamics && Limiter"
 msgstr "다이내믹스 및 리미터(&D)"
 
-#: mp3_mixdown.py:693
+#: splitAlbumByTracks.py:413
+msgid "E&xpected number of tracks (0 = not known, used in automatic mode):"
+msgstr "예상 트랙 수 (0 = 알 수 없음, 자동 모드에서 사용):"
+
+#: mp3_mixdown.py:825
 msgid "Echo Delay"
 msgstr "에코 지연"
 
-#: mp3_mixdown.py:691
+#: mp3_mixdown.py:825
 msgid "Echo Delay (ms):"
 msgstr "에코 지연(ms):"
 
-#: record.py:365
-msgid "Enable Auto-&Ducking (lower music while you speak)"
-msgstr "자동 더킹 사용(&D)(말할 때 음악 소리 줄이기)"
+#: mp3_mixdown.py:586
+msgid "Effect settings"
+msgstr "효과 설정"
 
-#: mp3_mixdown.py:612
+#: mp3_mixdown.py:584
+msgid "Effect settings (use Ctrl+Tab to change tab):"
+msgstr "효과 설정(탭을 변경하려면 Ctrl+Tab 사용):"
+
+#: mp3_mixdown.py:1295
+msgid "Effect summary"
+msgstr "효과 요약"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix"
+msgstr "효과 믹스"
+
+#: mp3_mixdown.py:835
+msgid "Effects Mix (% of Chorus, Modulation, Haas, Reverb, Room, Muffled, Frequency Shift):"
+msgstr "효과 믹스(코러스, 모듈레이션, 하스, 리버브, 룸, 머플드, 주파수 시프트의 %):"
+
+#: mp3_mixdown.py:216
+msgid "Effects Mix is 0 percent, so Chorus, Modulation, Haas, Reverb and Room effects will not be heard."
+msgstr "효과 믹스가 0퍼센트이므로 코러스, 모듈레이션, 하스, 리버브 및 룸 효과가 들리지 않습니다."
+
+#: mp3_mixdown.py:1383
+msgid "Effects that conflict"
+msgstr "충돌하는 효과"
+
+#: mp3_mixdown.py:782
 msgid "Enable Bass / Treble Equalization"
 msgstr "저음/고음 이퀄라이제이션 사용"
 
-#: merge.py:84
+#: merge.py:419
 msgid "Enable Cross-fade between tracks"
 msgstr "트랙 간 교차 페이드 사용"
 
-#: Trim.py:110
+#: Trim.py:365
 msgid "Enable Fade In/Out"
 msgstr "페이드 인/아웃 활성화"
 
-#: merge.py:85
-msgid "Enable smooth transitions between tracks by fading out the end of one track and fading in the beginning of the next"
-msgstr "한 트랙의 끝부분을 페이드 아웃하고 다음 트랙의 시작부분을 페이드 인하여 트랙 간 부드러운 전환 활성화"
+#: merge.py:445
+msgid "Encoding Method"
+msgstr "인코딩 방식"
 
-#: mp3_mixdown.py:444
+#: mp3_mixdown.py:992
+#: mp3_mixdown.py:1064
 msgid "End Second:"
 msgstr "끝 시간(초):"
 
-#: Trim.py:121
+#: Trim.py:376
 msgid "End Time (100% volume):"
 msgstr "끝 시간(100% 볼륨):"
 
-#: Trim.py:82
-#: Trim.py:136
+#: Trim.py:194
+msgid "End Time (cut off this much from the end of each file):"
+msgstr "종료 시간(각 파일의 끝에서 이만큼 잘라냄):"
+
+#: Trim.py:194
+#: Trim.py:323
+#: Trim.py:391
 msgid "End Time:"
 msgstr "끝 시간:"
 
-#: Trim.py:428
-#: Trim.py:567
+#: Trim.py:730
 msgid "End time cannot be greater than file duration"
 msgstr "끝 시간은 파일 길이보다 클 수 없습니다"
 
-#: mp3_mixdown.py:33
+#: mp3_mixdown.py:47
 msgid "Enhanced low frequencies with controlled peaks."
 msgstr "제어된 피크로 저주파수가 향상되었습니다."
 
-#: mp3_mixdown.py:610
+#: mp3_mixdown.py:780
 msgid "Equalization"
 msgstr "이퀄라이제이션"
 
-#: mp3_mixdown.py:543
+#: mp3_mixdown.py:590
+msgid "Equalizer"
+msgstr "이퀄라이저"
+
+#: mp3_mixdown.py:555
 msgid "Equalizer (choose a music style)"
 msgstr "이퀄라이저(음악 스타일 선택)"
 
-#: Trim.py:318
-#: Trim.py:358
-#: Trim.py:419
-#: Trim.py:425
-#: Trim.py:428
-#: Trim.py:442
-#: Trim.py:446
-#: Trim.py:450
-#: Trim.py:454
-#: Trim.py:459
-#: Trim.py:527
-#: Trim.py:529
-#: Trim.py:532
-#: Trim.py:534
-#: Trim.py:550
-#: Trim.py:557
-#: Trim.py:564
-#: Trim.py:567
-#: Trim.py:581
-#: Trim.py:585
-#: Trim.py:589
-#: Trim.py:640
-#: splitAudio.py:193
-#: splitAudio.py:227
-#: splitAudio.py:321
-#: splitAudio.py:325
-#: splitAudio.py:332
-#: splitAudio.py:338
-#: splitAudio.py:343
-#: splitAudio.py:359
+#: Trim.py:660
+#: resizeImage.py:93
+#: splitAudio.py:179
 msgid "Error"
 msgstr "오류"
 
-#: image.py:159
-msgid "Error getting image information"
-msgstr "이미지 정보를 가져오는 중 오류 발생"
+#: mp3_mixdown.py:184
+msgid "Error function"
+msgstr "오류 함수"
 
-#: video.py:133
+#: video.py:115
 msgid "Error getting video information"
 msgstr "비디오 정보를 가져오는 중 오류 발생"
 
-#: convertAudio.py:69
+#: mp3_mixdown.py:888
+msgid "Expander / Compand (Night Mode)"
+msgstr "익스팬더 / 컴파운드(야간 모드)"
+
+#: mp3_mixdown.py:183
+msgid "Exponential"
+msgstr "지수"
+
+#: addonCore.py:254
+#: addonCore.py:452
+#: audioExtract.py:123
+msgid "Extract Audio"
+msgstr "오디오 추출"
+
+#: audioExtract.py:258
+msgid "Extracting"
+msgstr "추출 중"
+
+#: convertAudio.py:74
 msgid "FLAC Compression:"
 msgstr "FLAC 압축:"
 
-#: Trim.py:116
+#: merge.py:384
+msgid "Fade &in (seconds):"
+msgstr "페이드 인(&i)(초):"
+
+#: Trim.py:371
 msgid "Fade In"
 msgstr "페이드 인"
 
-#: Trim.py:131
+#: Trim.py:386
 msgid "Fade Out"
 msgstr "페이드 아웃"
 
-#: Trim.py:106
+#: Trim.py:361
 msgid "Fade Settings"
 msgstr "페이드 설정"
 
-#: merge.py:100
+#: merge.py:389
+msgid "Fade o&ut (seconds):"
+msgstr "페이드 아웃(&u)(초):"
+
+#: merge.py:435
 msgid "Fade-in for Next Track (seconds):"
 msgstr "다음 트랙 페이드 인(초):"
 
-#: resizeImage.py:802
+#: resizeImage.py:762
 msgid "Failed"
 msgstr "실패함"
 
-#: mp3Gain.py:448
+#: mp3Gain.py:493
+msgid "Failed to apply gain to {name}: {reason}"
+msgstr "{name}에 게인을 적용하지 못했습니다: {reason}"
+
+#: mp3Gain.py:483
+#: mp3Gain.py:502
 msgid "Failed to apply gain to {}"
 msgstr "{}에 게인을 적용하지 못했습니다."
 
-#: convertAudio.py:762
-msgid "Failed to create file list: {}"
-msgstr "파일 목록을 생성하지 못했습니다: {}"
+#: convertMP3toMP4.py:311
+#: merge.py:1078
+msgid "Failed to create file list"
+msgstr "파일 목록을 만들지 못했습니다"
 
-#: Trim.py:357
-#: splitAudio.py:226
-msgid "Failed to get file duration: {}"
-msgstr "파일 재생 시간을 가져오는 데 실패했습니다: {}"
-
-#: __init__.py:520
+#: addonCore.py:545
 msgid "Failed to get image info: {}"
 msgstr "이미지 정보를 가져오는 데 실패했습니다: {}"
 
-#: __init__.py:532
+#: addonCore.py:557
 msgid "Failed to get video info: {}"
 msgstr "동영상 정보를 가져오는 데 실패했습니다: {}"
 
-#: Trim.py:50
-#: splitAudio.py:45
-msgid "Failed to load configuration: {}"
-msgstr "설정을 불러오는 데 실패했습니다: {}"
+#: addonCore.py:387
+msgid "Failed to open {name} dialog: {error}"
+msgstr "{name} 대화상자를 열지 못했습니다: {error}"
 
-#: __init__.py:420
-msgid "Failed to open Convert Audio dialog: {}"
-msgstr "오디오 변환 대화상자를 여는 데 실패했습니다: {}"
+#: mp3_mixdown.py:1506
+msgid "Failed to process {name}: {reason}"
+msgstr "{name} 처리에 실패했습니다: {reason}"
 
-#: __init__.py:465
-msgid "Failed to open Convert MP3 to MP4 dialog: {}"
-msgstr "MP3를 MP4로 변환 대화상자를 여는 데 실패했습니다: {}"
-
-#: __init__.py:435
-msgid "Failed to open Convert Video dialog: {}"
-msgstr "동영상 변환 대화상자를 여는 데 실패했습니다: {}"
-
-#: __init__.py:479
-msgid "Failed to open MP3 Gain dialog: {}"
-msgstr "MP3 음량 조절 대화상자를 여는 데 실패했습니다: {}"
-
-#: __init__.py:493
-msgid "Failed to open MP3 WAV Mixdown dialog: {}"
-msgstr "MP3 WAV 믹스다운 대화상자를 여는 데 실패했습니다: {}"
-
-#: __init__.py:405
-msgid "Failed to open Merge dialog: {}"
-msgstr "병합 대화상자를 여는 데 실패했습니다: {}"
-
-#: __init__.py:551
-msgid "Failed to open Record Settings: {}"
-msgstr "녹화 설정 열기 실패: {}"
-
-#: __init__.py:450
-msgid "Failed to open Resize Image dialog: {}"
-msgstr "이미지 크기 조절 대화상자 열기 실패: {}"
-
-#: __init__.py:508
-msgid "Failed to open Split Audio dialog: {}"
-msgstr "오디오 분할 대화상자 열기 실패: {}"
-
-#: __init__.py:390
-msgid "Failed to open Trim dialog: {}"
-msgstr "자르기 대화상자 열기 실패: {}"
-
-#: mp3Gain.py:387
-#: mp3_mixdown.py:1094
-#: mp3_mixdown.py:1171
+#: mp3_mixdown.py:1496
+#: mp3_mixdown.py:1515
 msgid "Failed to process {}"
 msgstr "{} 처리 실패"
 
-#: Trim.py:62
-#: splitAudio.py:57
-msgid "Failed to save configuration: {}"
-msgstr "설정 저장 실패: {}"
-
-#: splitAudio.py:447
+#: splitAudio.py:310
 msgid "Failed to split audio file"
 msgstr "오디오 파일 분할 실패"
 
-#: resizeImage.py:807
-msgid "Failed: {}"
-msgstr "실패: {}"
+#: splitAlbumByTracks.py:990
+msgid "Failed to split the audio file"
+msgstr "오디오 파일을 분할하지 못했습니다"
 
-#: Trim.py:214
-#: convertAudio.py:174
+#: splitTrackBySilent.py:790
+msgid "Failed to trim the audio files"
+msgstr "오디오 파일 다듬기에 실패했습니다"
+
+#: resizeImage.py:764
+msgid "Failed: {name} ({reason})"
+msgstr "실패: {name} ({reason})"
+
+#: conversionSummary.py:16
+msgid "Failed: {name}. {reason}"
+msgstr "실패: {name}. {reason}"
+
+#: mp3_mixdown.py:749
+#: mp3_mixdown.py:767
+msgid "Fast Speed"
+msgstr "빠른 속도"
+
+#: mp3_mixdown.py:765
+msgid "Fast Speed (fast-forward)"
+msgstr "빠른 속도 (빨리 감기)"
+
+#: mp3_mixdown.py:766
+msgid "Fast Speed ({low}x to {high}x):"
+msgstr "빠른 속도 ({low}배 ~ {high}배):"
+
+#: mp3_mixdown.py:753
+msgid "Fast-forward (normal direction)"
+msgstr "빨리 감기 (정방향)"
+
+#: Trim.py:479
+#: convertAudio.py:189
 msgid "File Duration: Calculating..."
 msgstr "파일 길이: 계산 중..."
 
-#: convertAudio.py:289
-#: convertAudio.py:318
+#: convertAudio.py:329
 msgid "File Duration: {}"
 msgstr "파일 길이: {}"
 
-#: resizeImage.py:235
+#: resizeImage.py:274
 msgid "File Size"
 msgstr "파일 크기"
 
-#: Trim.py:398
+#: Trim.py:625
 msgid "File duration: {duration}; Trim period: {period} seconds{fade_info}"
 msgstr "파일 길이: {duration}; 자르기 구간: {period}초{fade_info}"
 
-#: image.py:136
-#: image.py:185
-#: video.py:111
-#: video.py:153
+#: image.py:197
+#: video.py:105
 msgid "File not found"
 msgstr "파일을 찾을 수 없습니다"
 
-#: merge.py:271
+#: merge.py:1033
 msgid "File not found: {}"
 msgstr "파일을 찾을 수 없습니다: {}"
 
-#: convertAudio.py:165
-#: convertVideo.py:151
+#: mp3_mixdown.py:455
+#: resizeImage.py:332
+msgid "Files"
+msgstr "파일"
+
+#: convertAudio.py:180
+#: convertVideo.py:174
 msgid "Files to Convert"
 msgstr "변환할 파일"
 
-#: merge.py:62
+#: merge.py:349
+#: merge.py:876
 msgid "Files to Merge"
 msgstr "병합할 파일"
 
-#: mp3_mixdown.py:26
+#: Trim.py:298
+msgid "Files to Trim"
+msgstr "다듬을 파일"
+
+#: mp3Quality.py:90
+msgid "Files:"
+msgstr "파일:"
+
+#: resizeImage.py:778
+msgid "Finished with errors"
+msgstr "오류 발생됨"
+
+#: mp3_mixdown.py:177
+msgid "Flanger"
+msgstr "플랜저"
+
+#: mp3_mixdown.py:815
+msgid "Flanger / Phaser / Tremolo / Vibrato"
+msgstr "플랜저 / 페이저 / 트레몰로 / 비브라토"
+
+#: mp3_mixdown.py:40
 msgid "Flat / Default"
 msgstr "기본 / 평탄"
 
-#: mp3_mixdown.py:128
+#: mp3_mixdown.py:142
 msgid "Folk / Acoustic"
 msgstr "포크 / 어쿠스틱"
 
-#: resizeImage.py:118
+#: resizeImage.py:157
 msgid "For single file only"
 msgstr "단일 파일 전용"
 
-#: resizeImage.py:219
+#: resizeImage.py:258
 msgid "Format:"
 msgstr "형식:"
 
-#: convertVideo.py:162
+#: mp3_mixdown.py:892
+msgid "Frame Length (ms):"
+msgstr "프레임 길이 (ms):"
+
+#: convertVideo.py:185
 msgid "Frame rate: ..."
 msgstr "프레임 레이트: ..."
 
-#: convertVideo.py:278
+#: convertVideo.py:311
 msgid "Frame rate: {}"
 msgstr "프레임 레이트: {}"
 
-#: mp3_mixdown.py:451
+#: mp3_mixdown.py:940
+msgid "Frequency Shift"
+msgstr "주파수 편이"
+
+#: mp3_mixdown.py:939
+msgid "Frequency Shift (robot voice)"
+msgstr "주파수 편이 (로봇 목소리)"
+
+#: mp3Quality.py:115
+msgid "Frequency:"
+msgstr "주파수:"
+
+#: mp3_mixdown.py:999
 msgid "Full Left"
 msgstr "완전히 왼쪽"
 
-#: mp3_mixdown.py:451
+#: mp3_mixdown.py:999
 msgid "Full Right"
 msgstr "완전히 오른쪽"
 
-#: mp3_mixdown.py:581
+#: mp3_mixdown.py:886
+msgid "Gain (dB):"
+msgstr "이득 (dB):"
+
+#: merge.py:358
+msgid "Gap Between Tracks"
+msgstr "트랙 간 간격"
+
+#: mp3_mixdown.py:718
 msgid "Gate Threshold (dB):"
 msgstr "게이트 임계값 (dB):"
 
-#: mp3_mixdown.py:1123
+#: mp3_mixdown.py:1579
 msgid "Generating preview: {}"
 msgstr "미리 보기 생성 중: {}"
 
-#: resizeImage.py:210
-#: resizeImage.py:528
-#: resizeImage.py:693
-msgid "Good"
-msgstr "양호"
+#: mp3_mixdown.py:181
+msgid "Gentle (lower very quiet noise)"
+msgstr "부드럽게 (매우 작은 노이즈 낮추기)"
 
-#: convertAudio.py:605
-#: convertAudio.py:795
+#: resizeImage.py:249
+#: resizeImage.py:541
+msgid "Good"
+msgstr "좋음"
+
+#: convertMP3toMP4.py:128
 msgid "Gray"
 msgstr "회색"
 
-#: convertAudio.py:604
-#: convertAudio.py:790
+#: convertMP3toMP4.py:127
 msgid "Green"
 msgstr "녹색"
 
-#: resizeImage.py:149
+#: mp3_mixdown.py:821
+msgid "Haas Delay"
+msgstr "하스 지연"
+
+#: mp3_mixdown.py:191
+msgid "Haas Effect"
+msgstr "하스 효과"
+
+#: mp3_mixdown.py:820
+msgid "Haas Effect (wide stereo without an echo)"
+msgstr "하스 효과(에코 없는 넓은 스테레오)"
+
+#: mp3_mixdown.py:179
+msgid "Hall"
+msgstr "홀"
+
+#: resizeImage.py:188
 msgid "Height (pixels):"
 msgstr "높이(픽셀):"
 
-#: mp3_mixdown.py:650
+#: mp3_mixdown.py:789
 msgid "High Gain @ 8 kHz (dB):"
 msgstr "8 kHz 고주파 증폭 (dB):"
 
-#: mp3_mixdown.py:114
+#: mp3_mixdown.py:128
 msgid "Hip-Hop"
 msgstr "힙합"
 
-#: record.py:373
-msgid "How much the music is lowered by while you are speaking."
-msgstr "말할 때 음악이 낮아지는 정도입니다."
-
-#: record.py:379
-msgid "How quickly the music fades back up once you stop speaking."
-msgstr "말하기를 멈췄을 때 음악이 다시 커지는 속도입니다."
-
-#: record.py:377
-msgid "How quickly the music fades down once speech is detected."
-msgstr "음성이 감지되었을 때 음악이 작아지는 속도입니다."
-
-#: __init__.py:253
+#: addonCore.py:238
 msgid "Image Info"
 msgstr "이미지 정보"
 
-#: __init__.py:258
+#: addonCore.py:286
 msgid "Image Info: {info}"
 msgstr "이미지 정보: {info}"
 
-#: convertAudio.py:648
+#: convertMP3toMP4.py:172
 msgid "Image files (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
 msgstr "이미지 파일 (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp"
 
-#: resizeImage.py:830
+#: resizeImage.py:784
 msgid "Image processing complete! Check the output information list for results."
 msgstr "이미지 처리가 완료되었습니다! 결과는 출력 정보 목록을 확인하세요."
 
-#: mp3_mixdown.py:45
+#: resizeImage.py:780
+msgid "Image processing finished, {count} file(s) failed. Check the output information list for results."
+msgstr "이미지 처리가 완료되었습니다. {count}개의 파일 처리에 실패했습니다. 결과는 출력 정보 목록을 확인하세요."
+
+#: mp3_mixdown.py:59
 msgid "Immersive 3D headphone experience with real stereo width and warm reverb."
 msgstr "실제 스테레오 폭과 따뜻한 잔향이 있는 몰입형 3D 헤드폰 경험입니다."
 
-#: resizeImage.py:98
+#: splitAlbumByTracks.py:434
+msgid "Import &CUE sheet..."
+msgstr "CUE 시트 가져오기(&C)..."
+
+#: merge.py:640
+msgid "In {}, the end must come after the start."
+msgstr "{}에서 끝점은 시작점보다 뒤에 있어야 합니다."
+
+#: resizeImage.py:137
 msgid "Input Files"
 msgstr "입력 파일"
 
-#: Trim.py:442
-#: Trim.py:581
+#: mp3_mixdown.py:937
+msgid "Intensity:"
+msgstr "강도:"
+
+#: Trim.py:741
 msgid "Invalid fade-in range"
 msgstr "페이드인 범위가 잘못되었습니다"
 
-#: Trim.py:446
-#: Trim.py:585
+#: Trim.py:745
 msgid "Invalid fade-out range"
 msgstr "페이드아웃 범위가 잘못되었습니다"
 
-#: convertAudio.py:660
+#: convertMP3toMP4.py:184
 msgid "Invalid image file: {}"
 msgstr "잘못된 이미지 파일: {}"
 
-#: convertVideo.py:367
+#: convertVideo.py:422
 msgid "Invalid target size"
 msgstr "대상 크기가 잘못되었습니다"
 
-#: splitAudio.py:325
+#: splitAudio.py:200
 msgid "Invalid time format for track {:02d}"
 msgstr "트랙 {:02d}의 시간 형식이 잘못되었습니다"
 
-#: Trim.py:419
-#: Trim.py:557
-#: splitAudio.py:282
+#: Trim.py:711
+#: splitAudio.py:176
 msgid "Invalid time format. Use seconds (e.g., 10), MM:SS (e.g., 1:30), or HH:MM:SS (e.g., 1:30:45)"
 msgstr "시간 형식이 잘못되었습니다. 초(예: 10), MM:SS(예: 1:30), 또는 HH:MM:SS(예: 1:30:45)를 사용하세요"
 
-#: splitAudio.py:332
-msgid "Invalid time value for track {:02d}"
-msgstr "트랙 {:02d}의 시간 값이 잘못되었습니다"
-
-#: Trim.py:450
-#: Trim.py:589
+#: Trim.py:749
 msgid "Invalid time values"
 msgstr "시간 값이 잘못되었습니다"
 
-#: mp3_mixdown.py:121
+#: mp3_mixdown.py:135
 msgid "Jazz"
 msgstr "재즈"
 
-#: mp3Gain.py:187
+#: mp3Quality.py:108
+msgid "Joint Stereo"
+msgstr "조인트 스테레오"
+
+#: mp3Gain.py:202
 msgid "Keep in Same Folder"
 msgstr "동일한 폴더에 유지"
 
-#: splitAudio.py:343
+#: mp3Gain.py:208
+msgid "Keep the original &file names (save in a Gain subfolder)"
+msgstr "원본 파일 이름 유지(Gain 하위 폴더에 저장)(&F)"
+
+#: mp3_mixdown.py:746
+msgid "Keep the original pitch (key)"
+msgstr "원래 음고(키) 유지"
+
+#: mp3_mixdown.py:840
+msgid "Keep the singer's voice in the center (only the music moves)"
+msgstr "보컬을 중앙에 유지(음악만 이동)"
+
+#: mp3_mixdown.py:192
+msgid "Keep voice in the center"
+msgstr "보컬을 중앙에 유지"
+
+#: mp3_mixdown.py:905
+msgid "Knee Softness (dB, 9 is the default):"
+msgstr "무릎 부드러움(dB, 기본값은 9):"
+
+#: splitAudio.py:211
 msgid "Last track end time cannot exceed file duration"
 msgstr "마지막 트랙 종료 시간은 파일 길이를 초과할 수 없습니다."
 
-#: resizeImage.py:188
+#: mp3_mixdown.py:178
+msgid "Left"
+msgstr "왼쪽"
+
+#: resizeImage.py:227
 msgid "Left (pixels):"
 msgstr "왼쪽(픽셀):"
 
-#: mp3_mixdown.py:451
-#: mp3_mixdown.py:727
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
 msgid "Left to Right"
-msgstr "왼쪽에서 오른쪽"
+msgstr "왼쪽에서 오른쪽으로"
 
-#: mp3_mixdown.py:800
+#: splitAlbumByTracks.py:419
+#: splitTrackBySilent.py:223
+msgid "Level of complete silence at the e&nd of a track (dB, lower keeps more of a fade out):"
+msgstr "트랙 끝부분의 완전한 무음 레벨(dB, 낮을수록 페이드 아웃이 더 많이 유지됨)(&N):"
+
+#: mp3_mixdown.py:921
 msgid "Limit (dB):"
 msgstr "제한(dB):"
 
-#: mp3_mixdown.py:802
+#: mp3_mixdown.py:921
 msgid "Limiter Limit"
 msgstr "리미터 제한"
 
-#: resizeImage.py:156
+#: mp3_mixdown.py:911
+msgid "Lo-fi / Bitcrusher"
+msgstr "로파이 / 비트크러셔"
+
+#: mp3_mixdown.py:912
+msgid "Lo-fi Bit Depth"
+msgstr "로파이 비트 심도"
+
+#: mp3_mixdown.py:913
+msgid "Lo-fi Sample Reduction"
+msgstr "로파이 샘플 감소"
+
+#: mp3_mixdown.py:1221
+msgid "Load Preset"
+msgstr "프리셋 불러오기"
+
+#: mp3_mixdown.py:1223
+msgid "Load Preset (none saved)"
+msgstr "프리셋 불러오기(저장된 항목 없음)"
+
+#: merge.py:756
+msgid "Load Project..."
+msgstr "프로젝트 불러오기..."
+
+#: merge.py:816
+msgid "Load merge project"
+msgstr "병합 프로젝트 불러오기"
+
+#: mp3_mixdown.py:1239
+msgid "Loaded preset {}"
+msgstr "사전 설정 {}을(를) 불러왔습니다."
+
+#: resizeImage.py:195
 msgid "Lock Aspect Ratio"
 msgstr "가로세로 비율 유지"
 
-#: mp3_mixdown.py:724
+#: mp3_mixdown.py:839
+#: mp3_mixdown.py:1068
 msgid "Loop Direction:"
 msgstr "루프 방향:"
 
-#: convertAudio.py:592
+#: convertMP3toMP4.py:115
 msgid "Loop Duration (seconds):"
 msgstr "루프 지속 시간(초):"
 
-#: mp3_mixdown.py:717
+#: mp3_mixdown.py:1057
+msgid "Loop Section {}"
+msgstr "반복 구간 {}"
+
+#: mp3_mixdown.py:1070
+msgid "Loop Section {} Direction"
+msgstr "반복 구간 {} 방향"
+
+#: mp3_mixdown.py:1066
+msgid "Loop Section {} End Second"
+msgstr "반복 구간 {} 종료 초"
+
+#: mp3_mixdown.py:1080
+msgid "Loop Section {} Speed"
+msgstr "반복 구간 {} 속도"
+
+#: mp3_mixdown.py:1062
+msgid "Loop Section {} Start Second"
+msgstr "반복 구간 {} 시작 초"
+
+#: mp3_mixdown.py:838
+#: mp3_mixdown.py:1073
 msgid "Loop Speed (Hz):"
 msgstr "루프 속도(Hz):"
 
-#: convertAudio.py:63
-#: convertAudio.py:64
+#: mp3_mixdown.py:844
+msgid "Loop sections change the speed or turn the loop around for a time range. Outside the sections the loop above is used."
+msgstr "반복 구간은 특정 시간대의 속도를 변경하거나 재생 방향을 바꿉니다. 구간 바깥에서는 위의 전체 반복 설정이 사용됩니다."
+
+#: convertAudio.py:68
+#: convertAudio.py:69
 msgid "Lossless (16-bit PCM)"
 msgstr "무손실 (16비트 PCM)"
 
-#: convertAudio.py:108
-#: convertAudio.py:109
+#: convertAudio.py:113
+#: convertAudio.py:114
 msgid "Lossless (ALAC)"
 msgstr "무손실 (ALAC)"
 
-#: mp3_mixdown.py:775
+#: mp3_mixdown.py:794
+msgid "Loudness Contour (smile curve for quiet listening)"
+msgstr "라우드니스 곡선 (작은 소리 청취를 위한 스마일 곡선)"
+
+#: mp3_mixdown.py:795
+msgid "Loudness Contour Amount"
+msgstr "라우드니스 곡선 강도"
+
+#: mp3_mixdown.py:915
 msgid "Loudness Normalization (EBU R128)"
 msgstr "라우드니스 정규화 (EBU R128)"
 
-#: mp3_mixdown.py:782
+#: mp3_mixdown.py:916
 msgid "Loudness Normalization Target"
 msgstr "라우드니스 정규화 대상"
 
-#: mp3_mixdown.py:789
+#: mp3_mixdown.py:917
 msgid "Loudness Normalization True Peak"
 msgstr "라우드니스 정규화 트루 피크"
 
-#: mp3_mixdown.py:638
+#: mp3_mixdown.py:1541
+msgid "Loudness of {name}: before {before}, after {after} LUFS"
+msgstr "{name}의 라우드니스: 변경 전 {before}, 변경 후 {after} LUFS"
+
+#: mp3_mixdown.py:787
 msgid "Low Gain @ 100 Hz (dB):"
 msgstr "저음역 게인 @ 100 Hz (dB):"
 
-#: record.py:452
+#: record.py:513
 msgid "Lowers steady background noise picked up between spoken words. Only applies when Audio Processing is set to Default."
 msgstr "말하는 사이에 들어오는 지속적인 배경 소음을 줄입니다. 오디오 처리가 기본값으로 설정된 경우에만 적용됩니다."
 
-#: convertAudio.py:97
+#: convertAudio.py:102
 msgid "M4R Quality:"
 msgstr "M4R 품질:"
 
-#: mp3Gain.py:163
-msgid "MP3 Files"
-msgstr "MP3 파일"
-
-#: __init__.py:271
-#: mp3Gain.py:109
+#: addonCore.py:256
+#: addonCore.py:509
+#: mp3Gain.py:111
 msgid "MP3 Gain"
 msgstr "MP3 게인"
 
-#: mp3Gain.py:331
+#: mp3Gain.py:605
+msgid "MP3 Gain finished: {ok} done, {failed} failed"
+msgstr "MP3 Gain 완료: 성공 {ok}개, 실패 {failed}개"
+
+#: mp3Gain.py:353
 msgid "MP3 Gain is already processing files"
 msgstr "MP3 Gain이 이미 파일을 처리 중입니다."
 
-#: mp3Gain.py:532
+#: mp3Gain.py:607
 msgid "MP3 Gain processing complete"
 msgstr "MP3 Gain 처리가 완료되었습니다."
 
-#: mp3Gain.py:131
-#: mp3Gain.py:264
-#: mp3Gain.py:279
+#: mp3Gain.py:135
+#: mp3Gain.py:284
+#: mp3Gain.py:299
 msgid "MP3 Gain: {} files"
 msgstr "MP3 Gain: {}개 파일"
 
-#: record.py:413
-#: record.py:499
+#: record.py:472
+#: record.py:587
 msgid "MP3 Quality (kbps):"
 msgstr "MP3 음질 (kbps):"
 
-#: convertAudio.py:55
-#: convertAudio.py:195
+#: addonCore.py:257
+#: addonCore.py:516
+#: mp3Quality.py:67
+msgid "MP3 Quality Modifier"
+msgstr "MP3 품질 수정자"
+
+#: convertAudio.py:60
+#: convertAudio.py:210
 msgid "MP3 Quality:"
 msgstr "MP3 음질:"
 
-#: __init__.py:272
-#: mp3_mixdown.py:378
-msgid "MP3 WAV Mixdown"
-msgstr "MP3 WAV 믹스다운"
+#: mp3Gain.py:178
+msgid "MP3/WAV Files"
+msgstr "MP3/WAV 파일"
 
-#: mp3_mixdown.py:884
-#: mp3_mixdown.py:1117
-#: mp3_mixdown.py:1144
-msgid "MP3 WAV Mixdown is already processing files"
-msgstr "MP3 WAV 믹스다운이 이미 파일을 처리 중입니다."
-
-#: mp3_mixdown.py:1189
-msgid "MP3 WAV Mixdown processing complete"
-msgstr "MP3 WAV 믹스다운 처리가 완료되었습니다."
-
-#: mp3_mixdown.py:392
-#: mp3_mixdown.py:846
-#: mp3_mixdown.py:861
-#: mp3_mixdown.py:896
-msgid "MP3 WAV Mixdown: {} files"
-msgstr "MP3 WAV 믹스다운: {}개 파일"
-
-#: mp3Gain.py:256
-msgid "MP3 files (*.mp3)|*.mp3"
-msgstr "MP3 파일 (*.mp3)|*.mp3"
-
-#: mp3_mixdown.py:838
+#: mp3_mixdown.py:418
 msgid "MP3/WAV files (*.mp3;*.wav)|*.mp3;*.wav"
 msgstr "MP3/WAV 파일 (*.mp3;*.wav)|*.mp3;*.wav"
 
-#: convertAudio.py:605
-#: convertAudio.py:793
+#: convertMP3toMP4.py:128
 msgid "Magenta"
 msgstr "자홍색"
 
-#: merge.py:138
-#: merge.py:445
-#: merge.py:452
+#: mp3_mixdown.py:904
+msgid "Makeup Gain (dB):"
+msgstr "메이크업 게인 (dB):"
+
+#: mp3_mixdown.py:897
+msgid "Maximum Expansion (times):"
+msgstr "최대 확장 (배):"
+
+#: mp3_mixdown.py:893
+msgid "Maximum Gain (times):"
+msgstr "최대 게인 (배):"
+
+#: mp3_mixdown.py:1428
+#: mp3_mixdown.py:1532
+msgid "Measuring loudness: {}"
+msgstr "라우드니스 측정 중: {}"
+
+#: mp3_mixdown.py:179
+msgid "Medium Room"
+msgstr "중간 크기 방"
+
+#: addonCore.py:422
+#: merge.py:473
+#: merge.py:1217
 msgid "Merge"
 msgstr "병합"
 
-#: __init__.py:273
-#: merge.py:20
+#: addonCore.py:259
+#: merge.py:280
 msgid "Merge MP3"
 msgstr "MP3 병합"
 
-#: merge.py:110
-msgid "Merge Mode"
-msgstr "병합 모드"
-
-#: merge.py:444
+#: merge.py:1223
 msgid "Merge complete!"
 msgstr "병합이 완료되었습니다!"
 
-#: merge.py:450
+#: merge.py:1230
 msgid "Merge failed."
 msgstr "병합에 실패했습니다."
 
-#: merge.py:336
-#: merge.py:451
+#: merge.py:1232
 msgid "Merge failed: {}"
 msgstr "병합 실패: {}"
 
-#: merge.py:333
-msgid "Merge successful. Output saved to: {}"
-msgstr "병합 성공. 저장된 위치: {}"
+#: merge.py:765
+msgid "Merge projects (*.json)|*.json|Text files (*.txt)|*.txt"
+msgstr "프로젝트 병합 (*.json)|*.json|텍스트 파일 (*.txt)|*.txt"
 
-#: merge.py:437
+#: merge.py:817
+msgid "Merge projects (*.json;*.txt)|*.json;*.txt"
+msgstr "프로젝트 병합 (*.json;*.txt)|*.json;*.txt"
+
+#: merge.py:327
+msgid "Merge selected sections of tracks"
+msgstr "트랙의 선택한 구간 병합"
+
+#: merge.py:590
+msgid "Merge selected sections of tracks. Select a track, then set where its section starts and ends."
+msgstr "트랙의 선택한 구간 합치기. 트랙을 선택한 후 구간이 시작하고 끝나는 위치를 설정하세요."
+
+#: merge.py:1225
+msgid "Merge successful. Saved as: {}"
+msgstr "병합되었습니다. 저장 위치: {}"
+
+#: merge.py:327
+#: merge.py:589
+msgid "Merge whole tracks"
+msgstr "전체 트랙 병합"
+
+#: merge.py:592
+msgid "Merge with a fade at each section. Select a track, then set its section and its fade in and fade out."
+msgstr "각 섹션에서 페이드와 함께 병합. 트랙을 선택한 후 섹션, 페이드 인 및 페이드 아웃을 설정하세요."
+
+#: merge.py:328
+msgid "Merge with fade at each section"
+msgstr "각 섹션마다 페이드로 병합"
+
+#: merge.py:328
+msgid "Merge with gap or silence between tracks"
+msgstr "트랙 간 공백 또는 무음 추가하여 병합"
+
+#: merge.py:591
+msgid "Merge with silence between tracks. Set how many seconds of silence to leave between the tracks."
+msgstr "트랙 사이의 무음 유지 병합. 트랙 사이에 남길 무음 시간을 초 단위로 설정합니다."
+
+#: merge.py:1209
 msgid "Merging: {}%"
 msgstr "병합 중: {}%"
 
-#: mp3_mixdown.py:146
+#: mp3_mixdown.py:160
 msgid "Metal"
 msgstr "메탈"
 
-#: record.py:393
-msgid "Microphone &Device:"
-msgstr "마이크 및 장치(&D):"
-
-#: record.py:356
+#: record.py:417
 msgid "Microphone Only"
 msgstr "마이크만"
 
-#: mp3_mixdown.py:644
+#: record.py:485
+msgid "Microphone Volume"
+msgstr "마이크 음량"
+
+#: mp3_mixdown.py:788
 msgid "Mid Gain @ 1 kHz (dB):"
 msgstr "1 kHz에서의 중음역 게인 (dB):"
 
-#: mp3Gain.py:218
+#: addonCore.py:258
+#: addonCore.py:524
+#: mp3_mixdown.py:258
+msgid "Mixdown"
+msgstr "믹스다운"
+
+#: mp3_mixdown.py:510
+msgid "Mixdown finished: {ok} done, {failed} failed"
+msgstr "믹스다운 완료: {ok}개 성공, {failed}개 실패"
+
+#: mp3_mixdown.py:460
+#: mp3_mixdown.py:1558
+#: mp3_mixdown.py:1611
+msgid "Mixdown is already processing files"
+msgstr "믹스다운이 이미 파일을 처리 중입니다"
+
+#: mp3_mixdown.py:512
+msgid "Mixdown processing complete"
+msgstr "믹스다운 처리가 완료되었습니다"
+
+#: mp3_mixdown.py:287
+#: mp3_mixdown.py:426
+#: mp3_mixdown.py:441
+#: mp3_mixdown.py:472
+msgid "Mixdown: {} files"
+msgstr "믹스다운: {}개 파일"
+
+#: merge.py:330
+msgid "Mode"
+msgstr "모드"
+
+#: mp3Quality.py:100
+msgid "Mode:"
+msgstr "모드:"
+
+#: mp3Gain.py:238
 msgid "Modify Gain"
 msgstr "게인 수정"
 
-#: merge.py:68
+#: mp3_mixdown.py:818
+msgid "Modulation Depth"
+msgstr "변조 깊이"
+
+#: mp3_mixdown.py:817
+msgid "Modulation Rate"
+msgstr "변조율"
+
+#: mp3Quality.py:105
+msgid "Modus"
+msgstr "모두스"
+
+#: mp3Quality.py:108
+#: mp3Quality.py:126
+msgid "Mono"
+msgstr "모노"
+
+#: mp3_mixdown.py:176
+msgid "Mono to Stereo (same sound in both ears)"
+msgstr "모노를 스테레오로 (양쪽 귀에 같은 소리)"
+
+#: mp3_mixdown.py:210
+msgid "More than one speed effect is on; together they change the speed {factor:.2f} times."
+msgstr "둘 이상의 속도 효과가 켜져 있어, 함께 적용되어 속도가 {factor:.2f}배 변경됩니다."
+
+#: merge.py:868
 msgid "Move Down"
 msgstr "아래로 이동"
 
-#: merge.py:67
+#: merge.py:867
 msgid "Move Up"
 msgstr "위로 이동"
 
-#: mp3_mixdown.py:706
+#: merge.py:978
+msgid "Moved down to position {}"
+msgstr "{} 위치로 아래로 이동함"
+
+#: merge.py:968
+msgid "Moved up to position {}"
+msgstr "{} 위치로 위로 이동함"
+
+#: mp3_mixdown.py:832
 msgid "Muffle Cutoff"
 msgstr "먹먹함 차단 주파수"
 
-#: mp3_mixdown.py:703
+#: mp3_mixdown.py:832
 msgid "Muffle Cutoff (Hz):"
 msgstr "먹먹함 차단 주파수 (Hz):"
 
-#: mp3_mixdown.py:62
-#: mp3_mixdown.py:699
+#: mp3_mixdown.py:76
+#: mp3_mixdown.py:831
 msgid "Muffled Room (Pub / Bathroom)"
 msgstr "먹먹한 공간 (술집 / 화장실)"
 
-#: mp3_mixdown.py:80
+#: mp3_mixdown.py:827
+msgid "Multi-Room Reverb"
+msgstr "멀티룸 리버브"
+
+#: convertAudio.py:250
+#: mp3Quality.py:127
+msgid "Music"
+msgstr "음악"
+
+#: mp3_mixdown.py:94
 msgid "Music Master"
 msgstr "뮤직 마스터"
 
-#: mp3_mixdown.py:552
+#: mp3_mixdown.py:564
 msgid "Music Style"
 msgstr "음악 스타일"
 
-#: mp3_mixdown.py:550
+#: mp3_mixdown.py:562
 msgid "Music Style:"
 msgstr "음악 스타일:"
 
-#: mp3Gain.py:281
-msgid "No MP3 files found in the selected folder."
-msgstr "선택한 폴더에서 MP3 파일을 찾을 수 없습니다."
+#: mp3_mixdown.py:1242
+msgid "Name for this preset:"
+msgstr "이 프리셋의 이름:"
 
-#: mp3_mixdown.py:863
+#: mp3_mixdown.py:181
+msgid "Night Mode (quiet parts up, loud parts down)"
+msgstr "야간 모드 (작은 소리는 키우고, 큰 소리는 줄임)"
+
+#: mp3_mixdown.py:175
+msgid "Nightcore (faster and higher)"
+msgstr "나이트코어 (빠르고 높게)"
+
+#: mp3_mixdown.py:773
+msgid "Nightcore / Slowed (pitch follows speed)"
+msgstr "나이트코어 / 슬로우 (속도에 음높이 연동)"
+
+#: mp3_mixdown.py:775
+msgid "Nightcore Amount"
+msgstr "나이트코어 정도"
+
+#: mp3_mixdown.py:771
+msgid "Nightcore and Slowed"
+msgstr "나이트코어 및 슬로우"
+
+#: mp3Gain.py:301
+#: mp3_mixdown.py:443
 msgid "No MP3 or WAV files found in the selected folder."
 msgstr "선택한 폴더에서 MP3 또는 WAV 파일을 찾을 수 없습니다."
 
-#: image.py:165
-#: video.py:138
+#: audioExtract.py:196
+msgid "No audio"
+msgstr "오디오 없음"
+
+#: merge.py:952
+msgid "No audio files were found in that folder."
+msgstr "해당 폴더에서 오디오 파일을 찾을 수 없습니다."
+
+#: mp3_mixdown.py:1290
+msgid "No effects are switched on."
+msgstr "켜진 효과가 없습니다."
+
+#: record.py:366
+msgid "No file saved"
+msgstr "저장된 파일 없음"
+
+#: image.py:228
+#: video.py:142
 msgid "No files selected"
 msgstr "선택된 파일 없음"
 
-#: mp3_mixdown.py:570
+#: mp3Quality.py:250
+msgid "No new files found"
+msgstr "새로운 파일을 찾지 못했습니다."
+
+#: splitTrackBySilent.py:471
+msgid "No silence to trim was found with these settings."
+msgstr "이 설정으로는 자를 수 있는 무음 구간을 찾을 수 없습니다."
+
+#: splitAlbumByTracks.py:747
+msgid "No silent gaps found"
+msgstr "무음 구간을 찾지 못했습니다."
+
+#: splitAlbumByTracks.py:748
+msgid "No silent gaps were found in this file. Try a higher silence level, or set the minimum silence to 0.5."
+msgstr "이 파일에서 무음 구간을 찾지 못했습니다. 더 높은 무음 단계를 시도하거나 최소 무음을 0.5로 설정하세요."
+
+#: splitTrackBySilent.py:610
+msgid "No track has silence to trim."
+msgstr "자를 무음이 있는 트랙이 없습니다."
+
+#: merge.py:936
+msgid "No track was added"
+msgstr "추가된 트랙이 없습니다."
+
+#: splitAlbumByTracks.py:726
+msgid "No usable tracks were found in this CUE sheet for this file."
+msgstr "이 CUE 시트에서 이 파일에 사용할 수 있는 트랙을 찾지 못했습니다."
+
+#: mp3_mixdown.py:588
+msgid "Noise"
+msgstr "노이즈"
+
+#: mp3_mixdown.py:715
 msgid "Noise Floor Level"
 msgstr "노이즈 플로어 레벨"
 
-#: mp3_mixdown.py:568
+#: mp3_mixdown.py:715
 msgid "Noise Floor Level (dB):"
 msgstr "노이즈 플로어 레벨(dB):"
 
-#: mp3_mixdown.py:577
+#: mp3_mixdown.py:717
 msgid "Noise Gate (Cut Background Noise Between Words)"
 msgstr "노이즈 게이트(단어 사이의 배경 소음 제거)"
 
-#: mp3_mixdown.py:583
+#: mp3_mixdown.py:718
 msgid "Noise Gate Threshold"
 msgstr "노이즈 게이트 임계값"
 
-#: mp3_mixdown.py:562
+#: mp3_mixdown.py:204
+msgid "Noise Gate and Expander both lower quiet sounds, so they may cut them twice."
+msgstr "노이즈 게이트와 익스팬더 모두 조용한 소리를 낮추므로 소리가 두 번 잘릴 수 있습니다."
+
+#: mp3_mixdown.py:712
 msgid "Noise Reduction"
 msgstr "노이즈 감소"
 
-#: mp3_mixdown.py:564
+#: mp3_mixdown.py:714
 msgid "Noise Reduction / Suppression (ANR)"
 msgstr "노이즈 감소 / 억제 (ANR)"
 
-#: convertAudio.py:604
-#: convertAudio.py:608
-#: convertAudio.py:715
+#: convertMP3toMP4.py:127
+#: convertMP3toMP4.py:131
+#: convertMP3toMP4.py:292
 msgid "None"
 msgstr "없음"
 
-#: resizeImage.py:210
-#: resizeImage.py:212
-#: resizeImage.py:527
-#: resizeImage.py:528
-#: resizeImage.py:694
-#: resizeImage.py:698
-msgid "Normal"
-msgstr "보통"
+#: Trim.py:1018
+msgid "None of the selected files can be trimmed with these settings."
+msgstr "선택한 파일 중 이 설정으로 자를 수 있는 파일이 없습니다."
 
-#: mp3_mixdown.py:69
+#: merge.py:834
+msgid "None of the tracks of this project could be found."
+msgstr "이 프로젝트의 트랙을 찾을 수 없습니다."
+
+#: resizeImage.py:249
+#: resizeImage.py:251
+#: resizeImage.py:540
+#: resizeImage.py:541
+msgid "Normal"
+msgstr "일반"
+
+#: mp3_mixdown.py:83
 msgid "Normalizes loudness to the international streaming/broadcast standard (-16 LUFS, -1.5 dBTP true peak) so exports sound consistent on YouTube and podcast platforms."
 msgstr "유튜브 및 팟캐스트 플랫폼에서 일관된 소리가 나도록 국제 스트리밍/방송 표준(-16 LUFS, -1.5 dBTP 트루 피크)에 맞춰 음량을 표준화합니다."
 
-#: record.py:479
+#: record.py:546
 msgid "Not available - check libs/recorder_backend.py"
 msgstr "사용할 수 없음 - libs/recorder_backend.py를 확인하세요."
 
-#: Trim.py:196
+#: Trim.py:451
 msgid "Note: Video trimming preserves original quality by default. No re-encoding is performed."
 msgstr "참고: 비디오 자르기는 기본적으로 원본 품질을 유지합니다. 재인코딩이 수행되지 않습니다."
 
-#: record.py:495
+#: record.py:583
 msgid "Note: WAV format uses uncompressed audio"
 msgstr "참고: WAV 형식은 압축되지 않은 오디오를 사용합니다."
 
-#: convertAudio.py:221
+#: convertAudio.py:236
 msgid "Note: You can now convert files to the same format (e.g., MP3 to MP3) to change quality, volume, or sample rate."
 msgstr "참고: 이제 품질, 볼륨 또는 샘플 레이트를 변경하기 위해 파일을 동일한 형식(예: MP3에서 MP3로)으로 변환할 수 있습니다."
 
-#: mp3_mixdown.py:746
+#: Trim.py:725
+msgid "Nothing is left of this file after applying the common start and end time."
+msgstr "공통 시작 및 종료 시간을 적용한 후 이 파일에 남은 내용이 없습니다."
+
+#: mp3_mixdown.py:851
+msgid "Number of Loop Sections"
+msgstr "반복 구간 수"
+
+#: mp3_mixdown.py:848
+msgid "Number of Loop Sections (0 = one steady loop):"
+msgstr "반복 구간 수(0 = 단일 고정 반복):"
+
+#: mp3_mixdown.py:868
 msgid "Number of Sections"
 msgstr "섹션 수"
 
-#: mp3_mixdown.py:743
+#: mp3_mixdown.py:865
 msgid "Number of Sections:"
-msgstr "Number of Sections:"
+msgstr "구간 수:"
 
 #: splitAudio.py:75
 msgid "Number of tracks:"
-msgstr "Number of tracks:"
+msgstr "트랙 수:"
 
-#: convertAudio.py:83
+#: convertAudio.py:88
 msgid "OGG Quality:"
-msgstr "OGG Quality:"
+msgstr "OGG 품질:"
 
-#: convertAudio.py:90
+#: convertVideo.py:533
+msgid "Only the unfinished conversions will run now. Convert the other files again afterwards."
+msgstr "이제 미완료된 변환만 실행됩니다. 다른 파일들은 나중에 다시 변환하세요."
+
+#: profiles.py:92
+msgid "Only your own profiles can be deleted"
+msgstr "자신의 프로필만 삭제할 수 있습니다."
+
+#: convertAudio.py:95
 msgid "Opus Quality:"
-msgstr "Opus Quality:"
+msgstr "Opus 품질:"
 
-#: convertAudio.py:605
-#: convertAudio.py:796
+#: convertMP3toMP4.py:128
 msgid "Orange"
-msgstr "Orange"
+msgstr "주황색"
 
-#: resizeImage.py:115
+#: convertAudio.py:17
+msgid "Original audio (no re-encoding)"
+msgstr "원본 오디오(재인코딩 없음)"
+
+#: resizeImage.py:154
 msgid "Output Filename Pattern:"
-msgstr "Output Filename Pattern:"
+msgstr "출력 파일 이름 패턴:"
 
-#: Trim.py:206
-#: merge.py:76
+#: Trim.py:461
+#: merge.py:411
 msgid "Output Filename:"
-msgstr "Output Filename:"
+msgstr "출력 파일 이름:"
 
-#: convertAudio.py:183
-#: convertVideo.py:173
+#: convertAudio.py:198
+#: convertVideo.py:196
 msgid "Output Format:"
-msgstr "Output Format:"
+msgstr "출력 형식:"
 
-#: resizeImage.py:231
+#: resizeImage.py:270
 msgid "Output Information"
-msgstr "Output Information"
+msgstr "출력 정보"
 
-#: resizeImage.py:233
+#: resizeImage.py:272
 msgid "Output Name"
-msgstr "Output Name"
+msgstr "출력 이름"
 
-#: Trim.py:72
+#: Trim.py:461
+msgid "Output Names (automatic):"
+msgstr "출력 이름(자동):"
+
+#: Trim.py:313
 msgid "Output Type"
 msgstr "출력 유형"
 
-#: resizeImage.py:124
+#: resizeImage.py:163
 msgid "Output folder:"
 msgstr "출력 폴더:"
 
-#: mp3_mixdown.py:462
+#: merge.py:420
+msgid "Overlap the end of each track with the beginning of the next: the first track fades out while the next one plays"
+msgstr "각 트랙의 끝을 다음 트랙의 시작과 겹치기: 첫 번째 트랙이 페이드 아웃되는 동안 다음 트랙이 재생됨"
+
+#: mp3_mixdown.py:1010
 msgid "Pan Amount (%):"
 msgstr "패닝 양 (%):"
 
-#: mp3_mixdown.py:448
+#: mp3_mixdown.py:996
 msgid "Pan Direction:"
 msgstr "패닝 방향:"
 
-#: mp3_mixdown.py:652
+#: mp3_mixdown.py:212
+msgid "Panning sections are counted on the timeline after speed, rewind or silence trimming, not on the original file."
+msgstr "패닝 구간은 원본 파일이 아닌, 속도, 되감기 또는 무음 자르기 작업 이후의 타임라인을 기준으로 계산됩니다."
+
+#: mp3_mixdown.py:789
 msgid "Parametric EQ High Gain"
 msgstr "파라메트릭 이퀄라이저 고주파 게인"
 
-#: mp3_mixdown.py:640
+#: mp3_mixdown.py:787
 msgid "Parametric EQ Low Gain"
 msgstr "파라메트릭 이퀄라이저 저주파 게인"
 
-#: mp3_mixdown.py:646
+#: mp3_mixdown.py:788
 msgid "Parametric EQ Mid Gain"
 msgstr "파라메트릭 이퀄라이저 중주파 게인"
 
-#: convertAudio.py:333
-#: convertAudio.py:415
-#: convertAudio.py:700
-#: convertAudio.py:824
-#: merge.py:235
-#: merge.py:274
+#: conversionProgress.py:74
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:235
+#: convertMP3toMP4.py:317
+#: merge.py:1004
+#: merge.py:1085
 msgid "Pause"
 msgstr "일시 정지"
 
-#: convertAudio.py:339
-#: convertAudio.py:706
-#: merge.py:241
+#: conversionProgress.py:243
+#: convertMP3toMP4.py:228
+msgid "Pause is not available for this conversion"
+msgstr "이 변환에서는 일시 정지를 사용할 수 없습니다."
+
+#: merge.py:997
+msgid "Pause is not available for this merge"
+msgstr "이 병합에서는 일시 정지를 사용할 수 없습니다."
+
+#: conversionProgress.py:234
+msgid "Pause is not available right now"
+msgstr "현재 일시 중지를 사용할 수 없습니다"
+
+#: conversionProgress.py:247
+msgid "Paused"
+msgstr "일시 중지됨"
+
+#: convertMP3toMP4.py:233
+#: merge.py:1002
 msgid "Paused."
 msgstr "일시 정지됨."
 
-#: convertAudio.py:574
+#: mp3_mixdown.py:896
+msgid "Peak Level (%):"
+msgstr "피크 레벨 (%):"
+
+#: mp3_mixdown.py:177
+msgid "Phaser"
+msgstr "페이저"
+
+#: convertMP3toMP4.py:97
 msgid "Photo List"
 msgstr "사진 목록"
 
-#: mp3_mixdown.py:1131
+#: Trim.py:883
+msgid "Playing a {} second preview"
+msgstr "{}초 미리 보기 재생 중"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the beginning of the track"
+msgstr "트랙의 시작 부분 재생 중"
+
+#: splitTrackBySilent.py:591
+msgid "Playing the end of the track"
+msgstr "트랙의 끝 부분 재생 중"
+
+#: merge.py:720
+msgid "Playing the section"
+msgstr "구간 재생 중"
+
+#: splitAlbumByTracks.py:857
+msgid "Playing {seconds} seconds of track {number}"
+msgstr "트랙 {number}의 {seconds}초 재생 중"
+
+#: mp3_mixdown.py:1604
 msgid "Playing {}-second preview"
 msgstr "{}-초 미리 듣기 재생 중"
 
-#: mp3_mixdown.py:57
+#: mp3_mixdown.py:1602
+msgid "Playing {}-second preview of the original"
+msgstr "원본의 {}-초 미리 보기 재생 중"
+
+#: mp3_mixdown.py:71
 msgid "Plays audio backward at an increased tempo."
 msgstr "오디오를 빠른 속도로 거꾸로 재생합니다."
 
-#: merge.py:251
+#: mp3Gain.py:372
+msgid "Please choose a destination folder, or turn on Keep in Same Folder."
+msgstr "대상 폴더를 선택하거나 '원본 폴더에 유지'를 켜세요."
+
+#: merge.py:1019
 msgid "Please enter an output filename."
 msgstr "출력 파일 이름을 입력하세요."
 
-#: splitAudio.py:321
+#: resizeImage.py:645
+msgid "Please enter an output folder"
+msgstr "출력 폴더를 입력하세요."
+
+#: record.py:651
+msgid "Please enter the full path of the destination folder."
+msgstr "대상 폴더의 전체 경로를 입력하세요."
+
+#: splitAudio.py:195
 msgid "Please fill in all time entries"
 msgstr "모든 시간 항목을 채워주세요."
 
-#: mp3Gain.py:334
-msgid "Please select MP3 files first, using the Browse button."
-msgstr "먼저 찾아보기 버튼을 사용하여 MP3 파일을 선택하세요."
+#: mp3Gain.py:356
+msgid "Please select MP3 or WAV files first, using the Browse button."
+msgstr "찾아보기 버튼을 사용하여 먼저 MP3 또는 WAV 파일을 선택해 주세요."
 
-#: __init__.py:454
+#: addonCore.py:496
 msgid "Please select an MP3 file first."
 msgstr "먼저 MP3 파일을 선택하세요."
 
-#: __init__.py:497
+#: addonCore.py:528
 msgid "Please select an audio file first"
 msgstr "먼저 오디오 파일을 선택하세요."
 
-#: __init__.py:379
+#: addonCore.py:408
 msgid "Please select an audio or video file first"
 msgstr "먼저 오디오 또는 비디오 파일을 선택하세요."
 
-#: __init__.py:394
+#: addonCore.py:417
 msgid "Please select at least 2 MP3 files first."
 msgstr "먼저 2개 이상의 MP3 파일을 선택하세요."
 
-#: merge.py:247
+#: merge.py:1015
 msgid "Please select at least 2 files"
 msgstr "파일을 2개 이상 선택하세요"
 
-#: mp3_mixdown.py:1114
-#: mp3_mixdown.py:1141
+#: mp3_mixdown.py:1555
+#: mp3_mixdown.py:1608
 msgid "Please select at least one MP3 or WAV file first."
 msgstr "먼저 하나 이상의 MP3 또는 WAV 파일을 선택해 주세요."
 
-#: convertAudio.py:716
+#: convertMP3toMP4.py:293
 msgid "Please select at least one photo or choose a background color."
 msgstr "사진을 하나 이상 선택하거나 배경색을 선택해 주세요."
 
-#: __init__.py:409
+#: addonCore.py:426
 msgid "Please select audio or video files first."
 msgstr "먼저 오디오 또는 비디오 파일을 선택해 주세요."
 
-#: __init__.py:439
-#: __init__.py:512
+#: addonCore.py:487
+#: addonCore.py:537
 msgid "Please select image files first."
 msgstr "먼저 이미지 파일을 선택해 주세요."
 
-#: __init__.py:424
-#: __init__.py:524
+#: addonCore.py:435
+#: addonCore.py:447
+#: addonCore.py:549
 msgid "Please select video files first."
 msgstr "먼저 비디오 파일을 선택해 주세요."
 
-#: mp3_mixdown.py:74
+#: merge.py:653
+msgid "Please wait until the current work is finished."
+msgstr "현재 작업이 완료될 때까지 기다려 주세요."
+
+#: merge.py:761
+#: merge.py:803
+#: merge.py:813
+msgid "Please wait until the merge is finished."
+msgstr "병합이 완료될 때까지 기다려 주세요."
+
+#: mp3_mixdown.py:88
 msgid "Podcast Clarity"
 msgstr "팟캐스트 선명도"
 
-#: mp3_mixdown.py:99
+#: mp3_mixdown.py:113
 msgid "Pop"
 msgstr "팝"
 
-#: mp3_mixdown.py:541
-#: mp3_mixdown.py:545
+#: Trim.py:849
+#: merge.py:686
+#: splitAlbumByTracks.py:820
+#: splitTrackBySilent.py:561
+msgid "Preparing preview..."
+msgstr "미리보기 준비 중..."
+
+#: mp3_mixdown.py:553
+#: mp3_mixdown.py:557
 msgid "Preset"
 msgstr "사전 설정"
 
-#: Trim.py:216
+#: mp3_mixdown.py:576
+msgid "Preset &Actions"
+msgstr "사전 설정 및 작업(&A)"
+
+#: mp3_mixdown.py:1232
+msgid "Preset Actions"
+msgstr "사전 설정 작업"
+
+#: mp3_mixdown.py:1259
+msgid "Preset {} could not be written to disk and is only kept until this window closes"
+msgstr "사전 설정 {}을(를) 디스크에 저장할 수 없어 이 창이 닫힐 때까지만 유지됩니다."
+
+#: mp3_mixdown.py:1271
+msgid "Preset {} deleted"
+msgstr "사전 설정 {}이(가) 삭제되었습니다."
+
+#: mp3_mixdown.py:1257
+msgid "Preset {} saved"
+msgstr "사전 설정 {}이(가) 저장되었습니다."
+
+#: mp3_mixdown.py:621
 msgid "Preview"
 msgstr "미리 보기"
 
-#: mp3_mixdown.py:816
-msgid "Preview (15s)"
-msgstr "미리 보기(15초)"
+#: splitTrackBySilent.py:268
+msgid "Preview &ending"
+msgstr "미리보기 종료(&E)"
 
-#: mp3_mixdown.py:1134
-msgid "Preview created but could not be opened automatically: {}"
-msgstr "미리보기가 생성되었지만 자동으로 열 수 없습니다: {}"
+#: Trim.py:484
+msgid "Preview (end {} seconds)"
+msgstr "미리보기 (마지막 {}초)"
 
-#: Trim.py:532
+#: Trim.py:481
+msgid "Preview (first {} seconds)"
+msgstr "미리보기 (처음 {}초)"
+
+#: mp3_mixdown.py:624
+msgid "Preview Original (A/B)"
+msgstr "원본 미리보기 (A/B)"
+
+#: mp3_mixdown.py:1599
+msgid "Preview created but could not be opened automatically"
+msgstr "미리보기가 생성되었지만 자동으로 열 수 없습니다."
+
+#: Trim.py:888
+msgid "Preview failed"
+msgstr "미리보기 실패"
+
+#: Trim.py:890
+#: merge.py:712
+#: splitAlbumByTracks.py:842
+#: splitTrackBySilent.py:583
 msgid "Preview failed: {}"
 msgstr "미리보기 실패: {}"
 
-#: Trim.py:529
-msgid "Preview file was not created or is too small"
-msgstr "미리보기 파일이 생성되지 않았거나 너무 작습니다"
+#: mp3_mixdown.py:616
+msgid "Preview length"
+msgstr "미리보기 길이"
 
-#: Trim.py:534
-msgid "Preview process failed: {}"
-msgstr "미리보기 프로세스 실패: {}"
+#: mp3_mixdown.py:613
+msgid "Preview length (seconds):"
+msgstr "미리보기 길이(초):"
 
-#: resizeImage.py:794
+#: mp3_mixdown.py:611
+msgid "Preview start"
+msgstr "미리듣기 시작"
+
+#: mp3_mixdown.py:608
+msgid "Preview start (seconds):"
+msgstr "미리보기 시작(초):"
+
+#: resizeImage.py:757
 msgid "Processed: {} - New size: {}, Dimensions: {} x {}"
 msgstr "처리됨: {} - 새 크기: {}, 해상도: {} x {}"
 
-#: splitAudio.py:421
+#: splitAlbumByTracks.py:936
+#: splitAudio.py:244
 msgid "Processing track {} of {}"
 msgstr "트랙 {}/{} 처리 중"
 
-#: resizeImage.py:718
+#: splitTrackBySilent.py:694
+msgid "Processing {} of {}: {}"
+msgstr "{} / {} 처리 중: {}"
+
+#: resizeImage.py:749
 msgid "Processing..."
 msgstr "처리 중..."
 
-#: mp3Gain.py:376
-#: mp3_mixdown.py:1161
-#: resizeImage.py:714
+#: mp3Gain.py:413
+#: mp3_mixdown.py:1486
+#: mp3_mixdown.py:1636
+#: resizeImage.py:748
 msgid "Processing: {}"
 msgstr "처리 중: {}"
 
-#: convertVideo.py:516
+#: profiles.py:97
+msgid "Profile deleted"
+msgstr "프로필이 삭제되었습니다."
+
+#: profiles.py:70
+msgid "Profile name:"
+msgstr "프로필 이름:"
+
+#: profiles.py:84
+msgid "Profile saved"
+msgstr "프로필이 저장되었습니다."
+
+#: profiles.py:25
+msgid "Profile:"
+msgstr "프로필:"
+
+#: conversionProgress.py:205
 msgid "Progress: {}%"
 msgstr "진행률: {}%"
 
-#: convertAudio.py:605
-#: convertAudio.py:797
+#: merge.py:335
+msgid "Project &Actions"
+msgstr "프로젝트(&A) 및 동작"
+
+#: merge.py:754
+msgid "Project Actions"
+msgstr "프로젝트 동작"
+
+#: merge.py:772
+msgid "Project saved as {}"
+msgstr "프로젝트가 {}로 저장되었습니다."
+
+#: merge.py:1013
+msgid "Project updated"
+msgstr "프로젝트가 업데이트되었습니다."
+
+#: merge.py:856
+msgid "Project {name} loaded: {count} tracks"
+msgstr "프로젝트 {name} 로드됨: 트랙 {count}개"
+
+#: merge.py:809
+msgid "Project {} updated"
+msgstr "프로젝트 {}가 업데이트되었습니다."
+
+#: convertMP3toMP4.py:128
 msgid "Purple"
 msgstr "보라색"
 
-#: convertAudio.py:62
-#: convertAudio.py:107
-#: resizeImage.py:208
+#: convertAudio.py:67
+#: convertAudio.py:112
+#: resizeImage.py:247
 msgid "Quality:"
 msgstr "품질:"
 
-#: mp3_mixdown.py:141
+#: mp3_mixdown.py:184
+msgid "Quintic"
+msgstr "오이닉"
+
+#: mp3_mixdown.py:155
 msgid "R&B / Soul"
 msgstr "알앤비/소울"
 
-#: merge.py:111
+#: mp3_mixdown.py:186
+msgid "Radio"
+msgstr "라디오"
+
+#: record.py:519
+msgid "Raises the volume of a quiet or inexpensive microphone while you speak, so the recording is clear and loud enough. A microphone that is already loud is left unchanged. Only applies when Audio Processing is set to Default."
+msgstr "말할 때 작거나 저렴한 마이크의 볼륨을 높여 녹음이 선명하고 충분히 크게 들리도록 합니다. 이미 소리가 큰 마이크는 변경되지 않습니다. 오디오 처리가 기본값으로 설정된 경우에만 적용됩니다."
+
+#: mp3_mixdown.py:817
+msgid "Rate (Hz):"
+msgstr "샘플 레이트(Hz):"
+
+#: mp3Quality.py:103
+msgid "Rate (kbps):"
+msgstr "비트레이트(kbps):"
+
+#: mp3_mixdown.py:901
+msgid "Ratio (to 1):"
+msgstr "비율(대 1):"
+
+#: merge.py:446
 msgid "Re-encode with quality (slower)"
 msgstr "품질 유지 재인코딩 (느림)"
 
-#: mp3_mixdown.py:1137
-#: resizeImage.py:256
-#: resizeImage.py:461
+#: mp3_mixdown.py:1231
+msgid "Read Effect Summary"
+msgstr "효과 요약 읽기"
+
+#: convertVideo.py:122
+msgid "Reading file information..."
+msgstr "파일 정보 읽는 중..."
+
+#: audioExtract.py:192
+msgid "Reading tracks"
+msgstr "트랙 읽는 중"
+
+#: mp3_mixdown.py:1592
+#: resizeImage.py:295
+#: resizeImage.py:467
+#: resizeImage.py:676
 msgid "Ready"
 msgstr "준비됨"
 
-#: __init__.py:279
-#: record.py:305
+#: addonCore.py:267
+#: addonCore.py:572
+#: record.py:398
 msgid "Record Settings"
 msgstr "녹음 설정"
 
-#: __init__.py:583
+#: addonCore.py:606
 msgid "Record Settings..."
 msgstr "녹음 설정..."
 
-#: __init__.py:546
+#: record.py:641
+msgid "Record settings applied"
+msgstr "녹음 설정이 적용되었습니다."
+
+#: addonCore.py:570
+#: record.py:643
+msgid "Record settings could not be saved"
+msgstr "녹음 설정을 저장할 수 없습니다."
+
+#: addonCore.py:568
 msgid "Record settings saved"
 msgstr "녹음 설정이 저장되었습니다."
 
-#: record.py:361
+#: record.py:422
 msgid "Recording &Mode:"
 msgstr "녹음 모드(&M):"
 
-#: convertAudio.py:604
-#: convertAudio.py:789
+#: record.py:200
+msgid "Recording could not continue after the pause. What was recorded so far is being saved."
+msgstr "일시 중지 후 녹음을 계속할 수 없습니다. 지금까지 녹음된 내용을 저장하고 있습니다."
+
+#: record.py:175
+msgid "Recording could not start: {}"
+msgstr "녹음을 시작할 수 없습니다: {}"
+
+#: record.py:215
+msgid "Recording error: {}"
+msgstr "녹음 오류: {}"
+
+#: convertMP3toMP4.py:127
 msgid "Red"
 msgstr "빨강"
 
-#: record.py:450
+#: record.py:511
 msgid "Reduce background &noise (Noise gate)"
 msgstr "배경 잡음 줄이기(노이즈 게이트)(&N)"
 
-#: record.py:444
+#: record.py:505
 msgid "Reduce low-frequency noise (&High-pass filter)"
 msgstr "저주파 노이즈 감소(&H)"
 
-#: convertAudio.py:583
+#: mp3_mixdown.py:903
+msgid "Release (ms):"
+msgstr "릴리스 (ms):"
+
+#: convertMP3toMP4.py:106
 msgid "Remove Photo"
 msgstr "사진 제거"
 
-#: mp3_mixdown.py:898
+#: splitTrackBySilent.py:619
+msgid "Remove original track"
+msgstr "원본 트랙 제거"
+
+#: mp3_mixdown.py:724
+msgid "Remove:"
+msgstr "제거:"
+
+#: merge.py:918
+msgid "Removed {name}. {count} tracks left."
+msgstr "{name}을(를) 제거했습니다. 남은 트랙: {count}개."
+
+#: mp3_mixdown.py:474
 msgid "Removed {} file(s) from the list"
 msgstr "목록에서 {}개의 파일을 제거했습니다."
 
-#: mp3_mixdown.py:39
+#: merge.py:920
+msgid "Removed {}. The list is empty."
+msgstr "{}을(를) 제거했습니다. 목록이 비어 있습니다."
+
+#: mp3_mixdown.py:53
 msgid "Removes background hiss and boosts vocal presence."
 msgstr "배경 잡음을 제거하고 음성 선명도를 높입니다."
 
-#: record.py:446
+#: record.py:507
 msgid "Removes low-frequency rumble, such as fan or handling noise, from the microphone. Only applies when Audio Processing is set to Default."
 msgstr "마이크의 팬 소리나 진동 소리 같은 저주파 웅웅거림을 제거합니다. 오디오 처리가 기본값으로 설정된 경우에만 적용됩니다."
 
-#: __init__.py:276
-#: resizeImage.py:22
+#: mp3_mixdown.py:923
+msgid "Report loudness before and after (LUFS) when applying"
+msgstr "적용 전후의 음량(LUFS) 보고"
+
+#: mp3_mixdown.py:1230
+msgid "Reset All Effects"
+msgstr "모든 효과 초기화"
+
+#: mp3_mixdown.py:630
+msgid "Reset Custom Effect"
+msgstr "사용자 지정 효과 초기화"
+
+#: addonCore.py:264
+#: addonCore.py:492
+#: resizeImage.py:51
 msgid "Resize Image"
 msgstr "이미지 크기 조정"
 
-#: resizeImage.py:35
-#: resizeImage.py:330
+#: resizeImage.py:344
+msgid "Resize Image is already processing files"
+msgstr "이미지 크기 조정 작업이 이미 파일을 처리 중입니다."
+
+#: resizeImage.py:67
+#: resizeImage.py:360
 msgid "Resize Image: {} files"
 msgstr "이미지 크기 조정: {}개 파일"
 
-#: resizeImage.py:136
+#: resizeImage.py:175
 msgid "Resize Settings"
 msgstr "크기 조정 설정"
 
-#: convertVideo.py:161
+#: convertVideo.py:184
 msgid "Resolution: ..."
 msgstr "해상도: ..."
 
-#: convertVideo.py:277
+#: convertVideo.py:310
 msgid "Resolution: unknown"
 msgstr "해상도: 알 수 없음"
 
-#: convertVideo.py:277
+#: convertVideo.py:310
 msgid "Resolution: {}x{}"
 msgstr "해상도: {}x{}"
 
-#: convertAudio.py:338
-#: convertAudio.py:705
-#: merge.py:240
+#: conversionProgress.py:246
+#: convertMP3toMP4.py:232
+#: merge.py:1001
 msgid "Resume"
 msgstr "다시 시작"
 
-#: convertAudio.py:334
-#: convertAudio.py:701
-#: merge.py:236
+#: conversionProgress.py:247
+msgid "Resumed"
+msgstr "재개됨"
+
+#: convertMP3toMP4.py:236
+#: merge.py:1005
 msgid "Resuming..."
 msgstr "다시 시작하는 중..."
 
-#: mp3_mixdown.py:687
+#: mp3_mixdown.py:824
 msgid "Reverb / Echo"
 msgstr "리버브 / 에코"
 
-#: mp3_mixdown.py:592
-msgid "Reverse Audio"
-msgstr "오디오 반전"
+#: mp3_mixdown.py:206
+msgid "Reverb / Echo and Multi-Room Reverb are both on and will pile up."
+msgstr "리버브/에코와 멀티룸 리버브가 모두 켜져 있어 효과가 중복됩니다."
 
-#: mp3_mixdown.py:56
+#: mp3_mixdown.py:70
 msgid "Reversed & Accelerated"
 msgstr "반전 및 가속"
 
-#: resizeImage.py:195
+#: mp3_mixdown.py:753
+#: mp3_mixdown.py:763
+msgid "Rewind (backwards)"
+msgstr "되감기 (뒤로)"
+
+#: mp3_mixdown.py:1470
+msgid "Rewind is limited to files up to {minutes} minutes: {name}"
+msgstr "되감기는 {minutes}분 이하의 파일로 제한됩니다: {name}"
+
+#: mp3_mixdown.py:178
+msgid "Right"
+msgstr "오른쪽"
+
+#: resizeImage.py:234
 msgid "Right (pixels):"
 msgstr "오른쪽(픽셀):"
 
-#: mp3_mixdown.py:451
-#: mp3_mixdown.py:727
+#: mp3_mixdown.py:180
+#: mp3_mixdown.py:999
 msgid "Right to Left"
 msgstr "오른쪽에서 왼쪽으로"
 
-#: mp3_mixdown.py:104
+#: mp3_mixdown.py:118
 msgid "Rock"
 msgstr "록"
 
-#: Trim.py:165
-#: convertAudio.py:203
-#: convertVideo.py:200
+#: mp3_mixdown.py:829
+msgid "Room Reverb Amount"
+msgstr "룸 리버브 양"
+
+#: mp3_mixdown.py:828
+msgid "Room:"
+msgstr "공간:"
+
+#: mp3_mixdown.py:721
+msgid "Rumble Cutoff"
+msgstr "럼블 차단 주파수"
+
+#: mp3_mixdown.py:720
+msgid "Rumble Filter (Cut Low Rumble)"
+msgstr "럼블 필터 (저음역 웅웅거림 제거)"
+
+#: mp3_mixdown.py:913
+msgid "Sample Rate Reduction (times):"
+msgstr "샘플 레이트 감소 (배수):"
+
+#: Trim.py:420
+#: convertAudio.py:218
+#: convertVideo.py:223
 msgid "Sample Rate:"
 msgstr "샘플 레이트:"
 
-#: mp3_mixdown.py:437
+#: mp3Quality.py:112
+msgid "Sample frequency"
+msgstr "샘플 주파수"
+
+#: mp3_mixdown.py:1224
+msgid "Save Current Settings..."
+msgstr "현재 설정 저장..."
+
+#: mp3_mixdown.py:1242
+#: mp3_mixdown.py:1251
+msgid "Save My Preset"
+msgstr "내 사전 설정 저장"
+
+#: merge.py:755
+msgid "Save Project..."
+msgstr "프로젝트 저장..."
+
+#: convertAudio.py:257
+#: convertVideo.py:248
+#: mp3Quality.py:139
+msgid "Save converted files in a separate subfolder"
+msgstr "변환된 파일을 별도의 하위 폴더에 저장"
+
+#: merge.py:764
+msgid "Save merge project"
+msgstr "병합 프로젝트 저장"
+
+#: profiles.py:70
+msgid "Save profile"
+msgstr "프로필 저장"
+
+#: profiles.py:29
+msgid "Save profile..."
+msgstr "프로필 저장..."
+
+#: merge.py:806
+msgid "Save the project first, or load one."
+msgstr "프로젝트를 먼저 저장하거나 불러오십시오."
+
+#: Trim.py:470
+msgid "Save trimmed files in a separate subfolder"
+msgstr "잘라낸 파일을 별도의 하위 폴더에 저장"
+
+#: splitTrackBySilent.py:806
+msgid "Saved in the folder {} next to the originals"
+msgstr "원본 옆의 {} 폴더에 저장됨"
+
+#: record.py:364
+msgid "Saved to: {}"
+msgstr "저장된 위치: {}"
+
+#: merge.py:378
+msgid "Section end, minutes seconds hundredths"
+msgstr "섹션 끝, 분 초 백분의 일초"
+
+#: merge.py:387
+msgid "Section fade in"
+msgstr "섹션 페이드 인"
+
+#: merge.py:392
+msgid "Section fade out"
+msgstr "섹션 페이드 아웃"
+
+#: merge.py:369
+msgid "Section of the Selected Track"
+msgstr "선택된 트랙의 섹션"
+
+#: merge.py:374
+msgid "Section start, minutes seconds hundredths"
+msgstr "섹션 시작, 분 초 백분의 일초"
+
+#: mp3_mixdown.py:985
 msgid "Section {}"
 msgstr "구역 {}"
 
-#: mp3_mixdown.py:446
+#: mp3_mixdown.py:994
 msgid "Section {} End Second"
 msgstr "구역 {} 끝 초"
 
-#: mp3_mixdown.py:465
+#: mp3_mixdown.py:1013
 msgid "Section {} Pan Amount"
 msgstr "구역 {} 패닝 양"
 
-#: mp3_mixdown.py:454
+#: mp3_mixdown.py:1002
 msgid "Section {} Pan Direction"
 msgstr "구역 {} 패닝 방향"
 
-#: mp3_mixdown.py:442
+#: mp3_mixdown.py:990
 msgid "Section {} Start Second"
 msgstr "구역 {} 시작 초"
 
-#: record.py:538
+#: record.py:627
 msgid "Select Destination Folder"
 msgstr "대상 폴더 선택"
 
-#: mp3Gain.py:257
-msgid "Select MP3 files"
-msgstr "MP3 파일 선택"
-
-#: mp3_mixdown.py:839
+#: mp3_mixdown.py:419
 msgid "Select MP3 or WAV files"
 msgstr "MP3 또는 WAV 파일 선택"
 
-#: mp3Gain.py:195
+#: mp3Gain.py:277
+msgid "Select MP3/WAV files"
+msgstr "MP3/WAV 파일 선택"
+
+#: splitAlbumByTracks.py:704
+msgid "Select a CUE sheet"
+msgstr "CUE 시트 선택"
+
+#: mp3Gain.py:215
 msgid "Select a directory"
 msgstr "디렉토리 선택"
 
-#: mp3Gain.py:268
-msgid "Select a folder containing MP3 files"
-msgstr "MP3 파일이 포함된 폴더 선택"
-
-#: mp3_mixdown.py:850
+#: mp3_mixdown.py:430
 msgid "Select a folder containing MP3 or WAV files"
 msgstr "MP3 또는 WAV 파일이 있는 폴더 선택"
 
-#: convertAudio.py:649
+#: mp3Gain.py:288
+msgid "Select a folder containing MP3/WAV files"
+msgstr "MP3/WAV 파일이 포함된 폴더 선택"
+
+#: merge.py:945
+msgid "Select a folder with audio files"
+msgstr "오디오 파일이 있는 폴더 선택"
+
+#: merge.py:650
+#: splitAlbumByTracks.py:802
+#: splitTrackBySilent.py:534
+msgid "Select a track in the list first."
+msgstr "목록에서 먼저 트랙을 선택하십시오."
+
+#: convertMP3toMP4.py:173
 msgid "Select photos"
 msgstr "사진 선택"
 
-#: Trim.py:66
-#: splitAudio.py:63
+#: Trim.py:298
+#: splitAlbumByTracks.py:399
+#: splitAudio.py:66
 msgid "Selected File"
 msgstr "선택한 파일"
 
-#: convertAudio.py:566
+#: convertMP3toMP4.py:89
 msgid "Selected MP3 File"
 msgstr "선택한 MP3 파일"
 
-#: resizeImage.py:100
+#: resizeImage.py:139
 msgid "Selected files:"
 msgstr "선택한 파일:"
 
-#: convertVideo.py:163
+#: audioExtract.py:230
+msgid "Set for {count} of {total} files"
+msgstr "전체 {total}개 파일 중 {count}개 설정"
+
+#: mp3_mixdown.py:200
+msgid "Several loudness normalizers are on together ({names}); they work against each other."
+msgstr "여러 개의 음량 평준화기가 함께 켜져 있어({names}) 서로 충돌합니다."
+
+#: splitTrackBySilent.py:217
+msgid "Sh&ortest silence to trim (seconds):"
+msgstr "자를 가장 짧은 무음(초)(&O):"
+
+#: mp3_mixdown.py:940
+msgid "Shift (Hz):"
+msgstr "주파수 이동(Hz):"
+
+#: splitAlbumByTracks.py:428
+msgid "Shortest &track (seconds):"
+msgstr "가장 짧은 트랙(초)(&T):"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove"
+msgstr "제거할 가장 짧은 간격"
+
+#: mp3_mixdown.py:734
+msgid "Shortest Gap to Remove (seconds):"
+msgstr "제거할 가장 짧은 간격(초):"
+
+#: splitAlbumByTracks.py:425
+#: splitTrackBySilent.py:230
+msgid "Silence &after each track (seconds, 0 = none):"
+msgstr "각 트랙 뒤의 무음(초, 0 = 없음)(&A):"
+
+#: splitAlbumByTracks.py:422
+#: splitTrackBySilent.py:226
+msgid "Silence &before each track (seconds, 0 = none):"
+msgstr "각 트랙 앞의 무음(초, 0 = 없음)(&B):"
+
+#: splitAlbumByTracks.py:416
+#: splitTrackBySilent.py:220
+msgid "Silence &level (dB, higher finds quieter gaps less):"
+msgstr "무음 수준(dB, 높을수록 더 조용한 간격을 덜 찾음)(&L):"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level"
+msgstr "무음 수준"
+
+#: mp3_mixdown.py:733
+msgid "Silence Level (dB):"
+msgstr "무음 수준(dB):"
+
+#: mp3_mixdown.py:731
+msgid "Silence Trimmer"
+msgstr "무음 다듬기"
+
+#: splitAlbumByTracks.py:925
+msgid "Silence around tracks is not supported for {} files; the tracks are cut without it."
+msgstr "{} 파일은 트랙 주변의 무음 처리를 지원하지 않으므로 무음 없이 잘립니다."
+
+#: merge.py:363
+msgid "Silence between tracks"
+msgstr "트랙 사이의 무음"
+
+#: merge.py:360
+msgid "Silence between tracks (seconds):"
+msgstr "트랙 사이의 무음(초):"
+
+#: mp3_mixdown.py:184
+msgid "Sine"
+msgstr "사인"
+
+#: convertVideo.py:186
 msgid "Size: ..."
 msgstr "크기: ..."
 
-#: convertVideo.py:279
+#: convertVideo.py:312
 msgid "Size: {}"
 msgstr "크기: {}"
 
-#: resizeImage.py:590
+#: resizeImage.py:665
 msgid "Skipped"
 msgstr "건너뜀"
 
-#: resizeImage.py:591
-msgid "Skipped {}: unsupported or unreadable image format"
-msgstr "건너뜀 {}: 지원되지 않거나 읽을 수 없는 이미지 형식"
+#: resizeImage.py:668
+msgid "Skipped {count} file(s): unsupported or unreadable image format"
+msgstr "건너뛴 파일 {count}개: 지원되지 않거나 읽을 수 없는 이미지 형식"
 
-#: resizeImage.py:210
-#: resizeImage.py:528
-#: resizeImage.py:695
+#: mp3_mixdown.py:175
+msgid "Slowed (slower and lower)"
+msgstr "느리게 재생(속도 및 음높이 저하)"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
 msgid "Small"
 msgstr "작게"
 
-#: mp3_mixdown.py:660
+#: mp3_mixdown.py:179
+msgid "Small Room"
+msgstr "작은 방"
+
+#: convertAudio.py:251
+#: mp3Quality.py:128
+msgid "Small for mobile"
+msgstr "모바일용 소형"
+
+#: mp3_mixdown.py:907
+msgid "Soft Clipper / Saturation (warmth)"
+msgstr "소프트 클리퍼 / 새츄레이션 (따뜻한 음색)"
+
+#: mp3_mixdown.py:909
+msgid "Soft Clipper Drive"
+msgstr "소프트 클리퍼 드라이브"
+
+#: mp3_mixdown.py:591
+msgid "Spatial and Panning"
+msgstr "공간감 및 패닝"
+
+#: mp3_mixdown.py:803
 msgid "Spatial, Modulation && Panning"
 msgstr "공간, 변조 및 패닝"
 
-#: splitAudio.py:109
+#: convertAudio.py:249
+#: mp3Quality.py:126
+msgid "Speech"
+msgstr "음성"
+
+#: mp3_mixdown.py:895
+msgid "Speech Normalizer (even out speech)"
+msgstr "음성 노마라이저 (음성 균일화)"
+
+#: mp3_mixdown.py:897
+msgid "Speech Normalizer Expansion"
+msgstr "음성 노마라이저 익스팬션"
+
+#: mp3_mixdown.py:896
+msgid "Speech Normalizer Peak"
+msgstr "음성 노마라이저 피크"
+
+#: splitAudio.py:96
 msgid "Split"
 msgstr "분할"
 
-#: __init__.py:275
+#: addonCore.py:262
+#: addonCore.py:398
+#: splitAlbumByTracks.py:358
+msgid "Split Album By Tracks"
+msgstr "트랙별 앨범 분할"
+
+#: splitAlbumByTracks.py:381
+msgid "Split Album By Tracks: {}"
+msgstr "트랙별 앨범 분할: {}"
+
+#: addonCore.py:261
+#: addonCore.py:533
 msgid "Split Audio"
 msgstr "오디오 분할"
 
-#: splitAudio.py:21
+#: splitAudio.py:35
 msgid "Split Audio File"
 msgstr "오디오 파일 분할"
 
-#: splitAudio.py:32
+#: splitAudio.py:51
 msgid "Split Audio: {}"
 msgstr "오디오 분할: {}"
 
-#: splitAudio.py:71
+#: splitAudio.py:73
 msgid "Split Settings"
 msgstr "분할 설정"
 
-#: splitAudio.py:435
+#: addonCore.py:263
+#: addonCore.py:404
+#: splitTrackBySilent.py:166
+msgid "Split Track by Silent"
+msgstr "무음 구간별 트랙 분할"
+
+#: splitTrackBySilent.py:192
+msgid "Split Track by Silent: {}"
+msgstr "무음 구간별 트랙 분할: {}"
+
+#: splitTrackBySilent.py:194
+msgid "Split Track by Silent: {} files"
+msgstr "무음 구간별 트랙 분할: {}개 파일"
+
+#: splitAlbumByTracks.py:998
+#: splitAudio.py:326
 msgid "Split complete! {} tracks created"
 msgstr "분할 완료! {}개의 트랙이 생성되었습니다"
 
-#: splitAudio.py:446
+#: splitAlbumByTracks.py:988
+#: splitAudio.py:308
+#: splitTrackBySilent.py:788
 msgid "Split failed!"
 msgstr "분할 실패!"
 
-#: resizeImage.py:261
+#: splitAlbumByTracks.py:994
+#: splitAudio.py:321
+msgid "Split finished with errors"
+msgstr "오류가 발생하여 분할이 완료되었습니다."
+
+#: resizeImage.py:300
 msgid "Start"
 msgstr "시작"
 
-#: mp3_mixdown.py:440
+#: mp3_mixdown.py:988
+#: mp3_mixdown.py:1060
 msgid "Start Second:"
 msgstr "시작 초:"
 
-#: Trim.py:133
+#: Trim.py:388
 msgid "Start Time (100% volume):"
 msgstr "시작 시간 (100% 볼륨):"
 
-#: Trim.py:81
-#: Trim.py:118
+#: Trim.py:192
+msgid "Start Time (cut off this much from the beginning of each file):"
+msgstr "시작 시간 (각 파일의 시작 부분에서 잘라낼 길이):"
+
+#: Trim.py:192
+#: Trim.py:322
+#: Trim.py:373
 msgid "Start Time:"
 msgstr "시작 시간:"
 
-#: __init__.py:554
+#: mp3_mixdown.py:174
+msgid "Start and silent gaps"
+msgstr "시작 및 무음 구간"
+
+#: mp3_mixdown.py:174
+msgid "Start of the file only"
+msgstr "파일 시작 부분만"
+
+#: addonCore.py:575
 msgid "Start recording; press again to pause; press again to continue"
 msgstr "녹음 시작; 일시 정지하려면 다시 누르세요; 계속하려면 다시 누르세요"
 
-#: Trim.py:425
-#: Trim.py:564
+#: Trim.py:727
 msgid "Start time must be less than end time"
 msgstr "시작 시간은 종료 시간보다 빨라야 합니다"
 
-#: convertAudio.py:417
-#: convertAudio.py:826
+#: convertMP3toMP4.py:319
 msgid "Starting conversion..."
 msgstr "변환을 시작하는 중..."
 
-#: merge.py:276
+#: merge.py:1087
 msgid "Starting merge..."
 msgstr "병합을 시작하는 중..."
 
-#: splitAudio.py:349
+#: splitAlbumByTracks.py:915
+#: splitAudio.py:223
+#: splitTrackBySilent.py:626
 msgid "Starting split operation..."
 msgstr "분할 작업을 시작하는 중..."
 
-#: Trim.py:645
-msgid "Starting trim operation..."
-msgstr "자르기 작업을 시작하는 중..."
-
-#: resizeImage.py:236
+#: resizeImage.py:275
 msgid "Status"
 msgstr "상태"
 
-#: __init__.py:567
+#: mp3Quality.py:108
+msgid "Stereo"
+msgstr "스테레오"
+
+#: mp3_mixdown.py:176
+msgid "Stereo to Mono"
+msgstr "스테레오를 모노로"
+
+#: mp3_mixdown.py:214
+msgid "Stereo to Mono is on together with stereo-only effects ({names}), which will then have little or no effect."
+msgstr "스테레오를 모노로 설정이 스테레오 전용 효과({names})와 함께 켜져 있어, 해당 효과가 적용되지 않거나 미미할 수 있습니다."
+
+#: convertVideo.py:483
+msgid "Still reading file information, please try again in a moment."
+msgstr "파일 정보를 읽는 중입니다. 잠시 후 다시 시도해 주세요."
+
+#: convertMP3toMP4.py:296
+msgid "Still reading the audio length, please try again in a moment."
+msgstr "오디오 길이를 읽는 중입니다. 잠시 후 다시 시도해 주세요."
+
+#: splitAudio.py:185
+msgid "Still reading the file duration, please try again in a moment."
+msgstr "파일 재생 시간을 읽는 중입니다. 잠시 후 다시 시도해 주세요."
+
+#: Trim.py:234
+#: Trim.py:682
+msgid "Still reading the file information, please try again in a moment."
+msgstr "파일 정보를 읽는 중입니다. 잠시 후 다시 시도해 주세요."
+
+#: audioExtract.py:217
+msgid "Still reading the files, try again"
+msgstr "파일을 읽는 중입니다. 다시 시도해 주세요."
+
+#: record.py:287
+msgid "Still saving the previous recording"
+msgstr "이전 녹음을 저장하는 중입니다."
+
+#: addonCore.py:588
 msgid "Stop recording"
 msgstr "녹음 중지"
 
-#: record.py:401
+#: mp3_mixdown.py:181
+msgid "Strong (close to a gate)"
+msgstr "강함 (게이트에 가까움)"
+
+#: mp3_mixdown.py:774
+#: mp3_mixdown.py:889
+#: mp3_mixdown.py:930
+msgid "Style:"
+msgstr "스타일:"
+
+#: addonCore.py:483
+#: conversionSummary.py:30
+msgid "Summary"
+msgstr "요약"
+
+#: mp3_mixdown.py:176
+msgid "Swap Left and Right"
+msgstr "좌우 바꾸기"
+
+#: record.py:460
 msgid "System Audio De&vice:"
 msgstr "시스템 오디오 장치(&V):"
 
-#: record.py:355
+#: record.py:416
 msgid "System Only"
 msgstr "시스템만"
 
-#: record.py:353
+#: record.py:486
+msgid "System Volume"
+msgstr "시스템 볼륨"
+
+#: record.py:414
 msgid "System and Microphone (Merged)"
 msgstr "시스템 및 마이크(병합됨)"
 
-#: record.py:354
+#: record.py:415
 msgid "System and Microphone (Separate Files)"
 msgstr "시스템 및 마이크(별도 파일)"
 
-#: mp3_mixdown.py:780
+#: mp3_mixdown.py:183
+msgid "Tanh (smooth)"
+msgstr "Tanh(부드러움)"
+
+#: mp3_mixdown.py:916
 msgid "Target Loudness (LUFS):"
 msgstr "목표 음량(LUFS):"
 
-#: convertVideo.py:180
+#: convertVideo.py:203
 msgid "Target Size:"
 msgstr "목표 크기:"
 
-#: mp3_mixdown.py:602
+#: mp3_mixdown.py:186
+msgid "Telephone"
+msgstr "전화"
+
+#: mp3_mixdown.py:929
+msgid "Telephone / Radio Voice"
+msgstr "전화 / 라디오 음성"
+
+#: mp3_mixdown.py:740
+msgid "Tempo"
+msgstr "템포"
+
+#: mp3_mixdown.py:743
 msgid "Tempo Factor"
 msgstr "배속"
 
-#: mp3_mixdown.py:599
+#: mp3_mixdown.py:743
 msgid "Tempo Factor (0.5-2.0):"
 msgstr "배속(0.5-2.0):"
 
-#: record.py:375
-msgid "The microphone loudness, in dB, that starts ducking the music. Lower values duck more easily."
-msgstr "음악 재생을 줄이기 시작하는 마이크 음량(dB)입니다. 값이 낮을수록 더 쉽게 줄어듭니다."
+#: mp3_mixdown.py:589
+msgid "Tempo and Speed"
+msgstr "템포 및 속도"
 
-#: Trim.py:454
+#: merge.py:633
+msgid "That is not a time. Use minutes, seconds and hundredths, for example 01:30:00."
+msgstr "올바른 시간이 아닙니다. 01:30:00과 같이 분, 초, 100분의 1초 단위로 입력하세요."
+
+#: splitAlbumByTracks.py:715
+msgid "The CUE sheet could not be read."
+msgstr "CUE 시트를 읽을 수 없습니다."
+
+#: record.py:658
+msgid "The destination folder could not be created."
+msgstr "대상 폴더를 만들 수 없습니다."
+
+#: splitTrackBySilent.py:604
+msgid "The detection settings changed. Press Analyze again first."
+msgstr "감지 설정이 변경되었습니다. 먼저 분석을 다시 누르세요."
+
+#: Trim.py:284
+#: Trim.py:687
+#: splitAudio.py:188
+msgid "The duration of this file could not be read."
+msgstr "이 파일의 재생 시간을 읽을 수 없습니다."
+
+#: merge.py:674
+msgid "The fade in and fade out are longer than the section."
+msgstr "페이드 인과 페이드 아웃이 섹션보다 깁니다."
+
+#: merge.py:1177
+msgid "The fade in and fade out of {} are longer than its section."
+msgstr "{}의 페이드 인과 페이드 아웃이 해당 섹션보다 깁니다."
+
+#: splitAudio.py:208
+msgid "The first track must end after 0:00"
+msgstr "첫 번째 트랙은 0:00 이후에 끝나야 합니다."
+
+#: conversionSummary.py:62
+msgid "The folder could not be opened"
+msgstr "폴더를 열 수 없습니다."
+
+#: merge.py:381
+msgid "The last part is hundredths of a second: 01:30:50 is one minute and 30.5 seconds."
+msgstr "마지막 부분은 100분의 1초 단위입니다. 예: 01:30:50은 1분 30.5초입니다."
+
+#: splitAlbumByTracks.py:700
+msgid "The length of this file is not known yet, so a CUE sheet cannot be checked against it."
+msgstr "이 파일의 길이를 아직 알 수 없어 CUE 시트를 대조할 수 없습니다."
+
+#: merge.py:1169
+msgid "The length of {} is not known yet. Please wait a moment."
+msgstr "{}의 길이를 아직 알 수 없습니다. 잠시만 기다려 주세요."
+
+#: splitTrackBySilent.py:618
+msgid "The original track will be sent to the Recycle Bin after it has been trimmed. Continue?"
+msgstr "자르기 작업 후 원본 트랙이 휴지통으로 이동합니다. 계속하시겠습니까?"
+
+#: Trim.py:981
+#: merge.py:1022
+#: resizeImage.py:650
+msgid "The output filename contains characters that are not allowed."
+msgstr "출력 파일 이름에 허용되지 않는 문자가 포함되어 있습니다."
+
+#: resizeImage.py:656
+msgid "The output folder could not be created"
+msgstr "출력 폴더를 만들 수 없습니다."
+
+#: splitAlbumByTracks.py:899
+msgid "The output folder could not be created."
+msgstr "출력 폴더를 만들 수 없습니다."
+
+#: mp3_mixdown.py:1459
+msgid "The preview start is past the end of {name}, which is {length} long"
+msgstr "미리보기 시작 지점이 {length} 길이인 {name}의 끝을 초과했습니다."
+
+#: merge.py:718
+#: splitAlbumByTracks.py:852
+#: splitTrackBySilent.py:589
+msgid "The preview was created but could not be played."
+msgstr "미리억보가 생성되었지만 재생할 수 없습니다."
+
+#: profiles.py:86
+msgid "The profile could not be saved"
+msgstr "프로필을 저장할 수 없습니다."
+
+#: merge.py:775
+msgid "The project could not be saved."
+msgstr "프로젝트를 저장할 수 없습니다."
+
+#: merge.py:798
+msgid "The project could not be updated."
+msgstr "프로젝트를 업데이트할 수 없습니다."
+
+#: record.py:337
+msgid "The recordings could not be merged. The separate recordings were kept."
+msgstr "녹음본들을 병합할 수 없습니다. 개별 녹음본은 유지되었습니다."
+
+#: merge.py:644
+msgid "The section of {} goes past the end of the track."
+msgstr "{}의 섹션이 트랙의 끝을 넘어갑니다."
+
+#: merge.py:642
+msgid "The section of {} is too short."
+msgstr "{}의 섹션이 너무 짧습니다."
+
+#: Trim.py:695
 msgid "The selected file has no video stream and cannot be previewed as video."
 msgstr "선택한 파일에 비디오 스트림이 없으므로 비디오로 미리 볼 수 없습니다."
 
-#: Trim.py:550
+#: Trim.py:697
 msgid "The selected file has no video stream and cannot be trimmed as video. Choose Audio output instead."
 msgstr "선택한 파일에 비디오 스트림이 없어 비디오로 자를 수 없습니다. 대신 오디오 출력을 선택하세요."
 
-#: mp3_mixdown.py:51
+#: splitTrackBySilent.py:793
+msgid "The track was trimmed"
+msgstr "트랙이 잘렸습니다."
+
+#: resizeImage.py:637
+msgid "There are no files to resize"
+msgstr "크기를 조절할 파일이 없습니다."
+
+#: mp3_mixdown.py:1229
+#: mp3_mixdown.py:1263
+msgid "There is no saved preset to delete."
+msgstr "삭제할 저장된 프리셋이 없습니다."
+
+#: mp3_mixdown.py:1223
+#: mp3_mixdown.py:1236
+msgid "There is no saved preset to load."
+msgstr "불러올 저장된 프리셋이 없습니다."
+
+#: mp3_mixdown.py:1372
+msgid "These effects are not available in this ffmpeg: {}"
+msgstr "이 ffmpeg에서는 다음 효과들을 사용할 수 없습니다: {}"
+
+#: mp3_mixdown.py:65
 msgid "Thickens sound with chorus, modulation, and extra stereo width."
 msgstr "코러스, 모듈레이션 및 추가 스테레오 폭으로 사운드를 풍부하게 만듭니다."
 
-#: mp3_mixdown.py:590
-msgid "Time && Pitch"
-msgstr "시간 && 피치"
+#: splitAlbumByTracks.py:722
+msgid "This CUE sheet refers to several audio files. Only sheets for one album file are supported."
+msgstr "이 CUE 시트는 여러 개의 오디오 파일을 참조합니다. 하나의 앨범 파일에 대한 시트만 지원됩니다."
 
-#: mp3Gain.py:455
-msgid "Timed out applying gain to {}"
-msgstr "{}에 게인 적용 시간이 초과되었습니다."
+#: convertVideo.py:494
+msgid "This conversion cannot be continued later, because the frame rate of the video is not constant."
+msgstr "비디오의 프레임 속도가 일정하지 않아 이 변환을 나중에 계속할 수 없습니다."
 
-#: mp3_mixdown.py:1101
-msgid "Timed out processing {}"
-msgstr "{} 처리 시간이 초과되었습니다."
+#: audioExtract.py:221
+msgid "This file has no track to use"
+msgstr "이 파일에 사용할 트랙이 없습니다."
 
-#: resizeImage.py:174
+#: merge.py:825
+msgid "This file is not a merge project."
+msgstr "이 파일은 병합 프로젝트가 아닙니다."
+
+#: splitAlbumByTracks.py:718
+msgid "This file is too large to be a CUE sheet."
+msgstr "이 파일은 CUE 시트치고는 너무 큽니다."
+
+#: merge.py:734
+msgid "This mode requires re-encoding"
+msgstr "이 모드는 재인코딩이 필요합니다."
+
+#: splitTrackBySilent.py:537
+msgid "This track has no silence to trim, so there is nothing to preview."
+msgstr "이 트랙에는 자를 무음 구간이 없으므로 미리 볼 수 없습니다."
+
+#: mp3_mixdown.py:798
+msgid "Tilt"
+msgstr "틸트"
+
+#: mp3_mixdown.py:798
+msgid "Tilt (dB, positive is brighter):"
+msgstr "틸트(dB, 양수일수록 밝아짐):"
+
+#: mp3_mixdown.py:797
+msgid "Tilt EQ (warmer or brighter in one control)"
+msgstr "틸트 EQ(하나의 제어기로 따뜻하거나 밝게 조절)"
+
+#: mp3_mixdown.py:807
+msgid "Tool:"
+msgstr "도구:"
+
+#: resizeImage.py:213
 msgid "Top (pixels):"
 msgstr "상단(픽셀):"
 
-#: resizeImage.py:249
+#: resizeImage.py:288
 msgid "Total progress:"
 msgstr "전체 진행률:"
 
-#: mp3Gain.py:204
+#: splitAlbumByTracks.py:449
+#: splitTrackBySilent.py:247
+msgid "Track &title:"
+msgstr "트랙(&T) 제목:"
+
+#: mp3Gain.py:224
 msgid "Track Analysis"
 msgstr "트랙 분석"
 
-#: splitAudio.py:338
+#: splitAudio.py:205
 msgid "Track end times must be in increasing order"
 msgstr "트랙 종료 시간은 오름차순이어야 합니다."
 
-#: splitAudio.py:89
+#: splitAlbumByTracks.py:737
+#: splitAlbumByTracks.py:930
+msgid "Track {:02d}"
+msgstr "트랙 {:02d}"
+
+#: splitAlbumByTracks.py:445
+#: splitAudio.py:86
+#: splitTrackBySilent.py:240
+#: splitTrackBySilent.py:243
 msgid "Tracks"
 msgstr "트랙"
 
-#: mp3_mixdown.py:625
+#: splitAlbumByTracks.py:442
+msgid "Tracks found"
+msgstr "찾은 트랙"
+
+#: mp3_mixdown.py:784
 msgid "Treble Gain"
 msgstr "고음 이득"
 
-#: mp3_mixdown.py:623
+#: mp3_mixdown.py:784
 msgid "Treble Gain (dB):"
 msgstr "고음 이득 (dB):"
 
-#: Trim.py:228
+#: mp3_mixdown.py:177
+msgid "Tremolo"
+msgstr "트레몰로"
+
+#: Trim.py:493
+#: addonCore.py:413
 msgid "Trim"
 msgstr "자르기"
 
-#: Trim.py:22
-#: __init__.py:274
+#: Trim.py:77
+#: addonCore.py:260
 msgid "Trim Audio/Video File"
 msgstr "오디오/비디오 파일 자르기"
 
-#: Trim.py:34
+#: Trim.py:138
 msgid "Trim Audio/Video: {}"
 msgstr "오디오/비디오 자르기: {}"
 
-#: Trim.py:771
-msgid "Trim complete!"
-msgstr "자르기 완료!"
+#: Trim.py:136
+msgid "Trim Audio/Video: {} files"
+msgstr "오디오/비디오 자르기: {}개 파일"
 
-#: Trim.py:797
-#: Trim.py:803
-msgid "Trim failed!"
-msgstr "자르기 실패!"
+#: mp3_mixdown.py:732
+msgid "Trim:"
+msgstr "자르기:"
 
-#: Trim.py:772
-msgid "Trimmed file saved as {}"
-msgstr "자른 파일이 다음 이름으로 저장되었습니다: {}"
+#: splitTrackBySilent.py:627
+msgid "Trimmed"
+msgstr "잘라냄"
 
-#: Trim.py:798
-#: Trim.py:804
-msgid "Trimming failed: {}"
-msgstr "자르기 실패: {}"
+#: Trim.py:1032
+msgid "Trimming"
+msgstr "자르는 중"
 
-#: mp3_mixdown.py:786
+#: mp3_mixdown.py:917
 msgid "True Peak Limit (dBTP):"
 msgstr "트루 피크 제한 (dBTP):"
 
-#: resizeImage.py:747
-msgid "Unknown"
-msgstr "알 수 없음"
+#: mp3_mixdown.py:918
+msgid "Two-pass (measure the file first, lands closer to the target)"
+msgstr "2패스(먼저 파일을 측정하므로 목표에 더 근접함)"
 
-#: Trim.py:531
-#: Trim.py:795
-msgid "Unknown error"
-msgstr "알 수 없는 오류"
+#: mp3_mixdown.py:1442
+msgid "Two-pass loudness could not measure {}, so one pass is used"
+msgstr "2패스 음량으로 {}을(를) 측정할 수 없어 1패스를 사용합니다"
 
-#: resizeImage.py:210
-#: resizeImage.py:528
-#: resizeImage.py:692
+#: mp3_mixdown.py:816
+msgid "Type:"
+msgstr "유형:"
+
+#: convertVideo.py:256
+msgid "Unchecked: each video is converted in a single run. Checked: videos of 10 minutes or longer that are re-encoded are converted in 5-minute parts; if you stop, converting the same file again offers to continue. Shorter videos are always converted in a single run."
+msgstr "해제됨: 각 비디오를 한 번에 변환합니다. 체크됨: 재인코딩되는 10분 이상의 비디오를 5분 단위로 나누어 변환합니다. 중단했다가 동일한 파일을 다시 변환하면 이어하기 옵션이 제공됩니다. 짧은 비디오는 항상 한 번에 변환됩니다."
+
+#: convertAudio.py:259
+#: convertVideo.py:250
+msgid "Unchecked: the converted files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "해제됨: 변환된 파일이 원본과 함께 저장됩니다. 체크됨: {} 이름의 하위 폴더에 저장됩니다."
+
+#: Trim.py:473
+msgid "Unchecked: the trimmed files are saved together with the originals. Checked: they are saved in a subfolder named {}."
+msgstr "해제됨: 잘라낸 파일이 원본과 함께 저장됩니다. 체크됨: {} 이름의 하위 폴더에 저장됩니다."
+
+#: Trim.py:325
+msgid "Use the same start and end time for all files"
+msgstr "모든 파일에 동일한 시작 및 종료 시간 사용"
+
+#: mp3Quality.py:100
+msgid "Variable"
+msgstr "가변"
+
+#: resizeImage.py:249
+#: resizeImage.py:541
 msgid "Very Good"
 msgstr "매우 좋음"
 
-#: Trim.py:74
+#: mp3_mixdown.py:177
+msgid "Vibrato"
+msgstr "비브라토"
+
+#: Trim.py:315
 msgid "Video"
 msgstr "비디오"
 
-#: Trim.py:153
+#: Trim.py:408
 msgid "Video Format"
 msgstr "비디오 형식"
 
-#: __init__.py:260
+#: addonCore.py:239
 msgid "Video Info"
 msgstr "비디오 정보"
 
-#: __init__.py:265
+#: addonCore.py:288
 msgid "Video Info: {info}"
 msgstr "비디오 정보: {info}"
 
-#: mp3_mixdown.py:38
+#: mp3_mixdown.py:52
 msgid "Vocal Clarity & Denoise (ANR)"
 msgstr "음성 선명도 및 노이즈 제거(ANR)"
 
-#: convertAudio.py:212
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge"
+msgstr "음성 대역 상단 한계"
+
+#: mp3_mixdown.py:842
+msgid "Voice Band High Edge (Hz):"
+msgstr "음성 대역 상단 한계 (Hz):"
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge"
+msgstr "음성 대역 하단 한계"
+
+#: mp3_mixdown.py:841
+msgid "Voice Band Low Edge (Hz):"
+msgstr "음성 대역 하단 한계 (Hz):"
+
+#: mp3_mixdown.py:791
+msgid "Voice Clarity (lift speech presence)"
+msgstr "음성 선명도(음성 강조)"
+
+#: mp3_mixdown.py:792
+msgid "Voice Clarity Amount"
+msgstr "음성 선명도 강도"
+
+#: mp3_mixdown.py:885
+#: mp3_mixdown.py:886
+msgid "Volume Gain"
+msgstr "볼륨 증폭"
+
+#: mp3_mixdown.py:202
+msgid "Volume Gain is on together with Loudness Normalization, which will undo the gain."
+msgstr "볼륨 증가는 소리 크기 평준화와 함께 켜져 있어, 증가 효과가 상쇄됩니다."
+
+#: convertAudio.py:227
 msgid "Volume:"
 msgstr "볼륨:"
 
-#: resizeImage.py:616
+#: mp3_mixdown.py:186
+msgid "Walkie-talkie"
+msgstr "무전기"
+
+#: mp3_mixdown.py:1294
+msgid "Warning: "
+msgstr "경고:"
+
+#: resizeImage.py:592
 msgid "Warning: Invalid crop dimensions for {}. Crop disabled for this image."
 msgstr "경고: {}의 자르기 크기가 잘못되었습니다. 이 이미지의 자르기가 비활성화되었습니다."
 
-#: convertAudio.py:604
-#: convertAudio.py:788
+#: Trim.py:999
+msgid "WebM cannot hold this video without re-encoding. Choose MP4 or MKV instead."
+msgstr "WebM은 재인코딩 없이는 이 동영상을 담을 수 없습니다. 대신 MP4나 MKV를 선택하세요."
+
+#: Trim.py:328
+msgid "When checked, Start Time is cut off the beginning and End Time is cut off the end of every file, whatever its length. 0 leaves that side untouched."
+msgstr "이 항목을 선택하면, 파일의 길이에 상관없이 시작 시간은 각 파일의 시작 부분을, 종료 시간은 끝부분을 잘라냅니다. 0은 해당 방향을 자르지 않습니다."
+
+#: convertMP3toMP4.py:127
 msgid "White"
 msgstr "하얀색"
 
-#: mp3_mixdown.py:81
+#: mp3_mixdown.py:95
 msgid "Widens the stereo image, applies gentle multi-stage compression, and adds a touch of reverb for a fuller, more polished vocal and music mix."
 msgstr "스테레오 이미지를 넓히고, 부드러운 다단 압축을 적용하며, 풍부하고 세련된 보컬 및 음악 믹스를 위해 약간의 잔향을 더합니다."
 
-#: resizeImage.py:142
+#: resizeImage.py:181
 msgid "Width (pixels):"
 msgstr "너비(픽셀):"
 
-#: mp3_mixdown.py:666
+#: mp3_mixdown.py:810
 msgid "Width Intensity:"
 msgstr "너비 강도:"
 
-#: convertAudio.py:605
-#: convertAudio.py:792
+#: convertMP3toMP4.py:128
 msgid "Yellow"
 msgstr "노란색"
 
-#: record.py:256
+#: mp3_mixdown.py:1209
+msgid "Your last settings could not be saved."
+msgstr "마지막 설정이 저장되지 않았습니다."
+
+#: splitAlbumByTracks.py:608
+msgid "automatic gap {} seconds"
+msgstr "자동 간격 {}초"
+
+#: conversionProgress.py:135
+msgid "check this file: its length is {actual} seconds, expected {expected}"
+msgstr "파일 확인: 실제 길이는 {actual}초이며, 예상된 길이는 {expected}초입니다."
+
+#: record.py:330
 msgid "continue"
 msgstr "계속"
 
-#: Trim.py:459
-#: Trim.py:640
-#: convertAudio.py:383
-#: convertAudio.py:725
-#: convertVideo.py:381
-#: merge.py:265
-#: resizeImage.py:660
-#: splitAudio.py:359
+#: audioExtract.py:73
+msgid "default"
+msgstr "기본값"
+
+#: splitAlbumByTracks.py:683
+msgid "expected {}"
+msgstr "예상값 {}"
+
+#: Trim.py:860
+#: conversionProgress.py:172
+#: convertMP3toMP4.py:336
+#: merge.py:697
+#: merge.py:1106
+#: resizeImage.py:706
+#: splitAlbumByTracks.py:591
+#: splitAlbumByTracks.py:828
+#: splitTrackBySilent.py:399
+#: splitTrackBySilent.py:569
+#: videoResume.py:245
+#: videoResume.py:297
+#: videoResume.py:336
+msgid "ffmpeg could not be started"
+msgstr "ffmpeg를 시작할 수 없습니다."
+
+#: Trim.py:754
+#: audioExtract.py:235
+#: convertAudio.py:356
+#: convertMP3toMP4.py:301
+#: convertVideo.py:384
+#: merge.py:664
+#: merge.py:1029
+#: mp3Gain.py:364
+#: mp3Quality.py:302
+#: mp3_mixdown.py:1561
+#: mp3_mixdown.py:1614
+#: resizeImage.py:640
+#: splitAlbumByTracks.py:553
+#: splitAlbumByTracks.py:886
+#: splitAudio.py:216
+#: splitTrackBySilent.py:359
+#: splitTrackBySilent.py:614
 msgid "ffmpeg.exe not found"
 msgstr "ffmpeg.exe를 찾을 수 없습니다"
 
-#: __init__.py:93
-msgid "ffmpeg.exe or ffprobe.exe not found in libs folder"
-msgstr "libs 폴더에서 ffmpeg.exe 또는 ffprobe.exe를 찾을 수 없습니다"
+#: addonCore.py:77
+msgid "ffmpeg.exe or ffprobe.exe not found"
+msgstr "ffmpeg.exe 또는 ffprobe.exe를 찾을 수 없습니다."
 
-#: Trim.py:318
-#: splitAudio.py:193
-msgid "ffprobe.exe not found"
-msgstr "ffprobe.exe를 찾을 수 없습니다"
-
-#: Trim.py:395
+#: Trim.py:622
 msgid "invalid"
 msgstr "잘못됨"
 
-#: Trim.py:374
+#: Trim.py:601
 msgid "invalid (negative)"
 msgstr "유효하지 않음 (음수)"
 
-#: record.py:246
+#: Trim.py:693
+msgid "it has no video stream"
+msgstr "비디오 스트림이 없습니다."
+
+#: ffmpegSupport.py:57
+msgid "nothing could be read from this file"
+msgstr "이 파일에서 아무것도 읽을 수 없습니다."
+
+#: Trim.py:723
+msgid "nothing is left after applying the common start and end"
+msgstr "공통 시작 및 종료를 적용한 후 남은 내용이 없습니다."
+
+#: Trim.py:258
+msgid "original name"
+msgstr "원본 이름"
+
+#: Trim.py:258
+#: Trim.py:467
+msgid "original name + _trimmed"
+msgstr "원본 이름 + _trimmed"
+
+#: record.py:320
 msgid "paused"
 msgstr "일시 중지됨"
 
-#: __init__.py:559
+#: addonCore.py:580
 msgid "start"
 msgstr "시작"
 
-#: __init__.py:578
+#: addonCore.py:601
 msgid "stopped No file saved"
 msgstr "중지됨, 파일이 저장되지 않음"
 
-#: __init__.py:576
+#: addonCore.py:599
 msgid "stopped Saved to: {}"
 msgstr "중지됨. 저장된 위치: {}"
 
-#: Trim.py:368
-#: convertVideo.py:276
+#: addonCore.py:597
+msgid "stopped, saving the file"
+msgstr "중지됨, 파일 저장 중"
+
+#: record.py:97
+msgid "the audio backend is not available"
+msgstr "오디오 백엔드를 사용할 수 없습니다."
+
+#: audioExtract.py:91
+msgid "the audio in this file could not be read"
+msgstr "이 파일의 오디오를 읽을 수 없습니다."
+
+#: audioExtract.py:96
+msgid "the chosen audio track was not found"
+msgstr "선택한 오디오 트랙을 찾을 수 없습니다."
+
+#: Trim.py:686
+msgid "the duration could not be read"
+msgstr "재생 시간을 읽을 수 없습니다"
+
+#: splitAlbumByTracks.py:573
+#: splitTrackBySilent.py:385
+msgid "the duration of this file could not be read"
+msgstr "이 파일의 재생 시간을 읽을 수 없습니다"
+
+#: ffmpegSupport.py:55
+msgid "the file looks damaged, incomplete, or is not a real media file"
+msgstr "파일이 손상되었거나 불완전하거나 실제 미디어 파일이 아닙니다"
+
+#: ffmpegSupport.py:61
+msgid "the file was not found"
+msgstr "파일을 찾을 수 없습니다"
+
+#: conversionProgress.py:144
+#: videoResume.py:217
+#: videoResume.py:223
+msgid "the folder for the converted files could not be created"
+msgstr "변환된 파일을 저장할 폴더를 만들 수 없습니다"
+
+#: conversionProgress.py:130
+msgid "the length of the new file could not be checked"
+msgstr "새 파일의 길이를 확인할 수 없습니다"
+
+#: conversionProgress.py:184
+#: convertMP3toMP4.py:356
+#: ffmpegSupport.py:59
+#: merge.py:1126
+#: resizeImage.py:725
+#: videoResume.py:310
+#: videoResume.py:320
+#: videoResume.py:349
+msgid "the output file could not be written"
+msgstr "출력 파일을 쓸 수 없습니다"
+
+#: Trim.py:869
+msgid "the preview file was not created or is too small"
+msgstr "미리보기 파일이 생성되지 않았거나 너무 작습니다"
+
+#: ffmpegSupport.py:63
+msgid "this ffmpeg build cannot encode the chosen format"
+msgstr "이 FFmpeg 빌드는 선택한 형식을 인코딩할 수 없습니다"
+
+#: audioExtract.py:93
+msgid "this file has no audio"
+msgstr "이 파일에는 오디오가 없습니다"
+
+#: Trim.py:592
+#: convertVideo.py:309
+#: mp3_mixdown.py:1540
 msgid "unknown"
 msgstr "알 수 없음"
 
-#: image.py:190
-#: video.py:156
+#: Trim.py:881
+#: ffmpegSupport.py:68
+#: record.py:175
+msgid "unknown error"
+msgstr "알 수 없는 오류"
+
+#: audioExtract.py:70
+msgid "{count} channels"
+msgstr "{count}개 채널"
+
+#: mp3_mixdown.py:350
+msgid "{count} effects are not available in this ffmpeg and were turned off: {names}"
+msgstr "이 FFmpeg에서 지원하지 않는 {count}개의 효과가 꺼졌습니다: {names}"
+
+#: mp3_mixdown.py:1292
+msgid "{count} effects are switched on:"
+msgstr "켜진 효과 수: {count}개"
+
+#: mp3Quality.py:257
+msgid "{count} files in the list"
+msgstr "목록에 있는 파일 {count}개"
+
+#: splitTrackBySilent.py:468
+msgid "{count} of {total} files have silence to trim. Review them in the list, then press Split."
+msgstr "{total}개 중 {count}개 파일에 자를 무음이 있습니다. 목록에서 검토한 후 분할을 누르세요."
+
+#: splitAlbumByTracks.py:995
+#: splitAudio.py:323
+msgid "{count} tracks created. Track {failed} could not be created."
+msgstr "트랙 {count}개가 생성되었습니다. {failed} 트랙은 생성할 수 없습니다."
+
+#: merge.py:858
+msgid "{count} tracks were not found and were left out: {names}"
+msgstr "트랙 {count}개를 찾을 수 없어 제외되었습니다: {names}"
+
+#: conversionSummary.py:15
+msgid "{done} succeeded, {failed} failed"
+msgstr "{done}개 성공, {failed}개 실패"
+
+#: image.py:218
+#: video.py:133
 msgid "{filename}: {result}"
 msgstr "{filename}: {result}"
 
-#: mp3Gain.py:249
+#: floatingMenu.py:99
+#: floatingMenu.py:133
+msgid "{index} of {total}"
+msgstr "{total} 중 {index}"
+
+#: mp3Gain.py:269
 msgid "{name} ({db:.1f} dB)"
 msgstr "{name} ({db:.1f} dB)"
 
-#: video.py:122
+#: update.py:159
+msgid "{name} update"
+msgstr "{name} 업데이트"
+
+#: update.py:164
+msgid ""
+"{name} {new} is available (installed: {old}).\n"
+"Update now?"
+msgstr ""
+"{name} {new} 버전을 사용할 수 있습니다 (설치됨: {old}).\n"
+"지금 업데이트하시겠습니까?"
+
+#: merge.py:527
+msgid "{number}. {name}: from {start} to {end}, length {length}"
+msgstr "{number}. {name}: {start}부터 {end}까지, 길이 {length}"
+
+#: merge.py:525
+msgid "{number}. {name}: from {start}, to the end of the track"
+msgstr "{number}. {name}: {start}부터 트랙 끝까지"
+
+#: splitTrackBySilent.py:494
+msgid "{number}. {title}: could not be analyzed ({reason})"
+msgstr "{number}. {title}: 분석할 수 없음 ({reason})"
+
+#: splitTrackBySilent.py:480
+msgid "{number}. {title}: cut {head} seconds at the start and {tail} seconds at the end, new length {length}"
+msgstr "{number}. {title}: 시작 부분 {head}초, 끝 부분 {tail}초 자름, 새 길이 {length}"
+
+#: splitTrackBySilent.py:490
+msgid "{number}. {title}: no change needed, it is copied as it is"
+msgstr "{number}. {title}: 변경 필요 없음, 그대로 복사됨"
+
+#: splitTrackBySilent.py:492
+msgid "{number}. {title}: only silence was found, so it is left alone"
+msgstr "{number}. {title}: 무음만 발견되어 그대로 둠"
+
+#: splitTrackBySilent.py:495
+msgid "{number}. {title}: waiting for analysis"
+msgstr "{number}. {title}: 분석 대기 중"
+
+#: splitAlbumByTracks.py:770
+msgid "{number}. {title}: {start} to {end}, length {length}"
+msgstr "{number}. {title}: {start}~{end}, 길이 {length}"
+
+#: audioExtract.py:71
+# keep-identical
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: mp3Quality.py:256
+msgid "{title}: {count} files"
+msgstr "{title}: 파일 {count}개"
+
+#: image.py:205
+msgid "{width} by {height} pixels, DPI not stored in file"
+msgstr "{width}x{height} 픽셀, 파일에 DPI가 저장되지 않음"
+
+#: video.py:118
 msgid "{width} by {height} pixels, size {size}"
 msgstr "너비 {width}, 높이 {height} 픽셀, 크기 {size}"
 
-#: image.py:148
+#: image.py:206
 msgid "{width} by {height} pixels, {dpi} DPI"
 msgstr "너비 {width}, 높이 {height} 픽셀, {dpi} DPI"
 
-#: video.py:126
+#: video.py:119
 msgid "{width} by {height} pixels, {fps} fps, size {size}"
-msgstr "{width} by {height} pixels, {fps} fps, size {size}"
+msgstr "{width}x{height} 픽셀, 초당 {fps} 프레임, 크기 {size}"
 
-#: resizeImage.py:336
+#: splitTrackBySilent.py:800
+msgid "{} could not be trimmed: {}"
+msgstr "{}을(를) 잘라낼 수 없습니다: {}"
+
+#: splitAlbumByTracks.py:758
+msgid "{} entries did not fit this file and were skipped."
+msgstr "{}개의 항목이 이 파일에 맞지 않아 건너뛰었습니다."
+
+#: splitTrackBySilent.py:798
+msgid "{} files needed no change and were copied as they are"
+msgstr "{}개의 파일은 변경이 필요 없어 그대로 복사되었습니다."
+
+#: splitTrackBySilent.py:796
+msgid "{} files needed no change and were left where they are"
+msgstr "{}개의 파일은 변경이 필요 없어 원래 위치에 그대로 유지되었습니다."
+
+#: resizeImage.py:363
 msgid "{} files removed"
-msgstr "{} files removed"
+msgstr "파일 {}개 제거됨"
 
-#: merge.py:440
+#: merge.py:1051
+msgid "{} is shorter than the cross-fade duration"
+msgstr "{}이(가) 크로스페이드 지속 시간보다 짧습니다."
+
+#: mp3_mixdown.py:1379
+msgid "{} more warnings."
+msgstr "경고 {}개가 더 있습니다."
+
+#: splitTrackBySilent.py:465
+msgid "{} of {} files have silence to trim"
+msgstr "{}개 / {}개 파일에 자를 무음이 있습니다"
+
+#: splitTrackBySilent.py:618
+msgid "{} original tracks will be sent to the Recycle Bin after they have been trimmed. Continue?"
+msgstr "잘라낸 후 원본 트랙 {}개가 휴지통으로 이동됩니다. 계속하시겠습니까?"
+
+#: splitTrackBySilent.py:802
+msgid "{} originals could not be sent to the Recycle Bin and were kept"
+msgstr "{}개의 원본을 휴지통으로 보낼 수 없어 유지되었습니다."
+
+#: merge.py:1212
 msgid "{} percent"
-msgstr "{} percent"
+msgstr "{} 퍼센트"
 
-#: convertVideo.py:512
-msgid "{}%"
-msgstr "{}%"
+#: splitAlbumByTracks.py:750
+msgid "{} tracks found"
+msgstr "{}개의 트랙을 찾았습니다."
+
+#: splitAlbumByTracks.py:763
+msgid "{} tracks found, {}. Review them in the list, then press Split."
+msgstr "{}개의 트랙을 찾았습니다. {}. 목록에서 검토한 후 분할을 누르세요."
+
+#: splitAlbumByTracks.py:761
+msgid "{} tracks found. Review them in the list, then press Split."
+msgstr "{}개의 트랙을 찾았습니다. 목록에서 검토한 후 분할을 누르세요."
+
+#: splitAlbumByTracks.py:756
+msgid "{} tracks loaded from the CUE sheet. Review them in the list, then press Split."
+msgstr "CUE 시트에서 {}개의 트랙을 불러왔습니다. 목록에서 검토한 후 분할을 누르세요."
+
+#: splitTrackBySilent.py:793
+msgid "{} tracks trimmed"
+msgstr "{}개의 트랙이 잘렸습니다."
+
+#: splitTrackBySilent.py:804
+msgid "{} trimmed copies could not take the name of the original and were saved as: {}"
+msgstr "{}개의 잘린 사본이 원본 이름을 사용할 수 없어 다음 이름으로 저장되었습니다: {}"
+
+#: merge.py:938
+msgid "{} were already in the list"
+msgstr "{}개가 이미 목록에 있습니다."

@@ -5,14 +5,15 @@ import os
 import subprocess
 import threading
 import ui
-import tones
 from logHandler import log
 import addonHandler
 
 addonHandler.initTranslation()
 
 from .xTrackCore import load_config, save_config, get_config_path
-from .ffmpegSupport import limitSpokenText, summarizeFfmpegError, removeQuietly, partPathFor, runFfmpeg
+from .ffmpegSupport import limitSpokenText, partPathFor, announceResults
+from .conversionProgress import ConversionJob, ConversionProgressDialog
+from . import videoResume
 
 def get_video_info(libs_path, file_path):
 	ffprobe = os.path.join(libs_path, "ffprobe.exe")
@@ -106,16 +107,13 @@ class ConvertVideoDialog(wx.Dialog):
 		self.libs_path = libs_path
 		self.output_path = os.path.dirname(self.selected_files[0]) if self.selected_files else os.getcwd()
 		self.config_path = get_config_path()
-		self.ffmpeg_process = None
-		self.is_running = False
 		self.is_closed = False
 		self.info_ready = False
-		self.cancel_event = threading.Event()
+		self.progress_factory = None
+		self.unresumable_names = []
 		self.file_info = {}
 		self.current_index = 0
 		self.user_selected_target = None
-		self.last_announced_progress = -10
-		self.used_subfolder = False
 		self.init_ui()
 		self.SetTitle(_("Convert Video: {} files").format(len(self.selected_files)))
 		self.load_settings()
@@ -154,6 +152,7 @@ class ConvertVideoDialog(wx.Dialog):
 				'height': h,
 				'fps': fps,
 				'duration_sec': dur_sec,
+				'rate': videoResume.probe_frame_rate(self.libs_path, path),
 			}
 			log.info(f"Loaded {os.path.basename(path)}: {w}x{h}, fps={fps}, dur={dur_sec}")
 		self.info_ready = True
@@ -251,8 +250,12 @@ class ConvertVideoDialog(wx.Dialog):
 		self.subfolder_checkbox.SetToolTip(_("Unchecked: the converted files are saved together with the originals. Checked: they are saved in a subfolder named {}.").format(OUTPUT_SUBFOLDER_NAME))
 		main_sizer.Add(self.subfolder_checkbox, 0, wx.ALL, 5)
 
-		self.progress = wx.Gauge(self, range=100, style=wx.GA_HORIZONTAL)
-		main_sizer.Add(self.progress, 0, wx.EXPAND | wx.ALL, 5)
+		# Unchecked by default: the whole video is converted in one go.
+		self.parts_checkbox = wx.CheckBox(self, label=_("Convert in 5-minute parts so a long conversion can be continued later"))
+		self.parts_checkbox.SetValue(False)
+		self.parts_checkbox.SetToolTip(_("Unchecked: each video is converted in a single run. Checked: videos of 10 minutes or longer that are re-encoded are converted in 5-minute parts; if you stop, converting the same file again offers to continue. Shorter videos are always converted in a single run."))
+		main_sizer.Add(self.parts_checkbox, 0, wx.ALL, 5)
+
 		self.status = wx.StaticText(self, label="")
 		main_sizer.Add(self.status, 0, wx.EXPAND | wx.ALL, 5)
 
@@ -337,6 +340,7 @@ class ConvertVideoDialog(wx.Dialog):
 		self.sample_rate_combo.SetStringSelection(cfg.get("ConvertVideoSampleRate", "Keep Original"))
 		self.channels_combo.SetStringSelection(cfg.get("ConvertVideoChannels", "Keep Original"))
 		self.codec_combo.SetStringSelection(cfg.get("ConvertVideoCodec", "AAC (Recommended)"))
+		self.parts_checkbox.SetValue(cfg.get("ConvertVideoInParts", False) is True)
 
 	def save_settings(self):
 		cfg = load_config(self.config_path)
@@ -345,6 +349,7 @@ class ConvertVideoDialog(wx.Dialog):
 		cfg["ConvertVideoSampleRate"] = self.sample_rate_combo.GetStringSelection()
 		cfg["ConvertVideoChannels"] = self.channels_combo.GetStringSelection()
 		cfg["ConvertVideoCodec"] = self.codec_combo.GetStringSelection()
+		cfg["ConvertVideoInParts"] = self.parts_checkbox.GetValue()
 		save_config(self.config_path, cfg)
 
 	def audio_args_for(self, outFormat, codecChoice, sampleRate, channels):
@@ -395,13 +400,14 @@ class ConvertVideoDialog(wx.Dialog):
 		# since multiprocessing is not available in NVDA's bundled Python.
 		encoderThreads = max(1, (os.cpu_count() or 4) - 1)
 
+		useParts = self.parts_checkbox.GetValue()
 		useSubfolder = self.subfolder_checkbox.GetValue()
 		outputDir = os.path.join(self.output_path, OUTPUT_SUBFOLDER_NAME) if useSubfolder else self.output_path
-		self.used_subfolder = useSubfolder
 
 		jobs = []
+		self.unresumable_names = []
 		reservedNames = set()
-		for listIndex, path in enumerate(self.selected_files):
+		for path in self.selected_files:
 			info = self.file_info.get(path, {})
 			srcWidth = info.get('width', 0)
 			srcHeight = info.get('height', 0)
@@ -439,31 +445,40 @@ class ConvertVideoDialog(wx.Dialog):
 			command = [ffmpegPath, "-hide_banner", "-i", path, "-map", "0:v:0", "-map", "0:a?", "-sn"]
 			command.extend(["-progress", "pipe:1", "-nostats", "-y"])
 
+			videoArgs = []
 			if doResize:
-				command.extend(["-vf", f"scale={targetWidth}:{targetHeight}:force_original_aspect_ratio=decrease,format=yuv420p,crop=trunc(iw/2)*2:trunc(ih/2)*2"])
+				videoArgs.extend(["-vf", f"scale={targetWidth}:{targetHeight}:force_original_aspect_ratio=decrease,format=yuv420p,crop=trunc(iw/2)*2:trunc(ih/2)*2"])
 				if outFormat == "webm":
-					command.extend(["-c:v", "libvpx", "-crf", "10", "-b:v", "1M"])
+					videoArgs.extend(["-c:v", "libvpx", "-crf", "10", "-b:v", "1M"])
 				else:
 					# "veryfast" keeps the same -crf quality target as "medium" but
 					# encodes several times quicker; the trade-off is a somewhat
 					# larger file for the same visual quality, not lower quality.
-					command.extend(["-c:v", "libx264", "-preset", "veryfast", "-crf", "23"])
+					videoArgs.extend(["-c:v", "libx264", "-preset", "veryfast", "-crf", "23"])
 			elif outFormat == "webm":
 				# A copied stream is almost never WebM-compatible.
-				command.extend(["-c:v", "libvpx", "-crf", "10", "-b:v", "1M"])
+				videoArgs.extend(["-c:v", "libvpx", "-crf", "10", "-b:v", "1M"])
 			else:
-				command.extend(["-c:v", "copy"])
+				videoArgs.extend(["-c:v", "copy"])
+			videoArgs.extend(["-threads", str(encoderThreads)])
 
-			command.extend(["-threads", str(encoderThreads)])
+			command.extend(videoArgs)
 			command.extend(audioArgs)
 			command.append(partPath)
 			log.info(f"FFmpeg cmd: {' '.join(command)}")
-			jobs.append((path, finalPath, partPath, command, listIndex, info.get('duration_sec', 0)))
+
+			# Only a video that is really re-encoded takes long enough to be worth
+			# converting in saved parts; a stream copy is quick and stays one piece.
+			segmentedPlan = None
+			durationSeconds = info.get('duration_sec', 0)
+			if useParts and (doResize or outFormat == "webm"):
+				segmentedPlan = videoResume.build_plan(videoArgs, audioArgs, outFormat, info.get('rate'), durationSeconds)
+				if segmentedPlan is None and durationSeconds >= videoResume.MIN_SEGMENTED_SECONDS:
+					self.unresumable_names.append(os.path.basename(path))
+			jobs.append(ConversionJob(path, finalPath, partPath, command, durationSeconds, segmentedPlan))
 		return jobs
 
 	def on_convert(self, event):
-		if self.is_running:
-			return
 		if not self.info_ready:
 			ui.message(_("Still reading file information, please try again in a moment."))
 			return
@@ -471,124 +486,49 @@ class ConvertVideoDialog(wx.Dialog):
 		if not jobs:
 			return
 		self.save_settings()
-		tones.beep(800, 200)
-		self.is_running = True
-		self.cancel_event.clear()
-		self.convert_btn.Enable(False)
-		self.cancel_btn.Enable(False)
-		threading.Thread(target=self.run_queue, args=(jobs,), daemon=True).start()
-
-	def run_queue(self, jobs):
-		failure = None
-		for job in jobs:
-			if self.cancel_event.is_set():
-				break
-			sourcePath, finalPath, partPath, command, listIndex, durationSeconds = job
-			self.post(self.on_job_started, listIndex)
-			succeeded, reason = self.run_job(sourcePath, partPath, finalPath, command, durationSeconds)
-			if self.cancel_event.is_set():
-				break
-			if not succeeded:
-				failure = (sourcePath, reason)
-				break
-			self.post(self.on_success, sourcePath, finalPath)
-		if not self.cancel_event.is_set():
-			self.post(self.on_queue_finished, failure)
-
-	def run_job(self, sourcePath, partPath, finalPath, command, durationSeconds):
-		def registerProcess(process):
-			self.ffmpeg_process = process
-
-		try:
-			os.makedirs(os.path.dirname(finalPath), exist_ok=True)
-		except OSError as error:
-			log.error(f"xTrack: could not create the folder for {finalPath}: {error}")
-			return False, _("the folder for the converted files could not be created")
-
-		try:
-			# BELOW_NORMAL_PRIORITY_CLASS lets Windows favor whatever the user
-			# is actively doing over the encode, so a long conversion does not
-			# make the rest of the machine feel sluggish on older PCs.
-			exitCode, stderrLines = runFfmpeg(
-				command, self.output_path, durationSeconds,
-				lambda progress: self.post(self.update_progress, progress), registerProcess,
-				lowPriority=True,
-			)
-		except OSError as error:
-			log.error(f"xTrack: could not run ffmpeg for {sourcePath}: {error}")
-			removeQuietly(partPath)
-			return False, _("ffmpeg could not be started")
-
-		if self.cancel_event.is_set():
-			removeQuietly(partPath)
-			return False, ""
-		if exitCode == 0:
-			try:
-				os.replace(partPath, finalPath)
-			except OSError as error:
-				log.error(f"xTrack: could not move {partPath} to {finalPath}: {error}")
-				removeQuietly(partPath)
-				return False, _("the output file could not be written")
-			return True, ""
-		log.error(
-			f"Conversion failed for {sourcePath} (exit code {exitCode}): "
-			+ " | ".join(line.strip() for line in stderrLines)
+		workingDir = self.output_path
+		savedFolderName = OUTPUT_SUBFOLDER_NAME if self.subfolder_checkbox.GetValue() else None
+		# BELOW_NORMAL priority lets Windows favor whatever the user is actively
+		# doing over the encode, so a long conversion does not slow the machine.
+		if self.unresumable_names:
+			announceResults([_("This conversion cannot be continued later, because the frame rate of the video is not constant.")])
+		self.progress_factory = lambda parent: ConversionProgressDialog(
+			parent, jobs, workingDir, lowPriority=True, savedFolderName=savedFolderName,
 		)
-		removeQuietly(partPath)
-		return False, summarizeFfmpegError(stderrLines)
-
-	def on_job_started(self, listIndex):
-		self.update_current_info(listIndex)
-		self.file_list.SetSelection(listIndex)
-		self.last_announced_progress = -10
-		self.progress.SetValue(0)
-		self.status.SetLabel(_("Converting..."))
-
-	def update_progress(self, val):
-		self.progress.SetValue(val)
-		self.status.SetLabel(_("{}%").format(val))
-		if val % 10 == 0 and val > 0 and val != self.last_announced_progress:
-			self.last_announced_progress = val
-			ui.message(_("Progress: {}%").format(val))
-			tones.beep(800, 50)
-
-	def on_success(self, sourcePath, outPath):
-		ui.message(limitSpokenText(_("Conversion complete: {}").format(os.path.basename(outPath))))
-
-	def on_queue_finished(self, failure):
-		self.is_running = False
-		self.convert_btn.Enable(True)
-		self.cancel_btn.Enable(True)
-		if failure:
-			sourcePath, reason = failure
-			self.status.SetLabel(_("Conversion failed"))
-			tones.beep(300, 300)
-			ui.message(limitSpokenText(
-				_("Conversion failed for {name}: {reason}").format(name=os.path.basename(sourcePath), reason=reason)
-			))
-			return
-		self.status.SetLabel(_("All conversions finished"))
-		message = _("All conversions finished")
-		if self.used_subfolder:
-			message += ". " + _("Saved in the folder {}").format(OUTPUT_SUBFOLDER_NAME)
-		ui.message(limitSpokenText(message))
-		tones.beep(1000, 200)
+		self.is_closed = True
 		self.EndModal(wx.ID_OK)
 
-	def stop_conversion(self):
-		self.is_closed = True
-		self.cancel_event.set()
-		process = self.ffmpeg_process
-		if process and process.poll() is None:
-			try:
-				process.terminate()
-			except OSError as error:
-				log.debugWarning(f"xTrack: could not stop ffmpeg: {error}")
-
 	def on_cancel(self, event):
-		self.stop_conversion()
+		self.is_closed = True
 		self.EndModal(wx.ID_CANCEL)
 
 	def on_close(self, event):
-		self.stop_conversion()
+		self.is_closed = True
 		self.EndModal(wx.ID_CANCEL)
+
+
+def pick_resumable_run(parent, selectedFiles, libsPath):
+	"""A progress dialog that continues unfinished conversions the user agrees to continue, or None.
+
+	Declining discards the saved parts of that file, so the normal settings
+	dialog then starts it again from the beginning.
+	"""
+	ffmpegPath = os.path.join(libsPath, "ffmpeg.exe")
+	jobs = []
+	for path in selectedFiles:
+		state = videoResume.load_state(path)
+		if not state:
+			continue
+		question = _("An unfinished conversion of {name} was found ({percent}% done). Do you want to continue it?").format(
+			name=os.path.basename(path), percent=videoResume.progress_percent(state)
+		)
+		answer = wx.MessageBox(question, _("Continue conversion"), wx.YES_NO | wx.YES_DEFAULT | wx.ICON_QUESTION, parent)
+		if answer == wx.YES and os.path.exists(ffmpegPath):
+			jobs.append(videoResume.job_from_state(state, ffmpegPath, ConversionJob))
+			continue
+		videoResume.discard_state(path)
+	if not jobs:
+		return None
+	if len(jobs) < len(selectedFiles):
+		ui.message(_("Only the unfinished conversions will run now. Convert the other files again afterwards."))
+	return ConversionProgressDialog(parent, jobs, os.path.dirname(jobs[0].source_path), lowPriority=True)
